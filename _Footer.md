@@ -1,0 +1,1 @@
+Copyright (c) 2021 Totara Learning Solutions Ltd

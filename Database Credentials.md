@@ -1,0 +1,14 @@
+DB | Type | Host | Port | User | Password |
+--- | --- | --- | --- | --- | ---
+**PostresSQL 13** | pgsql | pgsql13 | 5442 | postgres
+**PostresSQL 12** | pgsql | pgsql | 5432 | postgres
+**PostresSQL 11** | pgsql | pgsql11 | 5411 | postgres
+**PostresSQL 10** | pgsql | pgsql10 | 5410 | postgres
+**PostresSQL 9.6** | pgsql | pgsql96 | 5496 | postgres
+**PostresSQL 9.3** | pgsql | pgsql93 | 5493 | postgres
+**MySQL 8** | mysql | mysql8 | 3308 | root | root
+**MySQL 5.7** | mysql | mysql | 3306 | root | root
+**MariaDB 10.5** | mariadb | mariadb | 3307 | root | root
+**MariaDB 10.4** | mariadb | mariadb104 | 3309 | root | root
+**MariaDB 10.2** | mariadb | mariadb102 | 3302 | root | root
+**Microsoft SQL Server** | mssql | mssql | 1433 | SA | Totara.Mssql1
