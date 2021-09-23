@@ -5,7 +5,7 @@
 3. Click the **...** button
 4. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
 5. Select **Docker Compose**
-6. Under **Server**, add the Docker daemon and click **OK**
+6. Under **Server**, click **New** and add a new Docker daemon using **Unix socket**, then click **OK**
 
 ![Add Docker daemon window](images/phpstorm-docker-daemon.png)
 
@@ -13,10 +13,11 @@
 
 ![Docker compose configuration window](images/phpstorm-docker-compose-configuration.png)
 
-8.  Click **OK**
-9. Untick **Visible only for this project**
-10.  (Optional) Set **Lifecycle** to **Connect to existing container** - this means starting a test run will be slightly quicker, with the tradeoff being that you can only run one test suite at once
-11.  Your CLI interpreter should look something like this:
+8.  Select a PHP service, e.g. **php-7.3-debug**
+9.  Click **OK**
+10. Untick **Visible only for this project**
+11.  (Optional) Set **Lifecycle** to **Connect to existing container** - this means starting a test run will be slightly quicker, with the tradeoff being that you can only run one test suite at once
+12.  Your CLI interpreter should look something like this:
 
 ![CLI Interpreters window](images/phpstorm-cli-interpreters.png)
 
