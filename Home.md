@@ -1,6 +1,6 @@
 ## Requirements
-* [Totara source code](https://help.totaralearning.com/display/DEV/Getting+the+code)
-* [Docker](https://www.docker.com)
+* [Totara source code](https://help.totaralearning.com/display/IN/Code+repositories)
+* [Docker](https://docs.docker.com/engine/install/)
 * [Docker-compose](https://docs.docker.com/compose/install) (included in Docker for Mac/Windows)
 * At least 3.25GB of RAM for MSSQL
 
