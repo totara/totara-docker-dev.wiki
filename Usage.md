@@ -57,7 +57,6 @@ For detailed information about how to set up aliases and use the correct fonts, 
 You can also start a shell session for any container using `tbash` too, although note it doesn't have the same aliases and themes as the PHP containers:
 ```bash
 # It doesn't matter where you run the tbash command from
-tbash php-7.3
 tbash nginx
 tbash pgsql
 tbash apache
