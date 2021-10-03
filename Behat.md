@@ -16,7 +16,7 @@ tzsh php-7.3 # or other php containers, as mentioned above
 
 Initiate the behat tests:
 ```bash
-# See shell/aliases.sh.dist for what these aliases do
+# See shell/totara-aliases.sh for what these aliases do
 installbehat --parallel=4 # Initiates for 4 threads
 # If you are wanting to run a specific tag, then you can optimise behat for it
 installbehat --parallel=4 --optimise-runs=@totara
@@ -24,7 +24,7 @@ installbehat --parallel=4 --optimise-runs=@totara
 
 Run behat with:
 ```bash
-# See shell/aliases.sh.dist for what these aliases do
+# See shell/totara-aliases.sh for what these aliases do
 # Run all scenarios (takes several hours)
 behat
 # Run a specific tag
