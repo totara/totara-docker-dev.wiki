@@ -1,6 +1,7 @@
 The site cron task can be manually run by logging into a php container and running:
 
 ```
+# Alias for php admin/cli/cron.php
 cron
 ```
 
