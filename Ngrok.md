@@ -9,6 +9,10 @@ You will then need to make sure your `/etc/hosts` file is up to date with your s
 
 Once ngrok is set up, you can use the ```tngrok``` command to use it with Totara.
 
+
+
+***
+
 ### Advanced Setup
 
 If you are not using the `config.php` file provided with this repo, then you will then need to add some magic to your `config.php` so you are able to simultaneously use ngrok as well as accessing the instance locally.
