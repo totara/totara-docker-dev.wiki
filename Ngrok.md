@@ -58,3 +58,5 @@ if (!empty($_SERVER['HTTP_X_ORIGINAL_HOST']) && strpos($_SERVER['HTTP_X_ORIGINAL
 ```
 
 You will then need to make sure your `/etc/hosts` file matches up with the site directories you have if you have multiple sites set up. For example, for each Totara host such as ```totara73``` that you wish to use, you will need to add one with your desired site as the subdomain, like ```yoursite.totara73```.
+
+Once ngrok is set up, you can use the ```tngrok``` command to use it with Totara.
