@@ -1,8 +1,7 @@
 The site cron task can be manually run by logging into a php container and running:
 
-```
-# Alias for php admin/cli/cron.php
-cron
+```bash
+cron # Alias for php admin/cli/cron.php
 ```
 
 You can also use the cron containers to run the cron automatically using crontab. Just create your own crontab files within the `cron.d` folder and start a cron container like:
