@@ -42,7 +42,7 @@ go to __[http://localhost:4444/grid/console](http://localhost:4444/grid/console)
 You can connect to the selenium container via VNC to view what is being executed in the browser, which is very helpful for when writing/fixing tests.
 
 To do this, you need to set your behat host to ```selenium-chrome-debug``` in your config.php.
-If you are using the config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_debug_mode``` and set it to ```true```.
+If you are using the config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```false```.
 
 Now start the selenium debug container:
 ```bash
