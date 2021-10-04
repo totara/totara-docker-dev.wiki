@@ -14,7 +14,7 @@ installunit
 
 Run tests:
 ```bash
-# See shell/totara-aliases.sh for what these aliases do
+# See shell/totara-aliases.sh for what this alias does
 # Run all tests
 unit
 # Run a single test file
