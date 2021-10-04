@@ -5,7 +5,9 @@ You will first need to [sign up for an account](https://dashboard.ngrok.com/sign
 
 ### Easy Setup
 
-The easiest way to set up ngrok for use with Totara is to simply use the example `config.php` that is provided with this repo in your sites. You will then need to make sure your `/etc/hosts` file is up to date with your site definitions. You can update your `/etc/hosts` file automatically by running the `tool/set_hosts.sh` script.
+The easiest way to set up ngrok for use with Totara is to simply use the example `config.php` that is provided with this repo in your sites. 
+
+You will then need to make sure your `/etc/hosts` file is up to date with your site definitions. You can update your `/etc/hosts` file automatically by running the `tool/set_hosts.sh` script.
 
 Once ngrok is set up, you can use the ```tngrok``` command to use it with Totara.
 
