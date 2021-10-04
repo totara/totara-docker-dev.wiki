@@ -20,7 +20,9 @@ unit
 # Run a single test file
 unit relative/path/to/test.php
 # Run all tests in a directory
-unitdir totara/core
+unit server/totara/core
+# Run tests tagged with a group
+unit --group perform
 ```
 
 See [this page](PHPStorm%20Integration.md) for instructions on how to run PHPUnit directly within PHPStorm.
