@@ -18,15 +18,12 @@ installbehat
 ```
 Run behat with:
 ```bash
-# See shell/totara-aliases.sh for what these aliases do
-# Run all scenarios (takes several hours)
-behat
-# Run a specific tag
-behat --tags=@totara
 # Run a specific scenario
 behat --name="Name of the scenario"
 # Run a specific feature file
 behat path/to/feature/file
+# Run a specific tag
+behat --tags=@totara
 ```
 In a VNC client, connect using the following credentials to view the scenario running:
 Host | Port | Password |
