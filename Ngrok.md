@@ -8,3 +8,25 @@ The easiest way to set up ngrok for use with Totara is to simply use the example
 You will then need to make sure your `/etc/hosts` file is up to date with your site definitions. You can update your `/etc/hosts` file automatically by running the `tool/set_hosts.sh` script.
 
 Once ngrok is set up, you can use the ```tngrok``` command to use it with Totara.
+
+**Example command:**
+```bash
+tngrok yoursite.totara74
+```
+
+You would see something like:
+```bash
+ngrok by @inconshreveable                                                                                                                                                                                        (Ctrl+C to quit)
+
+Session Status                online
+Account                       your.email@address.com (Plan: Free)
+Version                       2.3.40
+Region                        Australia (au)
+Web Interface                 http://127.0.0.1:4040
+Forwarding                    https://a123-b12-c34-56-78.au.ngrok.io -> https://yoursite.totara74:8443
+
+Connections                   ttl     opn     rt1     rt5     p50     p90
+                              0       0       0.00    0.00    0.00    0.00
+```
+
+Now you can access the site using the url shown in "Forwarding", in this example `https://a123-b12-c34-56-78.au.ngrok.io`. The url is accessible publicly so make sure you shutdown ngrok if you don't use it anymore (Ctrl-C).
