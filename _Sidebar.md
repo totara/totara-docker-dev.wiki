@@ -3,6 +3,7 @@
 - [Requirements](Home#Requirements)
 - [Installation](Home#Installation)
 - Mac/Windows only: [Mutagen Installation](Mutagen)
+- [Windows Setup](Windows Setup)
 
 ## [Usage](Usage)
 
