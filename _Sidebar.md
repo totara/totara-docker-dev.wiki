@@ -1,7 +1,6 @@
 ## [Getting Started](Home)
 
 - [Requirements](Home#Requirements)
-- [OS Specific Requirements](OS%20Specific%20Requirements)
 - [Installation](Home#Installation)
 
 ## [Usage](Usage)
