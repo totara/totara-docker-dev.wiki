@@ -1,4 +1,8 @@
-## [Installation](Home)
+## [Getting Started](Home)
+
+- [Requirements](Home#Requirements)
+- [Installation](Home#Installation)
+- [Mutagen Installation](Mutagen) (important for MacOS)
 
 ## [Usage](Usage)
 
