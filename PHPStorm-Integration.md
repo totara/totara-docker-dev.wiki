@@ -1,3 +1,11 @@
+## Improving Filesystem Performance
+
+PHPStorm can be slow when indexing files, and is especially bad when using WSL2 on Windows. It can be made quicker by excluding some directories that we don't need from indexing.
+1. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **Directories**
+1. Enter `*.phar` under **Exclude files**
+1. Mark the `libraries/required` folder as excluded
+1. Run `find './server/lib' -mindepth 2 -maxdepth 2 -name '*README*' -type f -exec dirname {} \; | uniq | sort` from the root of your site and add the folders listed as exclusions too (these are also external libraries that don't need to be indexed)
+
 ## Running Unit Tests
 
 **Important Note:** You will need to have already installed PHPUnit for your site as per [these instructions](../PHPUnit).
