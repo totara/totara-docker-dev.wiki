@@ -1,12 +1,10 @@
-To speed up performance you can use a sync tool called mutagen.
-
-This should work on all platforms but is especially relevant for Mac OS and Windows as the performance of mounted volumes on those platforms is really bad. If you are using Linux you can skip this as performance there is pretty good, almost native.
+To speed up performance on MacOS you can use a sync tool called Mutagen.
 
 __Mutagen__ is a two-way-sync tool with focus on performance. Read more about it here: https://mutagen.io.
 
 It runs in the background and keeps syncing your files onto a mounted volume inside your docker containers. It's pretty performant and the delay is minimal even if you change a lot of files at once.
 
-To use mutagen first install it. On Mac OS you can use homebrew for that or alternatively download the appropriate release file from https://github.com/havoc-io/mutagen/releases
+To install mutagen on Mac OS you can use homebrew, or alternatively [download the appropriate release file](https://github.com/havoc-io/mutagen/releases)
 
 ```bash
 brew install havoc-io/mutagen/mutagen
@@ -28,7 +26,7 @@ To activate the use of mutagen copy the file `.use-mutagen.dist` to `.use-mutage
 cp .use-mutagen.dist .use-mutagen
 ```
 
-If you then use the commands `tup` and `tdown` as described in the following chapters the correct sync session is automatically created for you.
+If you then use the commands `tup` and `tdown` as in the [usage page](#Usage), then the correct sync session is automatically created for you.
 
 ### Monitoring
 
