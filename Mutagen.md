@@ -1,6 +1,4 @@
-To speed up performance on MacOS you can use a sync tool called Mutagen.
-
-__Mutagen__ is a two-way-sync tool with focus on performance. Read more about it here: https://mutagen.io.
+To speed up filesystem performance on MacOS you can use a two-way-sync tool called __[Mutagen](https://mutagen.io)__
 
 It runs in the background and keeps syncing your files onto a mounted volume inside your docker containers. It's pretty performant and the delay is minimal even if you change a lot of files at once.
 
