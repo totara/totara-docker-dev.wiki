@@ -13,7 +13,7 @@
 1. [Docker](https://docs.docker.com/engine/install/)
 
 ## Installation
-1. Install the required software for your OS listed above
+1. Install the required software for your OS in the order listed above
 1. Create a directory that you can clone your Totara sites into (e.g. ```~/totara-sites```)
 1. Clone the [Totara source code](https://help.totaralearning.com/display/TH14/Installing+Totara#InstallingTotara-InstallingTotara) (For Totara employees, see our [BitBucket repository](https://git.totaralearning.com/projects/LEARN/repos/integration)) into your site folder and give it a name (e.g. ```cd ~/totara-sites && git clone REPO_URL totara13```)
 1. Copy the ```.env.dist``` file to ```.env``` and set ```LOCAL_SRC``` to the path to your local Totara site folder (e.g. ```LOCAL_SRC=~/totara-sites```)
