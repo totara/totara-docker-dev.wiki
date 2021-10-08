@@ -1,7 +1,4 @@
-## [Getting Started](Home)
-
-- [Requirements](Home#Requirements)
-- [Installation](Home#Installation)
+## [Installation](Home)
 
 ## [Usage](Usage)
 
