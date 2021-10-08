@@ -1,9 +1,8 @@
 ## [Getting Started](Home)
 
 - [Requirements](Home#Requirements)
+- [OS Specific Requirements](OS%20Specific%20Requirements)
 - [Installation](Home#Installation)
-- Mac/Windows only: [Mutagen Installation](Mutagen)
-- [Windows Setup](Windows%20Setup)
 
 ## [Usage](Usage)
 
