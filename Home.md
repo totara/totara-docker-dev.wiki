@@ -1,16 +1,16 @@
 ## Requirements
 
 #### Linux
-* [Docker](https://docs.docker.com/engine/install/)
-* [Docker-compose](https://docs.docker.com/compose/install)
+1. [Docker](https://docs.docker.com/engine/install/)
+1. [Docker-compose](https://docs.docker.com/compose/install)
 
 #### MacOS
-* [Docker](https://docs.docker.com/engine/install/)
-* [Mutagen](./Mutagen)
+1. [Docker](https://docs.docker.com/engine/install/)
+1. [Mutagen](./Mutagen)
 
 #### Windows
-* [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
-* [Docker](https://docs.docker.com/engine/install/)
+1. [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
+1. [Docker](https://docs.docker.com/engine/install/)
 
 ## Installation
 1. Install the required software for your OS listed above
