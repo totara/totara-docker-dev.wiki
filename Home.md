@@ -1,17 +1,22 @@
 ## Requirements
-* [Totara source code](https://help.totaralearning.com/display/IN/Code+repositories)
-* [Docker](https://docs.docker.com/engine/install/)
-* [Docker-compose](https://docs.docker.com/compose/install) (included in Docker for Mac/Windows)
-* At least 3.25GB of RAM for MSSQL
 
-__Recommended for macOS / Windows machines:__
-* [Mutagen](./Mutagen) v0.10.0+ (significantly improves performance)
+#### Linux
+* [Docker](https://docs.docker.com/engine/install/)
+* [Docker-compose](https://docs.docker.com/compose/install)
+
+#### MacOS
+* [Docker](https://docs.docker.com/engine/install/)
+* [Mutagen](./Mutagen)
+
+#### Windows
+* [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
+* [Docker](https://docs.docker.com/engine/install/)
 
 ## Installation
-1. (Optional, recommended for MacOS/Windows) Install [Mutagen](./Mutagen)
+1. Install the required software for your OS listed above
 1. Create a directory that you can clone your Totara sites into (e.g. ```~/totara-sites```)
+1. Clone the [Totara source code](https://help.totaralearning.com/display/TH14/Installing+Totara#InstallingTotara-InstallingTotara) (For Totara employees, see our [BitBucket repository](https://git.totaralearning.com/projects/LEARN/repos/integration)) into your site folder and give it a name (e.g. ```cd ~/totara-sites && git clone REPO_URL totara13```)
 1. Copy the ```.env.dist``` file to ```.env``` and set ```LOCAL_SRC``` to the path to your local Totara site folder (e.g. ```LOCAL_SRC=~/totara-sites```)
-1. Clone the Totara source code into your site folder and give it a name (e.g. ```cd ~/totara-sites && git clone REPO_URL totara13```)
 1. Copy the ```config.php``` file from this repo into your Totara site repo folder (or alternatively create a `config.php` based upon `config.example.php`/`config.php.dist` in the site root)
 1. Run the `tools/set_hosts.sh` script to add all the required host entries to your `/etc/hosts` file
 1. Add the ```bin/``` folder to your paths (e.g. ```PATH=$PATH:/path/to/docker-dev/bin```)
