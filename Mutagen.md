@@ -24,7 +24,7 @@ To activate the use of mutagen copy the file `.use-mutagen.dist` to `.use-mutage
 cp .use-mutagen.dist .use-mutagen
 ```
 
-If you then use the commands `tup` and `tdown` as in the [usage page](#Usage), then the correct sync session is automatically created for you.
+If you then use the commands `tup` and `tdown` (see the [Usage](Usage) page), then the correct sync session is automatically created for you.
 
 ### Monitoring
 
