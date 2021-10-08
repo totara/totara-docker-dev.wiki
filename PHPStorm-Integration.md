@@ -1,5 +1,6 @@
-## Improving Filesystem Performance
+## Performance Improvements
 
+### Faster Indexing
 PHPStorm can be slow when indexing files, and is especially bad when using WSL2 on Windows. It can be made quicker by excluding some directories that we don't need from indexing.
 1. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **Directories**
 1. Enter `*.phar` under **Exclude files**
