@@ -6,7 +6,7 @@ PHPStorm can be slow when indexing files, and is especially bad when using WSL2 
 You can add non-important files and directories to the list of exclusions by copying the contents of [this file](static/PROJECT.xml) into your project's main .iml file,
 which will be located at `.idea/PROJECTNAME.iml` (e.g `~/my-totara-code/engage/.idea/engage.iml`)
 
-This can make the indexing of your project up to 30-40% faster.
+This can make the indexing of your project up to 30-40% faster (on WSL2)
 
 ## Running Unit Tests
 
