@@ -98,6 +98,6 @@ tzsh [container]                  # log into a php container via zsh, i.e. php-7
 
 ## Further Setup
 
-With the above information, you should now be able to set up and use your Totara site.
+With the above information, you should now be able to set up and use your Totara site. ([See here](PHP%20Shell#aliases) for a list of aliases for the PHP containers you can use to get started)
 
 There are many more features and productivity tools that totara-docker-dev has to offer, which can be found in the pages listed in the sidebar on the right.
