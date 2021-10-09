@@ -18,8 +18,9 @@
 1. Clone the [Totara source code](https://help.totaralearning.com/display/TH14/Installing+Totara#InstallingTotara-InstallingTotara) (For Totara employees, see our [BitBucket repository](https://git.totaralearning.com/projects/LEARN/repos/integration)) into your site folder and give it a name (e.g. ```cd ~/totara-sites && git clone REPO_URL totara13```)
 1. Copy the ```.env.dist``` file to ```.env``` and set ```LOCAL_SRC``` to the path to your local Totara site folder (e.g. ```LOCAL_SRC=~/totara-sites```)
 1. Copy the ```config.php``` file from this repo into your Totara site repo folder (or alternatively create a `config.php` based upon `config.example.php`/`config.php.dist` in the site root)
-1. Run the `tools/set_hosts.sh` script to add all the required host entries to your `/etc/hosts` file
 1. Add the ```bin/``` folder to your paths (e.g. ```PATH=$PATH:/path/to/docker-dev/bin```)
+1. _**Windows Only:**_ In an admin command prompt, run `icacls "C:\Windows\System32\drivers\etc\hosts" /grant Users:W` (required for the next step)
+1. Run the `tools/set_hosts.sh` script to add all the required host entries to your `/etc/hosts` file
 1. Configure your terminal to use an [extended font pack](https://github.com/romkatv/nerd-fonts)
 
 ## Usage
