@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/spec" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/tests" isTestSource="true" />
+      <excludeFolder url="file://$MODULE_DIR$/server/theme/legacy/style" />
+      <excludeFolder url="file://$MODULE_DIR$/server/theme/roots/style" />
+      <excludeFolder url="file://$MODULE_DIR$/server/theme/basis/style" />
+      <excludeFolder url="file://$MODULE_DIR$/libraries/required" />
+      <excludeFolder url="file://$MODULE_DIR$/libraries/optional" />
+      <excludeFolder url="file://$MODULE_DIR$/test/behat/extension" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/antivirus" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/bennu" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/dompdf" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/google" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/horde" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/html2text" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/htmlpurifier" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/jabber" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/javascript_polyfill" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/jquery" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/lessphp" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/ltiprovider" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/markdown" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/maxmind" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/mustache" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/password_compat" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/pear" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/php-jwt" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/phpmailer" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/requirejs" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/rtlcss" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/scssphp" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/simplepie" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/tcpdf" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/xhprof" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/yui" />
+      <excludeFolder url="file://$MODULE_DIR$/server/lib/yuilib" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/antivirus" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/bennu" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/dompdf" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/google" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/horde" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/html2text" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/htmlpurifier" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/jabber" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/javascript_polyfill" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/jquery" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/lessphp" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/ltiprovider" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/markdown" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/maxmind" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/mustache" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/password_compat" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/pear" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/php-jwt" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/phpmailer" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/phpunit" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/requirejs" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/rtlcss" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/scssphp" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/simplepie" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/tcpdf" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/xhprof" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/yui" />
+      <excludeFolder url="file://$MODULE_DIR$/lib/yuilib" />
+      <excludeFolder url="file://$MODULE_DIR$/theme/legacy/style" />
+      <excludeFolder url="file://$MODULE_DIR$/theme/roots/style" />
+      <excludeFolder url="file://$MODULE_DIR$/theme/basis/style" />
+      <excludePattern pattern="*.phar" />
+      <excludePattern pattern="*vendor" />
+      <excludePattern pattern="*node_modules" />
+      <excludePattern pattern="*build" />
+      <excludePattern pattern="*.min.*" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
