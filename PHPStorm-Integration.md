@@ -27,7 +27,7 @@ This can make the indexing of your project up to 30-40% faster.
 7.  Select a PHP container under **Service**, e.g. **php-7.3-debug**
 8.  Click **OK**
 8. Untick **Visible only for this project**
-10.  (Optional) Set **Lifecycle** to **Connect to existing container** - this means starting a test run will be slightly quicker, with the tradeoff being that you can only run one test suite at once
+10.  Set **Lifecycle** to **Connect to existing container**
 11.  Your CLI interpreter should look something like this:
 
 ![CLI Interpreters window](images/phpstorm-cli-interpreters.png)
