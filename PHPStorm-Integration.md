@@ -16,7 +16,7 @@ This can make the indexing of your project up to 30-40% faster.
 2. Under **CLI Interpreter**, click the **...** button
 3. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
 4. Select **Docker Compose**
-5. Under **Server**, click **New** and add a new Docker daemon using **Unix socket**, then click **OK**
+5. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS (E.g. **Unix socket** on Linux, **Docker for Windows** on Windows), then click **OK**
 
 ![Add Docker daemon window](images/phpstorm-docker-daemon.png)
 
