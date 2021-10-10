@@ -34,15 +34,15 @@ This can make the indexing of your project up to 30-40% faster.
 
 12.   Click **OK**
 13.   For **CLI Interpreter**, select the interpreter you just added and click **OK**
-14.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = `LOCAL_SRC` and **Remote Path** = `REMOTE_SRC` from your docker-dev `.env` file
+14.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = `LOCAL_SRC` and **Remote Path** = `REMOTE_SRC` from your docker-dev `.env` file. (If using Windows & WSL, then the **Local Path** value must be prefixed with `//wsl$/Ubuntu`)
 
 ![Path mappings window](images/phpstorm-path-mappings.png)
 
 15. Go to **PHP > Test Frameworks**
 16. Add a test framework, selecting **PHPUnit by Remote Interpreter**
 17. Select the interpreter you added and click **OK**
-18.    Set **Path to script** to be `/var/www/totara/src/SITENAME/test/phpunit/vendor/autoload.php`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be omitted). ***Note:*** For Totara 12 or older, this will need to be `/var/www/totara/src/SITENAME/vendor/autoload.php`
-19.    Set **Default configuration file** under **Test Runner** to be `/var/www/totara/src/SITENAME/test/phpunit/phpunit.xml`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be ommitted). ***Note:*** For Totara 12 or older, this will need to be `/var/www/totara/src/SITENAME/phpunit.xml`
+18. Set **Path to script** to be `/var/www/totara/src/SITENAME/test/phpunit/vendor/autoload.php`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be omitted). ***Note:*** For Totara 12 or older/Moodle, this will need to be `/var/www/totara/src/SITENAME/vendor/autoload.php`
+19. Set **Default configuration file** under **Test Runner** to be `/var/www/totara/src/SITENAME/test/phpunit/phpunit.xml`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be ommitted). ***Note:*** For Totara 12/Moodle or older, this will need to be `/var/www/totara/src/SITENAME/phpunit.xml`
 
 ![Test frameworks window](images/phpstorm-test-frameworks.png)
 
