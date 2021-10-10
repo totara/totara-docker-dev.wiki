@@ -57,7 +57,7 @@ You should now be able to run unit tests directly from within PHPStorm. If you s
 **Important Note:** If you are using Linux (not including WSL), make sure that the correct `HOST_IP` value is defined in your `.env` file that is located in the root of your docker-dev repo. You will likely need to set it to `172.17.0.1`, otherwise you will not be able to debug requests from the browser. See the `.env` file for more information.
 
 1. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP > Servers**
-2. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `73`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
+2. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `74`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
 3. Tick **Shared** (next to **Name**) 
 4. Tick **Use path mappings**, and set the absolute path on the server to be `/var/www/totara/src` (or `/var/www/totara/src/SITENAME` if you have multiple sites set up)
 
