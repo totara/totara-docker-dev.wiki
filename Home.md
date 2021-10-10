@@ -11,6 +11,7 @@
 #### Windows
 1. [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
 1. [Docker](https://docs.docker.com/engine/install/)
+1. [Windows Terminal](https://www.microsoft.com/en-nz/p/windows-terminal/9n0dx20hk701) (Optional, but recommended)
 
 ## Installation
 _**Note:**_ On Windows, these next steps will need to be done within your WSL2 Ubuntu terminal/filesystem
