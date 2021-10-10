@@ -11,6 +11,7 @@ This can make the indexing of your project up to 30-40% faster.
 ## Running Unit Tests
 
 **Important Note:** You will need to have already installed PHPUnit for your site as per [these instructions](../PHPUnit).
+**Windows Note:** Setting up remote interpreters is currently broken on Windows - see #172
 
 1. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP**
 2. Under **CLI Interpreter**, click the **...** button
