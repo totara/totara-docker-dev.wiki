@@ -24,7 +24,7 @@ This can make the indexing of your project up to 30-40% faster.
 
 ![Docker compose configuration window](images/phpstorm-docker-compose-configuration.png)
 
-7.  Select a PHP container under **Service**, e.g. **php-7.3-debug**
+7.  Select a PHP container under **Service**, e.g. **php-7.4-debug**
 8.  Click **OK**
 8. Untick **Visible only for this project**
 10.  Set **Lifecycle** to **Connect to existing container**
