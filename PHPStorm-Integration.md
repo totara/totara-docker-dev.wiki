@@ -10,7 +10,7 @@ This can make the indexing of your project up to 30-40% faster.
 
 ## Running Unit Tests
 
-**Important Note:** You will need to have already installed PHPUnit for your site as per [these instructions](../PHPUnit).
+**Important Note:** You will need to have already installed PHPUnit for your site as per [these instructions](PHPUnit).
 
 **Windows Note:** Setting up remote interpreters is currently broken on Windows (see [#172](https://github.com/totara/totara-docker-dev/issues/172))
 
