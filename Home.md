@@ -23,7 +23,7 @@ _**Note:**_ On Windows, these next steps will need to be done within your WSL2 U
 1. Add the `bin/` folder to your paths (e.g. `PATH=$PATH:/path/to/docker-dev/bin`)
 1. _**Windows Only:**_ In an elevated Windows command prompt, run `icacls C:\Windows\System32\drivers\etc\hosts /grant Users:W` (required for the next step)
 1. Run the `tools/set_hosts.sh` script to add all the required host entries to your `/etc/hosts` file
-1. Configure your terminal to use an [extended font pack](https://github.com/romkatv/nerd-fonts)
+1. Configure your terminal to use an [extended font pack](https://github.com/romkatv/nerd-fonts/raw/master/patched-fonts/SourceCodePro/Regular/complete/Sauce%20Code%20Pro%20Nerd%20Font%20Complete.ttf) (full font list available [here](https://github.com/romkatv/nerd-fonts))
 
 ## Usage
 
