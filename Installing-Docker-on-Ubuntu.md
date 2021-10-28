@@ -22,5 +22,8 @@ sudo groupadd docker && \
 sudo usermod -aG docker $USER
 ```
 
-You can copy and paste this into your terminal and run it (requires sudo password)
-Note that you may need to reboot in order for the current user to be able to run the `docker`/`docker-compose` commands in the terminal.
+You can copy and paste this into your terminal and run it (requires sudo password).
+
+Or you can install them manually using the official docs for [Docker Engine](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/).
+
+Note that you may need to reboot after installing in order for the current user to be able to run the `docker`/`docker-compose` commands in the terminal.
