@@ -1,4 +1,4 @@
-You can use this single command to install the latest version of docker and docker-compose on Ubuntu (works on Ubuntu for WSL too):
+You can use this single command to install the latest version of docker and docker-compose on Ubuntu/Debian (works on Ubuntu for WSL too):
 
 ```bash
 sudo apt-get update && \
