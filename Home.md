@@ -1,8 +1,7 @@
 ## Requirements
 
 #### Linux
-1. [Docker](https://docs.docker.com/engine/install/)
-1. [Docker-compose](https://docs.docker.com/compose/install)
+1. [Docker Engine and Docker Compose](Installing-Docker-on-Ubuntu)
 
 #### MacOS
 1. [Docker](https://docs.docker.com/engine/install/)
