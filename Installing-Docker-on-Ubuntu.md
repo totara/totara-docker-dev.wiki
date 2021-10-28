@@ -1,4 +1,4 @@
-You can use this single command to install the latest version of docker and docker-compose on Ubuntu
+You can use this single command to install the latest version of docker and docker-compose on Ubuntu:
 
 ```bash
 sudo apt-get update && \
