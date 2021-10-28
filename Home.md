@@ -1,16 +1,18 @@
 ## Requirements
 
-#### Linux
-1. [Docker Engine and Docker Compose](Installing-Docker-on-Ubuntu)
+### Linux
+_**Note:** For Ubuntu users, you can use [this easy script to install everything in one go](Installing-Docker-on-Ubuntu)._
+1. [Docker Engine](https://docs.docker.com/engine/install/)
+1. [Docker Compose](https://docs.docker.com/compose/install/)
 
-#### MacOS
+### MacOS
 1. [Docker](https://docs.docker.com/engine/install/)
 1. [Mutagen](./Mutagen)
 
-#### Windows
-1. [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
-1. [Docker](https://docs.docker.com/engine/install/)
+### Windows
 1. [Windows Terminal](https://www.microsoft.com/en-nz/p/windows-terminal/9n0dx20hk701) (Optional, but recommended)
+1. [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
+1. [Docker Engine and Docker Compose](Installing-Docker-on-Ubuntu) (installed within Ubuntu for WSL2)
 
 ## Installation
 _**Note:**_ On Windows, these next steps will need to be done within your WSL2 Ubuntu terminal/filesystem
