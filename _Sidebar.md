@@ -1,6 +1,7 @@
 ## [Getting Started](Home)
 
 - [Requirements](Home#Requirements)
+  - [Installing Docker on Ubuntu](Installing-Docker-on-Ubuntu)
 - [Installation](Home#Installation)
 - [Mutagen Installation](Mutagen) (important for MacOS)
 
