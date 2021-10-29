@@ -1,18 +1,20 @@
 ## Performance Improvements
 
 ### Faster Indexing
-PHPStorm can be slow when indexing files, and is especially bad when using WSL2 on Windows. It can be made quicker by excluding some directories that we don't need from indexing.
+PHPStorm can be slow when indexing Totara project files due to the sheer amount of code we have. It can be made quicker by excluding some directories that we don't need from indexing.
 
 You can add non-important files and directories to the list of exclusions by copying the contents of [this file](static/PROJECT.xml) into your project's main .iml file,
 which will be located at `.idea/PROJECTNAME.iml` (e.g `~/my-totara-code/engage/.idea/engage.iml`)
 
 This can make the indexing of your project up to 30-40% faster.
 
+## Windows Compatibility
+
+It is possible to [run Linux GUI apps within WSL](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#existing-wsl-install). You will need to install PHPStorm within Ubuntu on WSL (rather than directly on the Windows host) in order for the PHPUnit and XDebug integrations documented below to work correctly.
+
 ## Running Unit Tests
 
 **Important Note:** You will need to have already installed PHPUnit for your site as per [these instructions](PHPUnit).
-
-**Windows Note:** Setting up remote interpreters is currently broken on Windows (see [#172](https://github.com/totara/totara-docker-dev/issues/172))
 
 1. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP**
 2. Under **CLI Interpreter**, click the **...** button
@@ -36,7 +38,7 @@ This can make the indexing of your project up to 30-40% faster.
 
 12.   Click **OK**
 13.   For **CLI Interpreter**, select the interpreter you just added and click **OK**
-14.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = `LOCAL_SRC` and **Remote Path** = `REMOTE_SRC` from your docker-dev `.env` file. (If using Windows & WSL, then the **Local Path** value must be prefixed with `//wsl$/Ubuntu`)
+14.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = `LOCAL_SRC` and **Remote Path** = `REMOTE_SRC` from your docker-dev `.env` file.
 
 ![Path mappings window](images/phpstorm-path-mappings.png)
 
@@ -54,7 +56,7 @@ You should now be able to run unit tests directly from within PHPStorm. If you s
 
 ## Debugging via XDebug
 
-1. _**Linux/WSL Only:**_ Set the `HOST_IP` variable in your `.env` file to be `172.17.0.1`
+1. _**Linux Only:**_ Set the `HOST_IP` variable in your `.env` file to be `172.17.0.1`
 2. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP > Servers**
 3. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `74`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
 4. Tick **Shared** (next to **Name**) 
