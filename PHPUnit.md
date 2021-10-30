@@ -2,13 +2,15 @@ Running PHPUnit from the command line is relatively simple.
 
 Log into one of the PHP containers:
 ```bash
-cd sitefolder # must run the command from the root of your Totara repo
-tzsh php-7.3 # or other php containers, as mentioned above
+# must run the command from the root of your Totara repo
+cd sitefolder
+tzsh php
 ```
 
 Initiate the PHPUnit setup:
 ```bash
-installunit # See shell/default-aliases.sh for what this alias does
+# See shell/default-aliases.sh for what this alias does
+installunit
 ```
 
 Run tests:
