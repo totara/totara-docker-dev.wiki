@@ -19,8 +19,7 @@ sudo apt-get install -y docker-ce docker-ce-cli containerd.io && \
 sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose && \
 sudo chmod +x /usr/local/bin/docker-compose && \
 sudo groupadd docker -f && \
-sudo usermod -aG docker $USER && \
-sudo service docker start
+sudo usermod -aG docker $USER
 ```
 
 You can copy and paste this into your terminal and run it (requires sudo password).
