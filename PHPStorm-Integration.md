@@ -14,39 +14,38 @@ You will need to install [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h3
 
 ## Running Unit Tests
 
-**Important Note:** You will need to have already installed PHPUnit for your site as per [these instructions](PHPUnit).
-
-1. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP**
-2. Under **CLI Interpreter**, click the **...** button
-3. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
-4. Select **Docker Compose**
-5. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS (E.g. **Unix socket** on Linux, **Docker for Windows** on Windows), then click **OK**
+1. Install PHPUnit for your site as per [these instructions](PHPUnit).
+2. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP**
+3. Under **CLI Interpreter**, click the **...** button
+4. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
+5. Select **Docker Compose**
+6. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS (E.g. **Unix socket** on Linux, **Docker for Windows** on Windows), then click **OK**
 
 ![Add Docker daemon window](images/phpstorm-docker-daemon.png)
 
-6. Add Configuration files, with the files being: (in the following order) `docker-dev/docker-compose.yml`, and `docker-dev/compose/php.yml` (where `docker-dev` is the path of this docker-dev respository on your machine)
+7. Add Configuration files, with the files being: (in the following order) `docker-dev/docker-compose.yml`, and `docker-dev/compose/php.yml` (where `docker-dev` is the path of this docker-dev respository on your machine)
 
 ![Docker compose configuration window](images/phpstorm-docker-compose-configuration.png)
 
-7.  Select a PHP container under **Service**, e.g. **php-7.4-debug**
-8.  Click **OK**
-8. Untick **Visible only for this project**
-10.  Set **Lifecycle** to **Connect to existing container**
-11.  Your CLI interpreter should look something like this:
+8.  Select a PHP container under **Service**, e.g. **php-7.4-debug**
+9.  Click **OK**
+10. Untick **Visible only for this project**
+11.  Set **Lifecycle** to **Connect to existing container**
+12.  Your CLI interpreter should look something like this:
 
 ![CLI Interpreters window](images/phpstorm-cli-interpreters.png)
 
-12.   Click **OK**
-13.   For **CLI Interpreter**, select the interpreter you just added and click **OK**
-14.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = `LOCAL_SRC` and **Remote Path** = `REMOTE_SRC` from your docker-dev `.env` file.
+13.   Click **OK**
+14.   For **CLI Interpreter**, select the interpreter you just added and click **OK**
+15.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = `LOCAL_SRC` and **Remote Path** = `REMOTE_SRC` from your docker-dev `.env` file.
 
 ![Path mappings window](images/phpstorm-path-mappings.png)
 
-15. Go to **PHP > Test Frameworks**
-16. Add a test framework, selecting **PHPUnit by Remote Interpreter**
-17. Select the interpreter you added and click **OK**
-18. Set **Path to script** to be `/var/www/totara/src/SITENAME/test/phpunit/vendor/autoload.php`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be omitted). ***Note:*** For Totara 12 or older/Moodle, this will need to be `/var/www/totara/src/SITENAME/vendor/autoload.php`
-19. Set **Default configuration file** under **Test Runner** to be `/var/www/totara/src/SITENAME/test/phpunit/phpunit.xml`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be ommitted). ***Note:*** For Totara 12/Moodle or older, this will need to be `/var/www/totara/src/SITENAME/phpunit.xml`
+16. Go to **PHP > Test Frameworks**
+17. Add a test framework, selecting **PHPUnit by Remote Interpreter**
+18. Select the interpreter you added and click **OK**
+19. Set **Path to script** to be `/var/www/totara/src/SITENAME/test/phpunit/vendor/autoload.php`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be omitted). ***Note:*** For Totara 12 or older/Moodle, this will need to be `/var/www/totara/src/SITENAME/vendor/autoload.php`
+20. Set **Default configuration file** under **Test Runner** to be `/var/www/totara/src/SITENAME/test/phpunit/phpunit.xml`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be ommitted). ***Note:*** For Totara 12/Moodle or older, this will need to be `/var/www/totara/src/SITENAME/phpunit.xml`
 
 ![Test frameworks window](images/phpstorm-test-frameworks.png)
 
