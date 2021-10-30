@@ -1,7 +1,7 @@
 ## Requirements
 
 ### Linux
-_**Note:** For Ubuntu/Debian users, you can use [this easy script to install everything in one go](Installing-Docker-on-Ubuntu-Debian)._
+_**Note:** For Ubuntu/Debian users, you can use [this easy script to install everything in one go](Installing-Docker-on-Ubuntu-or-Debian)._
 1. [Docker Engine](https://docs.docker.com/engine/install/)
 1. [Docker Compose](https://docs.docker.com/compose/install/)
 
