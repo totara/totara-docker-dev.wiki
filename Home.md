@@ -11,8 +11,8 @@ _**Note:** For Ubuntu/Debian users, you can use [this easy script to install eve
 
 ### Windows
 1. [Windows Terminal](https://www.microsoft.com/en-nz/p/windows-terminal/9n0dx20hk701) (Optional, but recommended)
-1. [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h33v3) (Optional, but recommended for running GUI apps such as PHPStorm)
 1. [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
+1. [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h33v3) (Optional, but recommended for running GUI apps such as PHPStorm)
 1. [Docker Engine and Docker Compose](Installing-Docker-on-Ubuntu-Debian) (installed within Ubuntu for WSL2)
 
 ## Installation
