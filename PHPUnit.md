@@ -8,12 +8,12 @@ tzsh php-7.3 # or other php containers, as mentioned above
 
 Initiate the PHPUnit setup:
 ```bash
-installunit # See shell/totara-aliases.sh for what this alias does
+installunit # See shell/default-aliases.sh for what this alias does
 ```
 
 Run tests:
 ```bash
-# See shell/totara-aliases.sh for what this alias does
+# See shell/default-aliases.sh for what this alias does
 unit # Run all tests
 unit relative/path/to/test.php # Run a single test file
 unit server/totara/core # Run all tests in a directory
