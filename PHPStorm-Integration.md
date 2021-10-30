@@ -10,7 +10,7 @@ This can make the indexing of your project up to 30-40% faster.
 
 ## Windows Compatibility
 
-It is possible to [run Linux GUI apps within WSL](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#existing-wsl-install). You will need to install PHPStorm within Ubuntu on WSL (rather than directly on the Windows host) in order for the PHPUnit and XDebug integrations documented below to work correctly.
+You will need to install [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h33v3) (or a similar WSL GUI app) and PHPStorm within Ubuntu on WSL (rather than directly on the Windows host) in order for the PHPUnit and XDebug integrations documented below to work correctly.
 
 ## Running Unit Tests
 
