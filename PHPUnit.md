@@ -4,7 +4,7 @@ Log into one of the PHP containers:
 ```bash
 # must run the command from the root of your Totara repo
 cd sitefolder
-tzsh php
+tbash php
 ```
 
 Initiate the PHPUnit setup:
