@@ -12,7 +12,7 @@ _**Note:** For Ubuntu/Debian users, you can use [this easy script to install eve
 ### Windows
 1. [Windows Terminal](https://www.microsoft.com/en-nz/p/windows-terminal/9n0dx20hk701) (Optional, but recommended)
 1. [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
-1. [Linux GUI app support for WSL](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps) & [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h33v3) (Requires Windows 11+. Optional, but recommended for running GUI apps such as PHPStorm)
+1. [Linux GUI app support for WSL](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps) & [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h33v3) (Requires Windows 11 - this is required for integrating with PHPStorm)
 1. [Docker Engine and Docker Compose](Installing-Docker-on-Ubuntu-or-Debian) (installed within Ubuntu for WSL2)
 
 ## Installation
