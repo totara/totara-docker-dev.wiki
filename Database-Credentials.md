@@ -13,4 +13,5 @@ DB | Type | Host | Port | User | Password |
 **MariaDB 10.5** | mariadb | mariadb | 3307 | root | root
 **MariaDB 10.4** | mariadb | mariadb104 | 3309 | root | root
 **MariaDB 10.2** | mariadb | mariadb102 | 3302 | root | root
-**Microsoft SQL Server** | mssql | mssql | 1433 | SA | Totara.Mssql1
+**Microsoft SQL Server 2019** | mssql | mssql2019 | 1419 | SA | Totara.Mssql1
+**Microsoft SQL Server 2017** | mssql | mssql | 1433 | SA | Totara.Mssql1
