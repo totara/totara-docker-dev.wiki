@@ -12,7 +12,7 @@ tup selenium-chrome-debug
 You will then need to re-initialise behat:
 ```bash
 cd sitefolder # must run the command from the root of your Totara repo
-tzsh php-7.3 # or other php containers, as mentioned above
+tzsh php-7.4 # or other php containers, as mentioned above
 installbehat
 ```
 Run behat with:
@@ -50,7 +50,7 @@ tscale selenium-chrome 4 # Creates 4 selenium containers for running across 4 th
 Log into one of the PHP containers:
 ```bash
 cd sitefolder # must run the command from the root of your Totara repo
-tzsh php-7.3 # or other php containers, as mentioned above
+tzsh php-7.4 # or other php containers, as mentioned above
 ```
 
 Initiate the behat tests:
