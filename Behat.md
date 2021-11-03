@@ -2,8 +2,7 @@
 
 You can connect to the selenium container via VNC to view what is being executed in the browser, which is very helpful for when writing/fixing tests.
 
-To do this, you need to set your behat host to ```selenium-chrome-debug``` in your config.php.
-If you are using the example config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```false```.
+If you are using the example config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```false```. If you are not using the example config.php, then you'll need to set your behat host to ```selenium-chrome-debug``` in your config.php.
 
 Now start the selenium debug container:
 ```bash
@@ -38,7 +37,9 @@ If the tag isn't specified for the scenario it will run it in headless mode, mea
 
 If you just want to run a suite of behat tests, then it is much faster (and recommended) to run behat in parallel mode (i.e. across multiple threads simultaneously)
 
-To get started, you'll need to start the selenium containers. For the following examples, we are going to run behat across 4 threads. You can adjust this number based on your computers performance.
+If you are using the example config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```true```. If you are not using the example config.php, then you'll need to set your behat host to ```selenium-hub``` in your config.php.
+
+You'll then need to start the selenium containers. For the following examples, we are going to run behat across 4 threads. You can adjust this number based on your computers performance.
 ```bash
 tup selenium-hub
 tscale selenium-chrome 4 # Creates 4 selenium containers for running across 4 threads
@@ -53,9 +54,12 @@ tzsh php-7.3 # or other php containers, as mentioned above
 Initiate the behat tests:
 ```bash
 # See shell/totara-aliases.sh for what these aliases do
-installbehat --parallel=4 # Initiates for 4 threads
+
+# Initiate behat for the number of threads defined in $DOCKER_DEV->behat_parallel_count in config.php
+installbehat
+
 # If you are wanting to run a specific tag, then you can optimise behat for it
-installbehat --parallel=4 --optimise-runs=@totara
+installbehat --optimise-runs=@totara
 ```
 
 Run behat with:
