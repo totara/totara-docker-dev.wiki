@@ -66,19 +66,11 @@ installbehat --optimise-runs=@totara
 
 Run behat with:
 ```bash
-# See shell/totara-aliases.sh for what these aliases do
-
 # Run all scenarios (takes several hours)
 behat
 
-# Run a specific tag
+# Run a specific tag (make sure that you optimiszed the tag via `installbehat --optimise-runs=@totara`)
 behat --tags=@totara
-
-# Run a specific scenario
-behat --name="Name of the scenario"
-
-# Run a specific feature file (the path must be relative to the site root or the full path)
-behat path/to/feature/file
 ```
 To see the status of the selenium containers while they are executing,
 go to __[http://localhost:4444/grid/console](http://localhost:4444/grid/console)__ to view the web console.
