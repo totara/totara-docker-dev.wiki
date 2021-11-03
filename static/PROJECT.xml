@@ -2,6 +2,14 @@
 <module type="WEB_MODULE" version="4">
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/behatrun1" />
+      <excludeFolder url="file://$MODULE_DIR$/behatrun2" />
+      <excludeFolder url="file://$MODULE_DIR$/behatrun3" />
+      <excludeFolder url="file://$MODULE_DIR$/behatrun4" />
+      <excludeFolder url="file://$MODULE_DIR$/behatrun5" />
+      <excludeFolder url="file://$MODULE_DIR$/behatrun6" />
+      <excludeFolder url="file://$MODULE_DIR$/behatrun7" />
+      <excludeFolder url="file://$MODULE_DIR$/behatrun8" />
       <excludeFolder url="file://$MODULE_DIR$/lib/antivirus" />
       <excludeFolder url="file://$MODULE_DIR$/lib/bennu" />
       <excludeFolder url="file://$MODULE_DIR$/lib/dompdf" />
@@ -22,7 +30,6 @@
       <excludeFolder url="file://$MODULE_DIR$/lib/php-jwt" />
       <excludeFolder url="file://$MODULE_DIR$/lib/phpmailer" />
       <excludeFolder url="file://$MODULE_DIR$/lib/phpunit" />
-      <excludeFolder url="file://$MODULE_DIR$/lib/requirejs" />
       <excludeFolder url="file://$MODULE_DIR$/lib/rtlcss" />
       <excludeFolder url="file://$MODULE_DIR$/lib/scssphp" />
       <excludeFolder url="file://$MODULE_DIR$/lib/simplepie" />
@@ -34,6 +41,14 @@
       <excludeFolder url="file://$MODULE_DIR$/libraries/optional" />
       <excludeFolder url="file://$MODULE_DIR$/libraries/required" />
       <excludeFolder url="file://$MODULE_DIR$/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/server/behatrun1" />
+      <excludeFolder url="file://$MODULE_DIR$/server/behatrun2" />
+      <excludeFolder url="file://$MODULE_DIR$/server/behatrun3" />
+      <excludeFolder url="file://$MODULE_DIR$/server/behatrun4" />
+      <excludeFolder url="file://$MODULE_DIR$/server/behatrun5" />
+      <excludeFolder url="file://$MODULE_DIR$/server/behatrun6" />
+      <excludeFolder url="file://$MODULE_DIR$/server/behatrun7" />
+      <excludeFolder url="file://$MODULE_DIR$/server/behatrun8" />
       <excludeFolder url="file://$MODULE_DIR$/server/lib/antivirus" />
       <excludeFolder url="file://$MODULE_DIR$/server/lib/bennu" />
       <excludeFolder url="file://$MODULE_DIR$/server/lib/dompdf" />
@@ -53,7 +68,6 @@
       <excludeFolder url="file://$MODULE_DIR$/server/lib/pear" />
       <excludeFolder url="file://$MODULE_DIR$/server/lib/php-jwt" />
       <excludeFolder url="file://$MODULE_DIR$/server/lib/phpmailer" />
-      <excludeFolder url="file://$MODULE_DIR$/server/lib/requirejs" />
       <excludeFolder url="file://$MODULE_DIR$/server/lib/rtlcss" />
       <excludeFolder url="file://$MODULE_DIR$/server/lib/scssphp" />
       <excludeFolder url="file://$MODULE_DIR$/server/lib/simplepie" />
