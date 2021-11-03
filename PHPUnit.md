@@ -15,11 +15,17 @@ installunit
 
 Run tests:
 ```bash
-# See shell/default-aliases.sh for what this alias does
-unit # Run all tests
-unit relative/path/to/test.php # Run a single test file
-unit server/totara/core # Run all tests in a directory
-unit --group perform # Run tests tagged with a group
+# Run all tests (can take hours!)
+unit
+
+# Run a single test file (the path must be relative to the site root or the full path)
+unit path/to/test.php
+
+# Run all tests in a directory
+unit server/totara/core
+
+# Run tests tagged with a group
+unit --group perform 
 ```
 
 See [this page](PHPStorm%20Integration.md) for instructions on how to run PHPUnit directly within PHPStorm.
