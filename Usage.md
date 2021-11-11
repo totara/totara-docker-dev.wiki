@@ -84,6 +84,7 @@ tdb [options]                     # run common actions for your databases
 tdocker                           # shortcut to general docker-compose ... command
 tdown                             # shutdown all containers
 tgrunt [options]                  # run grunt in container, supports running in subfolders
+tlogs [container]                 # gets live logs for a container (or all containers)
 tngrok [host]                     # shortcut to running ngrok with a Totara host such as totara74.debug or totara56
 tnpm [options]                    # run npm in container, supports running in subfolders
 tpull                             # pull latest images (only those which you already have locally) 
