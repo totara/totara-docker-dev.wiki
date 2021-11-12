@@ -23,14 +23,15 @@ try visiting __http://sitename.totaraXX__ (where `sitename` is the folder name o
 ### Starting Containers
 
 It is recommended to specify the containers you really need.
-The minimum you probably need is the db and the php container of your choice,
-the nginx container is started automatically alongside the php container.
+The minimum you need is the webserver, database and the php container of your choice.
 
 The scripts for the following commands are located in the ```bin/``` folder of this project.
 
 ```bash
-# equivalent to: docker-compose up -d pgsql php-7.3
-tup pgsql php-7.3
+# equivalent to: docker-compose up -d nginx pgsql14 php-8.0
+tup nginx pgsql14 php-8.0
+
+tup apache mysql php-7.2
 ```
 
 If you need additional containers at a later point just run ```tup``` with the container you need:
