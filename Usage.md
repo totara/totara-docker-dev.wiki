@@ -31,6 +31,7 @@ The scripts for the following commands are located in the ```bin/``` folder of t
 # equivalent to: docker-compose up -d nginx pgsql14 php-8.0
 tup nginx pgsql14 php-8.0
 
+# equivalent to: docker-compose up -d apache mysql php-7.2
 tup apache mysql php-7.2
 ```
 
