@@ -21,6 +21,7 @@ _**Note:**_ On Windows, these next steps will need to be done within your WSL2 U
 1. Clone the [Totara source code](https://help.totaralearning.com/display/TH14/Installing+Totara#InstallingTotara-InstallingTotara) (For Totara employees, see our [BitBucket repository](https://git.totaralearning.com/projects/LEARN/repos/integration)) into your site folder and give it a name (e.g. `cd ~/totara-sites && git clone REPO_URL totara13`)
 1. Copy the `.env.dist` file to `.env` (`cp .env.dist .env`)
 1. Within the copied `.env`, set `LOCAL_SRC` to be the full path to your local Totara site folder (e.g. `LOCAL_SRC=/home/USERNAME/totara-sites`)
+1. _**MacOS Only:**_ If using [Mutagen](./Mutagen), set `USE_MUTAGEN` in your `.env` to `USE_MUTAGEN=1`
 1. Copy the `config.php` file from this repo into your Totara site repo folder (or alternatively create a `config.php` based upon `config.example.php`/`config.php.dist` in the site root)
 1. Add the `bin/` folder to your paths (e.g. `PATH=$PATH:/path/to/docker-dev/bin`)
 1. _**Windows Only:**_ In an elevated Windows command prompt, run `icacls C:\Windows\System32\drivers\etc\hosts /grant Users:W` (required for the next step)
