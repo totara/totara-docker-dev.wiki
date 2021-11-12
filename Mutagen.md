@@ -19,9 +19,9 @@ Then start the daemon. This is a background process without the sync does not wo
 ```bash
 mutagen daemon start
 ```
-To activate the use of mutagen copy the file `.use-mutagen.dist` to `.use-mutagen`.
+To activate the use of mutagen, your `.env` file, set the `USE_MUTAGEN` variable to:
 ```bash
-cp .use-mutagen.dist .use-mutagen
+USE_MUTAGEN=1
 ```
 
 If you then use the commands `tup` and `tdown` (see the [Usage](Usage) page), then the correct sync session is automatically created for you.
