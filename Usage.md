@@ -23,7 +23,8 @@ try visiting __http://sitename.totaraXX__ (where `sitename` is the folder name o
 ### Starting Containers
 
 It is recommended to specify the containers you really need.
-The minimum you need is the webserver, database and the php container of your choice.
+The minimum you need is the database and the php container of your choice.
+`nginx` (webserver) will be started by default alongside your DB container. If you wish to use `apache` instead of `nginx`, you will need to `tstop nginx` first, and then `tup apache`.
 
 The scripts for the following commands are located in the ```bin/``` folder of this project.
 
