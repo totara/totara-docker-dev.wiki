@@ -8,12 +8,12 @@
 ## [Usage](Usage)
 
 - Basic [Usage](Usage)
+- [Node.js](Node.js) and [Grunt](Grunt)
+- [PHPUnit](PHPUnit)
+- [Behat](Behat)
+- [Cron](Cron)
+- [Mailcatcher](Mailcatcher) (for viewing emails)
 - [Shell Customisations](PHP%20Shell)
-- Building JS with [Node.js](Node.js) and [Grunt](Grunt)
-- Running [Cron](Cron)
-- Setting up & running [PHPUnit](PHPUnit)
-- Setting up & running [Behat](Behat)
-- Viewing emails with [Mailcatcher](Mailcatcher)
 
 ## Integrations
 - [PHPStorm](PHPStorm%20Integration) Integration
