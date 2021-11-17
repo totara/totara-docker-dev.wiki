@@ -4,17 +4,26 @@ You can connect to the selenium container via VNC to view what is being executed
 
 If you are using the example config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```false```. If you are not using the example config.php, then you'll need to set your behat host to ```selenium-chrome-debug``` in your config.php.
 
+`cd` into your site's directory:
+```bash
+cd sitefolder
+```
+
 Now start the selenium debug container:
 ```bash
 tup selenium-chrome-debug
 ```
 
+Note that Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
+
 Initiate the behat tests:
 ```bash
-cd sitefolder # must run the command from the root of your Totara repo
+tnpm run tui-build-prod # tui build for behat
 tzsh php-7.4 # or any other php container
 installbehat
+purge # purges any cached front end code
 ```
+
 Run behat with:
 ```bash
 # Run a specific scenario
