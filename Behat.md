@@ -9,12 +9,12 @@ Now start the selenium debug container:
 tup selenium-chrome-debug
 ```
 
-Note that Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
+**Totara 13+ Note:** Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
 
 Initiate the behat tests:
 ```bash
 cd sitefolder # must run the command from the root of your Totara repo
-tnpm run tui-build-prod # tui build for behat
+tnpm run tui-build-prod # t13+ only - tui build for behat
 tzsh php-7.4 # or any other php container
 purge # purges any cached front end code
 installbehat
@@ -53,12 +53,12 @@ tup selenium-hub
 tscale selenium-chrome 4 # Creates 4 selenium containers for running across 4 threads
 ```
 
-Note that Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
+**Totara 13+ Note:** Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
 
 Log into one of the PHP containers:
 ```bash
 cd sitefolder # must run the command from the root of your Totara repo
-tnpm run tui-build-prod # tui build for behat
+tnpm run tui-build-prod # t13+ only - tui build for behat
 tzsh php-7.4 # or any other php container
 purge # purges any cached front end code
 ```
