@@ -4,11 +4,6 @@ You can connect to the selenium container via VNC to view what is being executed
 
 If you are using the example config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```false```. If you are not using the example config.php, then you'll need to set your behat host to ```selenium-chrome-debug``` in your config.php.
 
-`cd` into your site's directory:
-```bash
-cd sitefolder
-```
-
 Now start the selenium debug container:
 ```bash
 tup selenium-chrome-debug
@@ -18,10 +13,11 @@ Note that Behat uses the production tui build files, and not the development one
 
 Initiate the behat tests:
 ```bash
+cd sitefolder # must run the command from the root of your Totara repo
 tnpm run tui-build-prod # tui build for behat
 tzsh php-7.4 # or any other php container
-installbehat
 purge # purges any cached front end code
+installbehat
 ```
 
 Run behat with:
@@ -50,16 +46,21 @@ If you just want to run a suite of behat tests, then it is much faster (and reco
 
 If you are using the example config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```true```. If you are not using the example config.php, then you'll need to set your behat host to ```selenium-hub``` in your config.php.
 
-You'll then need to start the selenium containers. For the following examples, we are going to run behat across 4 threads. You can adjust this number based on your computers performance.
+You'll then need to start the selenium containers. For the following examples, we are going to run behat across 4 threads. You can adjust this number based on your computer's performance.
+
 ```bash
 tup selenium-hub
 tscale selenium-chrome 4 # Creates 4 selenium containers for running across 4 threads
 ```
 
+Note that Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
+
 Log into one of the PHP containers:
 ```bash
 cd sitefolder # must run the command from the root of your Totara repo
+tnpm run tui-build-prod # tui build for behat
 tzsh php-7.4 # or any other php container
+purge # purges any cached front end code
 ```
 
 Initiate the behat tests:
