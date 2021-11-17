@@ -34,7 +34,7 @@ behat --tags=@totara
 In a VNC client, connect using the following credentials to view the scenario running:
 Host | Port | Password |
 --- | --- | ---
-localhost | 5901 | secret
+localhost | 5902 | secret
 
 If you can't see the scenario executing, it may be because the scenario is missing the ```@javascript``` tag.
 If the tag isn't specified for the scenario it will run it in headless mode, meaning selenium won't be used.
