@@ -30,3 +30,29 @@ Connections                   ttl     opn     rt1     rt5     p50     p90
 ```
 
 Now you can access the site using the url shown in "Forwarding", in this example `https://a123-b12-c34-56-78.au.ngrok.io`. The url is accessible publicly so make sure you shutdown ngrok if you don't use it anymore (Ctrl-C).
+
+## Permanent URL
+
+If your ngrok account is on a pro subscription, you can also specify what you want the URL to be, instead of getting a random one every time.
+This is especially helpful when setting up complex integrations (such as with Microsoft Teams) that you don't want to have to set up again every time you restart ngrok.
+
+**Example command:**
+```bash
+tngrok yoursite.totara74 my-public-totara-site
+```
+Which will give you a publicly accessible URL at `https://my-public-totara-site.REGION.ngrok.io`.
+
+## XDebug & Ngrok
+
+XDebug and Ngrok work together out of the box! This means that you can debug any external connections coming into your Totara site from an external source, such as an OAuth2 authentication request coming from an external integration for example.
+
+As long as you have XDebug [integrated with PHPStorm](https://github.com/totara/totara-docker-dev/wiki/PHPStorm%20Integration#debugging-via-xdebug)/your IDE of choice, you can simply specify a `.debug` URL for your host like this:
+
+```bash
+tngrok yoursite.totara74.debug
+```
+
+And just make sure you are listening for connections in your IDE. Simple really!
+
+
+
