@@ -36,9 +36,10 @@ Host | Port | Password |
 --- | --- | ---
 localhost | 5902 | secret
 
+If you want to view a summary of the errors for the previous run, you can simply run `behatlogs` within the container.
+
 If you can't see the scenario executing, it may be because the scenario is missing the ```@javascript``` tag.
 If the tag isn't specified for the scenario it will run it in headless mode, meaning selenium won't be used.
-
 
 ## Running Behat in parallel
 
@@ -82,6 +83,9 @@ behat
 # Run a specific tag (make sure that you optimiszed the tag via `installbehat --optimise-runs=@totara`)
 behat --tags=@totara
 ```
+
+If you want to view a summary of the errors for the previous run, you can simply run `behatlogs` within the container.
+
 To see the status of the selenium containers while they are executing,
 go to __[http://localhost:4444/grid/console](http://localhost:4444/grid/console)__ to view the web console.
 
