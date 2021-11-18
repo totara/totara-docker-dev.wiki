@@ -13,8 +13,10 @@ By default, there is a `totara-aliases.sh` file that has a few helpers to get yo
 * `unit` - runs PHPUnit
 * `installbehat` - runs a helper script for installing Behat
 * `behat` - runs a helper script for running Behat
+* `behatlogs` - outputs the behat error logs from the last run
 * `createcourse` - creates a course
 * `createuser` - create user(s)
+* `config_var` - extract a `$CFG` variable from the site config.php. For example, you can go `cd $(config_var dataroot)`, which will take you to the dataroot folder.
 
 Feel free to add your own `.sh`/`.bash` files into the `shell` directory.
 
