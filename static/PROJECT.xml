@@ -145,7 +145,6 @@
       <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/polyfill-ctype" />
       <excludeFolder url="file://$MODULE_DIR$/vendor/symfony/symfony" />
       <excludeFolder url="file://$MODULE_DIR$/vendor/twig/twig" />
-      <excludePattern pattern="*.phar" />
       <excludePattern pattern="*build" />
       <excludePattern pattern="*.min.*" />
     </content>
