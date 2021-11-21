@@ -18,6 +18,7 @@
 ## Integrations
 - [Ngrok](Ngrok) (for making your site publicly accessible)
 - [PHPStorm](PHPStorm%20Integration) Integration
+  - [Performance improvements](PHPStorm%20Integration#performance-improvements)
   - [Automated testing](PHPStorm%20Integration#running-unit-tests) integration
   - [XDebug](PHPStorm%20Integration#debugging-via-xdebug) setup
   - [Database](PHPStorm%20Integration#viewing-your-databases) tools
