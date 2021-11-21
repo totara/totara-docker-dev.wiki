@@ -1,3 +1,13 @@
+## Performance Improvements
+
+### Faster Indexing
+PHPStorm can be slow when indexing Totara project files due to the sheer amount of code we have. It can be made quicker by excluding some directories that we don't need from indexing.
+
+You can add non-important files and directories to the list of exclusions by copying the contents of [this file](static/PROJECT.xml) into your project's main .iml file,
+which will be located at `.idea/PROJECTNAME.iml` (e.g `~/my-totara-code/engage/.idea/engage.iml`)
+
+This can make the indexing of your project up to 30-40% faster.
+
 ## Windows Compatibility
 
 You will need to install [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h33v3) (or a similar WSL GUI app) and PHPStorm within Ubuntu on WSL (rather than directly on the Windows host) in order for the PHPUnit and XDebug integrations documented below to work correctly.
