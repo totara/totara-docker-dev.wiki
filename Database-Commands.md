@@ -21,9 +21,8 @@ CREATE DATABASE my_totara_db DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 ```
 
 ### MySQL 8
-Change `CONTAINER` to your container (e.g. `mysql8` or `mariadb106`)
 ```bash
-tdocker exec CONTAINER mysql -u root -p"root"
+tdocker exec mysql8 mysql -u root -p"root"
 ```
 ```sql
 CREATE DATABASE my_totara_db DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_as_cs;
