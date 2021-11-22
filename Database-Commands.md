@@ -29,7 +29,7 @@ CREATE DATABASE my_totara_db DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
 
 ### MariaDB 10.6+
 ```bash
-tdocker exec mysql8 mysql -u root -p"root"
+tdocker exec mariadb106 mysql -u root -p"root"
 ```
 ```sql
 CREATE DATABASE my_totara_db DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_as_cs;
