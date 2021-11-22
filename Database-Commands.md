@@ -11,22 +11,22 @@ tdocker exec pgsqlXX psql -U postgres
 CREATE DATABASE my_totara_db;
 ```
 
-### MySQL 8 & MariaDB 10.6+
-Change `CONTAINER` to your container (e.g. `mysql8` or `mariadb106`)
-```bash
-tdocker exec CONTAINER mysql -u root -p"root"
-```
-```sql
-CREATE DATABASE my_totara_db DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_as_cs;
-```
-
-### MySQL 5.7, MariaDB 10.5 and earlier
+### MySQL 5.7 & MariaDB
 Change `CONTAINER` to your container (e.g. `mysql` or `mariadb104`)
 ```bash
 tdocker exec CONTAINER mysql -u root -p"root"
 ```
 ```sql
 CREATE DATABASE my_totara_db DEFAULT CHARACTER SET utf8 COLLATE utf8_bin;
+```
+
+### MySQL 8
+Change `CONTAINER` to your container (e.g. `mysql8` or `mariadb106`)
+```bash
+tdocker exec CONTAINER mysql -u root -p"root"
+```
+```sql
+CREATE DATABASE my_totara_db DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_as_cs;
 ```
 
 ### Microsoft SQL Server 2017
