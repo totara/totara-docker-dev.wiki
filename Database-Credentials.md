@@ -7,11 +7,11 @@ DB | Type | Host | Port | User | Password |
 **PostresSQL 10** | pgsql | pgsql10 | 5410 | postgres
 **PostresSQL 9.6** | pgsql | pgsql96 | 5496 | postgres
 **PostresSQL 9.3** | pgsql | pgsql93 | 5493 | postgres
-**MySQL 8** | mysql | mysql8 | 3308 | root | root
-**MySQL 5.7** | mysql | mysql | 3306 | root | root
+**MySQL 8** | mysqli | mysql8 | 3308 | root | root
+**MySQL 5.7** | mysqli | mysql | 3306 | root | root
 **MariaDB 10.6** | mariadb | mariadb106 | 3310 | root | root
 **MariaDB 10.5** | mariadb | mariadb | 3307 | root | root
 **MariaDB 10.4** | mariadb | mariadb104 | 3309 | root | root
 **MariaDB 10.2** | mariadb | mariadb102 | 3302 | root | root
-**Microsoft SQL Server 2019** | mssql | mssql2019 | 1419 | SA | Totara.Mssql1
-**Microsoft SQL Server 2017** | mssql | mssql | 1433 | SA | Totara.Mssql1
+**Microsoft SQL Server 2019** | mssql/sqlsrv | mssql2019 | 1419 | SA | Totara.Mssql1
+**Microsoft SQL Server 2017** | mssql/sqlsrv | mssql | 1433 | SA | Totara.Mssql1
