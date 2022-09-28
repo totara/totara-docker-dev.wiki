@@ -12,6 +12,7 @@
 - **[PHPUnit](PHPUnit)**
 - **[Behat](Behat)**
 - **[Cron](Cron)**
+- [Machine Learning](Machine Learning)
 - [Mailcatcher](Mailcatcher) (for viewing emails)
 - [Shell Customisations](PHP%20Shell)
 
