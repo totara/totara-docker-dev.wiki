@@ -6,10 +6,15 @@ _**Note:** For Ubuntu/Debian users, you can use [this easy script to install eve
 1. [Docker Compose](https://docs.docker.com/compose/install/)
 
 ### MacOS
-1. [Docker](https://docs.docker.com/engine/install/)
-1. [Mutagen](./Mutagen)
+1. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+1. [Mutagen](./Mutagen) (install extension for better performance)
 
 ### Windows
+1. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+1. [Mutagen](./Mutagen) (install extension for better performance)
+
+or alternatively:
+
 1. [Windows Terminal](https://www.microsoft.com/en-nz/p/windows-terminal/9n0dx20hk701) (Optional, but recommended)
 1. [Ubuntu for WSL2](https://www.microsoft.com/en-nz/p/ubuntu/9nblggh4msv6)
 1. [Linux GUI app support for WSL](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps) & [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h33v3) (Requires Windows 11 - this is required for integrating with PHPStorm)
