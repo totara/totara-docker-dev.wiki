@@ -66,3 +66,5 @@ services:
   selenium-chrome-debug:
     image: seleniarm/standalone-chromium:106.0
 ```
+
+Then just `tup` your containers as usual.
