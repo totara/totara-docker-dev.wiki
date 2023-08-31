@@ -2,7 +2,32 @@ To speed up filesystem performance on MacOS you can use a two-way-sync tool call
 
 It runs in the background and keeps syncing your files onto a mounted volume inside your docker containers. It's pretty performant and the delay is minimal even if you change a lot of files at once.
 
-To install mutagen on Mac OS you can use homebrew, or alternatively [download the appropriate release file](https://github.com/havoc-io/mutagen/releases)
+To install mutagen on Mac OS you have two options:
+
+1. Use Docker Desktop extension (recommended)
+2. Standalone installation (use homebrew, or alternatively [download the appropriate release file](https://github.com/havoc-io/mutagen/releases)
+
+## Docker Desktop extension (recommended)
+
+The latest version of Docker Desktop supports extensions. There is an official Mutagen extension which makes using mutagen with the containers very easy.
+
+Instructions:
+1. Set up the docker dev as usual (using the regular mounts)
+2. Install the extension from the marketplace
+3. Create a new cache (choose same folder as LOCAL_SRC of your .env file)
+4. When creating the cache just choose the default ownership settings
+4. Set the context by running this CLI command: `docker context use desktop-linux-mutagen`
+5. Wait until the cache is fully setup
+6. Start the docker containers with `tup` as usual
+7. The cache should now be in use
+
+For more details check out the Mutagen extension documentation: https://mutagen.io/documentation/docker-desktop-extension
+
+## Standalone (deprecated)
+
+This method instals mutagen as a service (daemon) and uses our own implementation of what the extension offers.
+
+**Note that this is deprecated and will be removed in a future version.**
 
 ```bash
 brew install havoc-io/mutagen/mutagen
