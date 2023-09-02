@@ -1,6 +1,6 @@
 ## Multiarch images (experimental)
 
-Docker dev should work mostly out of the box on Macs with ARM chip.
+Docker dev should work mostly out of the box on Macs with Apple Silicon (ARM).
 
 There are some prebuilt images available with arm64 support which are preferred over the standard images as they'll be more performant.
 
