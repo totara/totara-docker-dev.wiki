@@ -9,6 +9,8 @@ _**Note:** For Ubuntu/Debian users, you can use [this easy script to install eve
 1. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 1. [Mutagen](./Mutagen) (install extension for better performance)
 
+* If you are on a newer Mac with M1 or M2 chip check out: [Apple Silicon support](Apple-Silicon-support)
+
 ### Windows
 1. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 1. [Mutagen](./Mutagen) (install extension for better performance)
