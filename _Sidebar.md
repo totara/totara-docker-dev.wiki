@@ -29,4 +29,4 @@
 - [Database Commands](Database%20Commands)
 - [Database Credentials](Database%20Credentials)
 - [Customising Containers](Customising%20Containers)
-- [Mac with ARM chip (M1 / M2)](Docker-dev-on-Mac-with-ARM-chip-(M1---M2))
+- [Apple Silicon support](Apple-Silicon-support)
