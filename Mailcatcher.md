@@ -28,4 +28,4 @@ services:
       - "9090:1080"
 ```
 
-Now access the maildev instance with `http://localhost:9090`. The config.php entry is the same as for mailcatcher above.
+Now access the maildev instance with http://localhost:9090. The config.php entry is the same as for mailcatcher above.
