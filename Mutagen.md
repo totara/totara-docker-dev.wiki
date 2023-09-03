@@ -7,6 +7,8 @@ To install mutagen on Mac OS you have two options:
 1. Use Docker Desktop extension (recommended)
 2. Standalone installation
 
+**Performance tip:** The more files mutagen has to watch and keep it sync the longer it takes to sync the changes to the Docker containers. By limiting the number of sites to one or max two you'll keep this in check. Switching between different branches on one checkout rather than having mulitple sites up for different branches seems to be the better choice.
+
 ## Docker Desktop extension (recommended)
 
 The latest version of Docker Desktop supports extensions. There is an official Mutagen extension which makes using mutagen with the containers very easy.
