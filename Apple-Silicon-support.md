@@ -68,3 +68,15 @@ services:
 ```
 
 Then just `tup` your containers as usual.
+
+### Known issues
+
+Mssql 2017 and 2019 do not support the ARM architecture, same with the official MySQL 5.7 image. You can however use the unofficial image listed in the yml file above but please be aware that it's an **older** version of 5.7.
+
+Currently Docker hub does not support building for multiple architecture. The images need to be built by hand and pushed up manually. 
+
+At least for every release we'll push up new images but if you want the latest versions you'd have to build it locally yourself.
+
+### Build images
+
+To build the images follow these instructions: https://medium.com/geekculture/docker-build-with-mac-m1-d668c802ab96
