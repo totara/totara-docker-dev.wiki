@@ -4,7 +4,17 @@ The site cron task can be manually run by logging into a php container and runni
 cron # Alias for php admin/cli/cron.php
 ```
 
-You can also use the cron containers to run the cron automatically using crontab. Just create your own crontab files within the `cron.d` folder and start a cron container like:
+You can also use the cron containers to run the cron automatically using crontab. 
+
+**Prerequisite:** Create your own crontab file within the `cron.d` folder. Copy the example file and adjust the paths in there. For every instance you'd want to run the cron for there needs to be a line in there with the correct paths.
+
+Example:
+```
+# If 17.totara80 is what you are using
+* * * * *   cd /var/www/totara/src/17 && php server/admin/cli/cron.php > /proc/1/fd/1 2>/proc/1/fd/2
+```
+
+Start a cron container like:
 
 ```bash
 # in the background
