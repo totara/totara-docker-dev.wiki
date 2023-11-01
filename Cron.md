@@ -18,14 +18,14 @@ Start a cron container like:
 
 ```bash
 # in the background
-tup php-7.3-cron
+tup php-7.4-cron
 
 # in the foreground
-tdocker up php-7.3-cron
+tdocker up php-7.4-cron
 
 # access the logs anytime with
-tdocker logs -f php-7.3-cron
+tdocker logs -f php-7.4-cron
 
 # stop a daemonized cron container
-tstop php-7.3-cron
+tstop php-7.4-cron
 ```
