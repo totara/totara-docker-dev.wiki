@@ -7,7 +7,7 @@ _**Note:** For Ubuntu/Debian users, you can use [this easy script to install eve
 
 ### MacOS
 1. [Docker Desktop](https://www.docker.com/products/docker-desktop/) plus [Mutagen](./Mutagen) (install extension for better performance)
-1. Alternatively: [Rancher Desktop](https://www.docker.com/products/docker-desktop/) plus [Mutagen](./Mutagen) (use classic approach)
+1. Alternatively: [Rancher Desktop](https://rancherdesktop.io/) plus [Mutagen](./Mutagen) (use classic approach)
 
 *If you are on a newer Mac with M1 or M2 chip check out: [Apple Silicon support](Apple-Silicon-support)
 
