@@ -9,29 +9,26 @@ To install mutagen on Mac OS you have two options:
 
 **Performance tip:** The more files mutagen has to watch and keep it sync the longer it takes to sync the changes to the Docker containers. By limiting the number of sites to one or max two you'll keep this in check. Switching between different branches on one checkout rather than having mulitple sites up for different branches seems to be the better choice.
 
-## Docker Desktop extension (recommended)
+## Docker Desktop extension
 
-The latest version of Docker Desktop supports extensions. There is an official Mutagen extension which makes using mutagen with the containers very easy.
+If you are using Docker Desktop then we recommend to use a [Synchronized file share (powered by Mutagen)](https://docs.docker.com/desktop/synchronized-file-sharing/).
+
+
 
 Instructions:
 1. Set up the docker dev as usual (using the regular mounts)
-2. Install the extension from the marketplace
-3. Create a new cache (choose same folder as LOCAL_SRC of your .env file)
-4. When creating the cache just choose the default ownership settings
-4. Set the context by running this CLI command: `docker context use desktop-linux-mutagen`
-5. Wait until the cache is fully setup
+2. Set up a synchronized file share (choose same folder as LOCAL_SRC of your .env file)
+5. Wait until the file share is fully setup
 6. Start the docker containers with `tup` as usual
-7. The cache should now be in use
+7. The file share should now be in use
 
-For more details check out the Mutagen extension documentation: https://mutagen.io/documentation/docker-desktop-extension
+## Standalone (classic)
 
-## Standalone (deprecated)
+This is the recommended method if you have an older Docker Desktop version (without Synchronized file share support) or if you use **[Rancher Desktop](https://rancherdesktop.io/)**.
 
-This method instals mutagen as a service (daemon) and uses our own implementation of what the extension offers.
+This method installs mutagen as a service (daemon) and uses our own implementation of what the extension offers.
 
 To install either use homebrew (see below), or alternatively [download the appropriate release file](https://github.com/havoc-io/mutagen/releases).
-
-**Note that this is deprecated and will be removed in a future version.**
 
 ```bash
 brew install havoc-io/mutagen/mutagen
