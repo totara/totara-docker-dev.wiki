@@ -3,7 +3,7 @@
 - [Requirements](Home#Requirements)
   - Ubuntu/Debian/WSL: [Installing Docker on Ubuntu/Debian](Installing-Docker-on-Ubuntu-or-Debian)
   - MacOS: [Mutagen Installation](Mutagen)
-- [Installation](Home#Installation)
+- [Installation](Installation)
 
 ## [Usage](Usage)
 
