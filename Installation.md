@@ -19,7 +19,7 @@ We recommend to install Docker-dev within a WSL2 environment.
 
 1. Install [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install) (e.g. with Ubuntu)
 1. Install [Docker and Docker Compose](https://docs.docker.com/engine/install/ubuntu/) within your WSL2 distribution
-1. Follow step 1 - 7 as described in the previous section
+1. Follow step 1 - 7 as described in the previous section, needs to be done within your WSL2 Ubuntu terminal/filesystem
 1. In an elevated Windows command prompt, run `icacls C:\Windows\System32\drivers\etc\hosts /grant Users:W` (required for the next step)
 1. Run the `tools/set_hosts.sh` script from this repo to add all the required host entries to your `/etc/hosts` file
 1. Configure your terminal to use an [extended font pack](https://github.com/romkatv/nerd-fonts/raw/master/patched-fonts/SourceCodePro/Regular/complete/Sauce%20Code%20Pro%20Nerd%20Font%20Complete.ttf) (full font list available [here](https://github.com/romkatv/nerd-fonts))
