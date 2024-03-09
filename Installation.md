@@ -21,7 +21,7 @@ We recommend to install Docker-dev within a WSL2 environment.
 1. Install [Docker and Docker Compose](https://docs.docker.com/engine/install/ubuntu/) within your WSL2 distribution
 1. Follow step 1 - 7 as described in the previous section, needs to be done within your WSL2 Ubuntu terminal/filesystem
 1. Configure your terminal to use an [extended font pack](https://github.com/romkatv/nerd-fonts/raw/master/patched-fonts/SourceCodePro/Regular/complete/Sauce%20Code%20Pro%20Nerd%20Font%20Complete.ttf) (full font list available [here](https://github.com/romkatv/nerd-fonts))
-1. [Edit your hosts file](https://www.wikihow.com/Edit-the-Hosts-File-on-Windows) in Windows and add the hosts you'd like to user for accessing docker-dev (e.e. `totara74 totara74.debug totara74.behat`)
+1. [Edit your hosts file](https://www.wikihow.com/Edit-the-Hosts-File-on-Windows) in Windows and add the hosts you'd like to use for accessing docker-dev (e.e. `totara74 totara74.debug totara74.behat`)
 
 ### Set up your IDE (e.g. PhpStorm)
 
