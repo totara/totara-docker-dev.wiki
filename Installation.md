@@ -17,7 +17,7 @@
 
 We recommend to install Docker-dev within a WSL2 environment.
 
-1. [Install WSL2 (e.g. with Ubuntu)](https://learn.microsoft.com/en-us/windows/wsl/install)
+1. Install [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install) (e.g. with Ubuntu)
 1. Install [Docker and Docker Compose](https://docs.docker.com/engine/install/ubuntu/) within your WSL2 distribution
 1. Follow step 1 - 7 as described in the previous section
 1. In an elevated Windows command prompt, run `icacls C:\Windows\System32\drivers\etc\hosts /grant Users:W` (required for the next step)
