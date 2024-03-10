@@ -4,7 +4,7 @@
 
 1. Clone this repo (e.g. to ~/docker-dev)
 1. Create a directory that you can clone your Totara sites into (`mkdir ~/totara-sites`)
-1. Clone the [Totara source code](https://help.totaralearning.com/display/TH14/Installing+Totara#InstallingTotara-InstallingTotara) (For Totara employees, see our [BitBucket repository](https://git.totaralearning.com/projects/LEARN/repos/integration)) into your site folder and give it a name (e.g. `cd ~/totara-sites && git clone REPO_URL totara13`)
+1. Clone the [Totara source code](https://totara.help/docs/installing-totara#getting-the-code) (For Totara employees, see our [BitBucket repository](https://git.totaralearning.com/projects/LEARN/repos/integration)) into your site folder and give it a name (e.g. `cd ~/totara-sites && git clone REPO_URL totara13`)
 1. In the docker folder copy the `.env.dist` file to `.env` (`cp .env.dist .env`)
 1. Within the copied `.env`, set `LOCAL_SRC` to be the full path to your local Totara site folder (e.g. `LOCAL_SRC=/home/USERNAME/totara-sites`)
 1. Copy the `config.php` file from this repo into your Totara site repo folder (or alternatively create a `config.php` based upon `config.example.php`/`config.php.dist` in the site root)
