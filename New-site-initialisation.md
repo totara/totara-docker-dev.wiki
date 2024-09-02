@@ -2,7 +2,7 @@ The following is basic usage for creating a new Totara instance in `~/totara-sit
 
 Replace `<directory name>` with the name of new site. It needs to be URL-safe.
 
-If you are part of the Totara team please use the internal Git repository url, otherwise please refer to [our help site](https://totara.help/docs/installing-totara#getting-the-code) for more information on how to gain access to the source code. Replace the <repository url> with the correct url.
+If you are part of the Totara team please use the internal Git repository url, otherwise please refer to [our help site](https://totara.help/docs/installing-totara#getting-the-code) for more information on how to gain access to the source code. Replace the `<repository url>` with the correct url.
 ```
 cd ~/totara-sites
 git clone <repository url> <directory name>
