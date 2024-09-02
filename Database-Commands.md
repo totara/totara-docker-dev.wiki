@@ -1,6 +1,6 @@
 The following commands can be used to directly access the database you want to manipulate.
 
-Note that there is an existing `tdb` command that can do all this for you.
+Note that there is an existing `tdb` command that can do all this for you: `tdb shell`.
 
 ### PostgreSQL
 
