@@ -30,6 +30,6 @@ In the zsh session, install the site:
 install
 ```
 
-Now visit http://<directory name>.totara81/ - happy developing!
+Now visit http://`<directory name>`.totara81/ - happy developing!
 
 If this page is inaccurate for `integration` branch due to minimum version updates or other issues, please update it.
