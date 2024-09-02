@@ -8,6 +8,7 @@
 ## [Usage](Usage)
 
 - Basic [Usage](Usage)
+- [New site](New-site-initialisation) init
 - **[Node.js](Node.js)** and [Grunt](Grunt)
 - **[PHPUnit](PHPUnit)**
 - **[Behat](Behat)**
