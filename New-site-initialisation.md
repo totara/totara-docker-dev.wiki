@@ -1,9 +1,11 @@
 The following is basic usage for creating a new Totara instance in `~/totara-sites`. You may need to adjust for older Totara versions.
 
 Replace `<directory name>` with the name of new site. It needs to be URL-safe.
+
+If you are part of the Totara team please use the internal Git repository url, otherwise please refer to [our help site](https://totara.help/docs/installing-totara#getting-the-code) for more information on how to gain access to the source code. Replace the <repository url> with the correct url.
 ```
 cd ~/totara-sites
-git clone ssh://git@git.totaralearning.com:7999/learn/shared.git <directory name>
+git clone <repository url> <directory name>
 cd <directory name>
 cp ~/docker-dev/config.php ./
 ~/docker-dev/tools/set_hosts.sh
