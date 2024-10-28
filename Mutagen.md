@@ -11,7 +11,7 @@ To install mutagen on Mac OS you have two options:
 
 ## Standalone (classic)
 
-This is the recommended method if you have an older Docker Desktop version (without Synchronized file share support) or if you use **[Rancher Desktop](https://rancherdesktop.io/)**.
+This is the recommended method if you use [Rancher Desktop](https://rancherdesktop.io/) or have an older Docker Desktop version (without Synchronized file share support).
 
 This method installs mutagen as a service (daemon) and uses our own implementation of what the extension offers.
 
