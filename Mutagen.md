@@ -4,23 +4,10 @@ It runs in the background and keeps syncing your files onto a volume inside your
 
 To install mutagen on Mac OS you have two options:
 
-1. Use Docker Desktop extension (recommended)
-2. Standalone installation
+1. Standalone installation in conjunction with Rancher Desktop (recommended)
+2. Use Docker Desktop extension (Docker Desktop needs a licence)
 
 **Performance tip:** The more files mutagen has to watch and keep it sync the longer it takes to sync the changes to the Docker containers. By limiting the number of sites to one or max two you'll keep this in check. Switching between different branches on one checkout rather than having mulitple sites up for different branches seems to be the better choice.
-
-## Docker Desktop extension
-
-If you are using Docker Desktop then we recommend to use a [Synchronized file share (powered by Mutagen)](https://docs.docker.com/desktop/synchronized-file-sharing/).
-
-
-
-Instructions:
-1. Set up the docker dev as usual (using the regular mounts)
-2. Set up a synchronized file share (choose same folder as LOCAL_SRC of your .env file)
-5. Wait until the file share is fully setup
-6. Start the docker containers with `tup` as usual
-7. The file share should now be in use
 
 ## Standalone (classic)
 
@@ -81,3 +68,14 @@ You can use the session id or any part of the paths to monitor the session, for 
 ```bash
 mutagen sync monitor totara
 ```
+
+## Docker Desktop extension
+
+If you are using Docker Desktop then we recommend to use a [Synchronized file share (powered by Mutagen)](https://docs.docker.com/desktop/synchronized-file-sharing/).
+
+Instructions:
+1. Set up the docker dev as usual (using the regular mounts)
+2. Set up a synchronized file share (choose same folder as LOCAL_SRC of your .env file)
+5. Wait until the file share is fully setup
+6. Start the docker containers with `tup` as usual
+7. The file share should now be in use
