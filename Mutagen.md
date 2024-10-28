@@ -2,10 +2,10 @@ To speed up filesystem performance on MacOS you can use a two-way-sync tool call
 
 It runs in the background and keeps syncing your files onto a volume inside your docker containers. It's pretty performant and the delay is minimal even if you change a lot of files at once.
 
-To install mutagen on Mac OS you have two options:
+To make use of mutagen on Mac OS you have two options:
 
 1. Standalone installation in conjunction with Rancher Desktop (recommended)
-2. Use Docker Desktop extension (Docker Desktop needs a licence)
+2. Use Docker Desktop with Synchronized File Share (uses mutagen under the hood, Docker Desktop needs a licence)
 
 **Performance tip:** The more files mutagen has to watch and keep it sync the longer it takes to sync the changes to the Docker containers. By limiting the number of sites to one or max two you'll keep this in check. Switching between different branches on one checkout rather than having mulitple sites up for different branches seems to be the better choice.
 
