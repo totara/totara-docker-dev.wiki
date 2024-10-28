@@ -14,8 +14,6 @@ _**Note:** For Ubuntu/Debian users, you can use [this easy script to install eve
 ### Windows
 Recommended: [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install)
 
-Alternatively: [Docker Desktop](https://www.docker.com/products/docker-desktop/) + [Mutagen](./Mutagen) (install extension for better performance)
-
 ## Installation
 
 **See the [Installation page](./Installation) for installation instructions.**
