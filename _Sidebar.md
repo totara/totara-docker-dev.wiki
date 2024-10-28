@@ -1,7 +1,7 @@
 ## [Getting Started](Home)
 
 - [Requirements](Home#Requirements)
-  - Ubuntu/Debian/WSL: [Installing Docker on Ubuntu/Debian](Installing-Docker-on-Ubuntu-or-Debian)
+  - Ubuntu/Debian/WSL: [Installing Docker on Ubuntu/Debian](Installing-Docker-on-Ubuntu-or-Debian-(also-WSL-on-Windows))
   - MacOS: [Mutagen Installation](Mutagen)
 - [Installation](Installation)
 
