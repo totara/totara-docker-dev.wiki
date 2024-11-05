@@ -9,7 +9,6 @@ There are some prebuilt images available with arm64 support which are preferred 
 To make use of those create a file `arm.yml` in the `custom` folder of your docker dev directory with the following contents:
 
 ```
-version: "3.7"
 services:
 
   mysql:
@@ -56,6 +55,24 @@ services:
 
   php-8.1-debug:
     image: totara/docker-dev-php81-debug:multiarch
+
+  php-8.2:
+    image: totara/docker-dev-php82:multiarch
+
+  php-8.2-cron:
+    image: totara/docker-dev-php82-cron:multiarch
+
+  php-8.2-debug:
+    image: totara/docker-dev-php82-debug:multiarch
+
+  php-8.3:
+    image: totara/docker-dev-php83:multiarch
+
+  php-8.3-cron:
+    image: totara/docker-dev-php83-cron:multiarch
+
+  php-8.3-debug:
+    image: totara/docker-dev-php83-debug:multiarch
     
   selenium-hub:
     image: seleniarm/hub:4.5.3-20221025
