@@ -15,7 +15,7 @@ This is the recommended method if you use [Rancher Desktop](https://rancherdeskt
 
 This method installs mutagen as a service (daemon) and uses our own implementation of what the extension offers.
 
-For mutagen to fully work together with Rancher Desktop make sure you create a symlink to the docker executable (try with sudo if you get a permission error):
+For mutagen to fully work together with **Rancher Desktop** make sure you create a symlink to the docker executable (try with sudo if you get a permission error):
 
 ```bash
 ln -s ~/.rd/bin/docker /usr/local/bin/docker
