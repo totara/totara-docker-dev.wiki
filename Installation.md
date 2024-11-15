@@ -4,7 +4,7 @@
 
 ### Install Docker (only Linux)
 
-1. Follow the instructions to [install Docker and Docker Compose](../Installing-Docker-on-Ubuntu-or-Debian-(also-WSL-on-Windows))
+1. Follow the instructions to [install Docker and Docker Compose](./Installing-Docker-on-Ubuntu-or-Debian-(also-WSL-on-Windows))
 1. Log out of the terminal and log back in to make sure the Docker setup has been fully applied.
 1. Try running `docker run hello-world`. If the installation of Docker was all successful Docker should pull the image and run it. 
 1. Test whether `docker compose help` works.
@@ -43,7 +43,7 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 1. Add the `~/totara-docker-dev/bin` folder to your PATH environment variable, e.g. by adding the following to your `~/.bashrc` or `~/.zshrc` file: `export PATH="$HOME/totara-docker-dev/bin:$PATH"`
 1. Copy the file template config.php from your totara-docker-dev folder to your Totara codebase, `cp ~/totara-docker-dev/config.php ~/totara-sites/integration`
 1. Run the `tools/set_hosts.sh` script to add all required host entries to your `/etc/hosts` file: `sh ~/totata-docker-dev/tools/set_hosts.sh` (you will have to enter your password)
-1. **Only for Mac OS:** If you are using a Mac with Apple Silicon (M1/2/3/4 chip) follow the steps on [Apple Silicon support](../Apple-Silicon-support) to create a custom docker-compose file `~/totara-docker-dev/custom/arm.yml`
+1. **Only for Mac OS:** If you are using a Mac with Apple Silicon (M1/2/3/4 chip) follow the steps on [Apple Silicon support](./Apple-Silicon-support) to create a custom docker-compose file `~/totara-docker-dev/custom/arm.yml`
 1. Run the following command to test whether everything is working: `tup php-8.3 pgsql13`
 1. Now make sure the mutagen file synchronisation is running with `mutagen sync monitor totara`. It might take a while for the initial synchronisation to finish. You should see the status "Watching for changes" which marks a successful sync.
 1. If PHP is not installed (check with php -v) then install it as it’s needed for some of our helper scripts:
