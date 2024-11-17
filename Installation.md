@@ -45,7 +45,7 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 1. Run the `tools/set_hosts.sh` script to add all required host entries to your `/etc/hosts` file: `sh ~/totata-docker-dev/tools/set_hosts.sh` (you will have to enter your password)
 1. **Only for Mac OS:** If you are using a Mac with Apple Silicon (M1/2/3/4 chip) follow the steps on [Apple Silicon support](./Apple-Silicon-support) to create a custom docker-compose file `~/totara-docker-dev/custom/arm.yml`
 1. Run the following command to test whether everything is working: `tup php-8.3 pgsql13`
-1. Now make sure the mutagen file synchronisation is running with `mutagen sync monitor totara`. It might take a while for the initial synchronisation to finish. You should see the status "Watching for changes" which marks a successful sync.
+1. **Only for Mac OS:** Now make sure the mutagen file synchronisation is running with `mutagen sync monitor totara`. It might take a while for the initial synchronisation to finish. You should see the status "Watching for changes" which marks a successful sync.
 1. If PHP is not installed (check with php -v) then install it as it’s needed for some of our helper scripts:
 1. Mac OS Install via Homebrew ([see also](https://medium.com/@ahmedazier/the-ultimate-guide-to-installing-php-on-macbook-pro-m1-21ff9173eb3d)): `brew install php` and verify with `php -v`
 1. Linux: `sudo apt-get update && sudo apt-get install php-cli`, verify with `php -v`.
