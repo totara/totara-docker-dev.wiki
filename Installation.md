@@ -32,10 +32,10 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 
 ### Set up docker-dev
 1. If you have not created an **SSH key** yet, use [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to create one (make sure you use a strong password for your private key).
-1. Go to [GitHub - totara/totara-docker-dev](https://github.com/totara/totara-docker-dev) and log into your Github account
+1. Log into your Github account
 1. Add your **public SSH key** to your **Github** account
 1. Open a terminal
-1. **Clone** the repository: `git clone git@github.com:totara/totara-docker-dev.git ~/totara-docker-dev`
+1. **Clone** this repository: `git clone git@github.com:totara/totara-docker-dev.git ~/totara-docker-dev`
 1. In your `~/totara-docker-dev` directory copy the `.env.dist` file to `.env`: `cp .env.dist .env`
 1. Edit the file (e.g. `nano .env`) and change the following lines:
 1. Set `LOCAL_SRC` to your totara-sites folder, e.g. `/Users/USERNAME/totara-sites`
@@ -71,7 +71,7 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 
 1. Run the following from **within your Ubuntu distro**
 1. If you have not created an **SSH key** yet, use [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to create one (make sure you use a strong password for your private key).
-1. Go to https://github.com/totara/totara-docker-dev and log into your Github account
+1. Log into your Github account
 1. Add your **public SSH key** to your **Github** account
 1. **Clone** the repository: `git clone git@github.com:totara/totara-docker-dev.git ~/totara-docker-dev`
 1. In your `~/totara-docker-dev` directory copy the `.env.dist` file to `.env`: `cp .env.dist .env`
