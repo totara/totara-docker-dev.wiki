@@ -14,7 +14,7 @@
 1. Try running `docker run hello-world`. If the installation of Docker was all successful Docker should pull the image and run it. 
 1. Test whether `docker compose help` works.
 
-### Install Rancher Desktop (only for Mac OS)
+### Install Rancher Desktop (_**MacOS Only**_)
 
 1. Install **[Rancher Desktop](https://rancherdesktop.io/)** (do **not** install **Docker Desktop** otherwise it will create conflicts)
 1. You won’t need Kubernetes so you can disable it during installation
