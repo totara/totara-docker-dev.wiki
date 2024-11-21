@@ -1,4 +1,4 @@
-## [Getting Started](Home)
+## Getting Started
 
 - [Installation](Installation)
 - [New site initialisation](New-site-initialisation) 
