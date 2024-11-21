@@ -1,13 +1,13 @@
-# Installation instructions
+### Contents
 
 * [MacOS / Linux](#for-macos--linux)
 * [Windows](#windows)
 
 ***
 
-## For MacOS / Linux
+# For MacOS / Linux
 
-### Install Docker (_**Linux Only**_)
+## Install Docker (_**Linux Only**_)
 
 1. Follow the instructions to [install Docker and Docker Compose](./Installing-Docker-on-Ubuntu-or-Debian-(also-WSL-on-Windows))
 1. Log out of the terminal and log back in to make sure the Docker setup has been fully applied.
@@ -62,6 +62,8 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 ### Further Setup
 
 **See [New Site Initialisation](./New-site-initialisation)**
+
+***
 
 ## Windows
 
