@@ -22,10 +22,10 @@
 1. Open a terminal and run `ln -s ~/.rd/bin/docker /usr/local/bin/docker` (if you get a permissions error try again prefixed with `sudo`. This command ensures mutagen which we’ll install next works without issues.
 1. Open a terminal and try running `docker run hello-world`. If the installation of Rancher was all successful Docker should pull the image and run it. 
 
-### Install Mutagen (Only for Mac OS)
+### Install Mutagen (_**MacOS Only**_)
 Mutagen is a synchronisation tool and enables the set up to perform at much higher levels than with regular Docker volume mounts (they are really slow on Mac OS).
 
-1. Install **[Homebrew](https://brew.sh/)**.
+1. Install **[Homebrew using the CLI](https://brew.sh/)**
 1. Open your terminal and install mutagen using homebrew: `brew install havoc-io/mutagen/mutagen`
 1. Register the mutagen daemon so it starts automatically: `mutagen daemon register`
 1. Start the daemon with: `mutagen daemon start`
@@ -44,18 +44,20 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 1. In your `~/totara-docker-dev` directory copy the `.env.dist` file to `.env`: `cp .env.dist .env`
 1. Edit the file (e.g. `nano .env`) and change the following lines:
 1. Set `LOCAL_SRC` to your totara-sites folder, e.g. `/Users/USERNAME/totara-sites`
-1. **Only for Mac OS:** Set (or add if not exists) this line to enable the use of mutagen: `USE_MUTAGEN=1`
+1. **MacOS Only:** Set (or add if not exists) this line to enable the use of mutagen: `USE_MUTAGEN=1`
 1. Add the `~/totara-docker-dev/bin` folder to your PATH environment variable, e.g. by adding the following to your `~/.bashrc` or `~/.zshrc` file: `export PATH="$HOME/totara-docker-dev/bin:$PATH"`
 1. Copy the file template config.php from your totara-docker-dev folder to your Totara codebase, `cp ~/totara-docker-dev/config.php ~/totara-sites/integration`
 1. Run the `tools/set_hosts.sh` script to add all required host entries to your `/etc/hosts` file: `sh ~/totara-docker-dev/tools/set_hosts.sh` (you will have to enter your password)
-1. **Only for Mac OS:** If you are using a Mac with Apple Silicon (M1/2/3/4 chip) follow the steps on [Apple Silicon support](./Apple-Silicon-support) to create a custom docker-compose file `~/totara-docker-dev/custom/arm.yml`
+1. **MacOS Only:** If you are using a Mac with Apple Silicon (M1/2/3/4 chip) follow the steps on [Apple Silicon support](./Apple-Silicon-support) to create a custom docker-compose file `~/totara-docker-dev/custom/arm.yml`
 1. Run the following command to test whether everything is working: `tup php-8.3 pgsql13`
-1. **Only for Mac OS:** Now make sure the mutagen file synchronisation is running with `mutagen sync monitor totara`. It might take a while for the initial synchronisation to finish. You should see the status "Watching for changes" which marks a successful sync.
+1. **MacOS Only:** Now make sure the mutagen file synchronisation is running with `mutagen sync monitor totara`. It might take a while for the initial synchronisation to finish. You should see the status "Watching for changes" which marks a successful sync.
 1. If PHP is not installed (check with php -v) then install it as it’s needed for some of our helper scripts:
-1. Mac OS Install via Homebrew ([see also](https://medium.com/@ahmedazier/the-ultimate-guide-to-installing-php-on-macbook-pro-m1-21ff9173eb3d)): `brew install php` and verify with `php -v`
-1. Linux: `sudo apt-get update && sudo apt-get install php-cli`, verify with `php -v`.
-1. Download and install the extended font "Hack Nerd Font" to render additional icons in the container shells: [Download site](https://www.nerdfonts.com/font-downloads) or on Mac OS via `brew install font-hack-nerd-font`
-1. Set “Hack Nerd Font” as font for your terminal (in iTerm2 go to Settings → Profiles → Text)
+   * **MacOS:** via Homebrew ([see also](https://medium.com/@ahmedazier/the-ultimate-guide-to-installing-php-on-macbook-pro-m1-21ff9173eb3d)): `brew install php` and verify with `php -v`
+   * **Linux:** `sudo apt-get update && sudo apt-get install php-cli`, verify with `php -v`.
+1. Download and install the extended font "Hack Nerd Font" to render additional icons in the container shells: [Download site](https://www.nerdfonts.com/font-downloads)
+   * **MacOS:** via `brew install font-hack-nerd-font`
+1. Set “Hack Nerd Font” as font for your terminal
+   * **MacOS:** in iTerm2 go to Settings → Profiles → Text
 
 ### Further Setup
 
