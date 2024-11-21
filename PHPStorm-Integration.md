@@ -8,10 +8,6 @@ which will be located at `.idea/PROJECTNAME.iml` (e.g `~/my-totara-code/engage/.
 
 This can make the indexing of your project up to 30-40% faster.
 
-## Windows Compatibility
-
-You will need to install [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h33v3) (or a similar WSL GUI app) and PHPStorm within Ubuntu on WSL (rather than directly on the Windows host) in order for the PHPUnit and XDebug integrations documented below to work correctly.
-
 ## Running Unit Tests
 
 1. Install PHPUnit for your site as per [these instructions](PHPUnit).
@@ -19,7 +15,10 @@ You will need to install [GWSL](https://www.microsoft.com/en-us/p/gwsl/9nl6kd1h3
 3. Under **CLI Interpreter**, click the **...** button
 4. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
 5. Select **Docker Compose**
-6. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS (E.g. **Unix socket** on Linux, **Docker for Windows** on Windows), then click **OK**
+6. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS then click **OK**
+   * MacOS: **Rancher Desktop**, or if you don't have Rancher, **Docker Desktop**
+   * Windows: **Docker for Windows**
+   * Linux: **Unix socket**
 
 ![Add Docker daemon window](images/phpstorm-docker-daemon.png)
 
