@@ -9,3 +9,9 @@ See the getting started docs for seting up docker dev, and see the sidebar for f
 - [Installation](Installation)
 - [New site initialisation](New-site-initialisation) 
 - [Usage & Commands](Usage)
+
+## Contributing
+
+As Totara is an ever-evolving product, the tools and processes for development will change too. If anything isn't working as you'd expect, or if there is something you'd like to improve, please do contribute any improvements back to docker dev. This could be fixing a command, updating some documentation, or adding more containers - anything that helps you and you think would help others!
+
+[See here for contributing guidelines](../blob/master/CONTRIBUTING.md#contribute)
