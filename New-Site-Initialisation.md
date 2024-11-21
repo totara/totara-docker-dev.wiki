@@ -1,6 +1,4 @@
-# New Site Initialisation (All Platforms)
-
-### Install a Totara Instance
+## Install a Totara Instance
 
 The following is basic usage for creating a new Totara instance in `~/totara-sites`. You may need to adjust for older Totara versions.
 
