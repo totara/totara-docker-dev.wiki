@@ -1,14 +1,11 @@
 ## [Getting Started](Home)
 
-- [Requirements](Home#Requirements)
-  - Ubuntu/Debian/WSL: [Installing Docker on Ubuntu/Debian](Installing-Docker-on-Ubuntu-or-Debian-(also-WSL-on-Windows))
-  - MacOS: [Mutagen Installation](Mutagen)
 - [Installation](Installation)
+- [New site initialisation](New-site-initialisation) 
+- [Usage & Commands](Usage)
 
-## [Usage](Usage)
+## Tooling
 
-- [New site](New-site-initialisation) initialisation
-- Basic [Usage](Usage)
 - **[Node.js](Node.js)** and [Grunt](Grunt)
 - **[PHPUnit](PHPUnit)**
 - **[Behat](Behat)**
