@@ -1,8 +1,13 @@
 # Installation instructions
 
-## For Mac OS / Linux
+* [MacOS / Linux](#for-macos--linux)
+* [Windows](#windows)
 
-### Install Docker (only Linux)
+***
+
+## For MacOS / Linux
+
+### Install Docker (_**Linux Only**_)
 
 1. Follow the instructions to [install Docker and Docker Compose](./Installing-Docker-on-Ubuntu-or-Debian-(also-WSL-on-Windows))
 1. Log out of the terminal and log back in to make sure the Docker setup has been fully applied.
@@ -42,7 +47,7 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 1. **Only for Mac OS:** Set (or add if not exists) this line to enable the use of mutagen: `USE_MUTAGEN=1`
 1. Add the `~/totara-docker-dev/bin` folder to your PATH environment variable, e.g. by adding the following to your `~/.bashrc` or `~/.zshrc` file: `export PATH="$HOME/totara-docker-dev/bin:$PATH"`
 1. Copy the file template config.php from your totara-docker-dev folder to your Totara codebase, `cp ~/totara-docker-dev/config.php ~/totara-sites/integration`
-1. Run the `tools/set_hosts.sh` script to add all required host entries to your `/etc/hosts` file: `sh ~/totata-docker-dev/tools/set_hosts.sh` (you will have to enter your password)
+1. Run the `tools/set_hosts.sh` script to add all required host entries to your `/etc/hosts` file: `sh ~/totara-docker-dev/tools/set_hosts.sh` (you will have to enter your password)
 1. **Only for Mac OS:** If you are using a Mac with Apple Silicon (M1/2/3/4 chip) follow the steps on [Apple Silicon support](./Apple-Silicon-support) to create a custom docker-compose file `~/totara-docker-dev/custom/arm.yml`
 1. Run the following command to test whether everything is working: `tup php-8.3 pgsql13`
 1. **Only for Mac OS:** Now make sure the mutagen file synchronisation is running with `mutagen sync monitor totara`. It might take a while for the initial synchronisation to finish. You should see the status "Watching for changes" which marks a successful sync.
@@ -51,6 +56,10 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 1. Linux: `sudo apt-get update && sudo apt-get install php-cli`, verify with `php -v`.
 1. Download and install the extended font "Hack Nerd Font" to render additional icons in the container shells: [Download site](https://www.nerdfonts.com/font-downloads) or on Mac OS via `brew install font-hack-nerd-font`
 1. Set “Hack Nerd Font” as font for your terminal (in iTerm2 go to Settings → Profiles → Text)
+
+### Further Setup
+
+**See [New Site Initialisation](./New-site-initialisation)**
 
 ## Windows
 
@@ -106,30 +115,6 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 1. If you are using **VS Code** as your IDE make sure you have the WSL extension installed. Check out [its documentation](https://code.visualstudio.com/docs/remote/wsl#_from-vs-code) for more information on how to use it
 1. If you are using **PHPStorm** check out [its documentation](https://www.jetbrains.com/help/phpstorm/how-to-use-wsl-development-environment-in-product.html#wsl-general) for more information on how to use it with WSL.
 
-## For all platforms
+### Further Setup
 
-### Install a Totara instance
-
-1. **Windows:** The following commands need to be run from within WSL.
-1. Build the front end assets.
-```
-cd ~/totara-sites/integration
-# the following will build the assets for our TUI framework
-tnpm ci && tnpm run tui-build-dev
-cd server
-# the following will build the legacy assets
-tnpm ci && tgrunt css
-cd ..
-# log into your PHP container
-tzsh php-8.3
-# purge the cache, this is an alias for 'php server/admin/cli/purge_caches.php'
-purge
-# exit the container, or Control-d
-exit
-```
-1. From within your `~/totara-sites/integration` directory run `tdb create` to create a database.
-1. Now log into your container again with `tzsh php-8.3`
-1. Install the site using the alias `install` (which is an alias for `php server/admin/cli/install_database.php` with sensible defaults).
-1. The installation will output the progress on screen showing all the components being installed. This creates all the required tables in the database.
-1. Once this is finished open **[http://integration.totara83/](http://integration.totara83/)** in your browser.
-1. If you can see the login page and can log in with the user admin (password: _admin_) then you’re all set 
+**See [New Site Initialisation](./New-site-initialisation)**
