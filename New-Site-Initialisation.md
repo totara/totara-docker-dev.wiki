@@ -26,7 +26,7 @@ tdb create
 7. Build front end assets
 ```
 tnpm ci
-tnpm run tui-build-dev
+tnpm run tui-build
 cd server
 tnpm ci
 tgrunt css
