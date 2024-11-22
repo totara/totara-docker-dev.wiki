@@ -25,7 +25,7 @@
 ### Install Mutagen (_**MacOS Only**_)
 Mutagen is a synchronisation tool and enables the set up to perform at much higher levels than with regular Docker volume mounts (they are really slow on Mac OS).
 
-1. Install **[Homebrew using the CLI](https://brew.sh/)**
+1. Install **[Homebrew](https://brew.sh/)**
 1. Open your terminal and install mutagen using homebrew: `brew install havoc-io/mutagen/mutagen`
 1. Register the mutagen daemon so it starts automatically: `mutagen daemon register`
 1. Start the daemon with: `mutagen daemon start`
