@@ -15,7 +15,7 @@ services:
     image: seleniarm/hub:4.5.3-20221025
 
   selenium-chrome:
-    image: seleniarm/node-chrome:106.0
+    image: seleniarm/node-chromium:106.0
 
   selenium-chrome-debug:
     image: seleniarm/standalone-chromium:106.0
