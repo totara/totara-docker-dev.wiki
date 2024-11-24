@@ -26,7 +26,3 @@ Then just `tup` your containers as usual.
 ### Known issues
 
 Mssql 2017 and 2019 do not support the ARM architecture, same with the official MySQL 5.7 image. You can however use the unofficial image listed in the yml file above but please be aware that it's an **older** version of 5.7.
-
-### Build images
-
-To build the images follow these instructions: https://medium.com/geekculture/docker-build-with-mac-m1-d668c802ab96
