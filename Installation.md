@@ -42,9 +42,9 @@ Mutagen is a synchronisation tool and enables the set up to perform at much high
 1. Open a terminal
 1. **Clone** this repository: `git clone git@github.com:totara/totara-docker-dev.git ~/totara-docker-dev`
 1. In your `~/totara-docker-dev` directory copy the `.env.dist` file to `.env`: `cp .env.dist .env`
-1. Edit the file (e.g. `nano .env`) and change the following lines:
-1. Set `LOCAL_SRC` to your totara-sites folder, e.g. `/Users/USERNAME/totara-sites`
-1. **MacOS Only:** Set (or add if not exists) this line to enable the use of mutagen: `USE_MUTAGEN=1`
+1. Edit the file (e.g. `vim .env`) and change the following lines:
+   * Set `LOCAL_SRC` to your totara-sites folder, e.g. `/Users/USERNAME/totara-sites`
+   * **MacOS Only:** Set (or add if not exists) this line to enable the use of mutagen: `USE_MUTAGEN=1`
 1. Add the `~/totara-docker-dev/bin` folder to your PATH environment variable, e.g. by adding the following to your `~/.bashrc` or `~/.zshrc` file: `export PATH="$HOME/totara-docker-dev/bin:$PATH"`
 1. Copy the file template config.php from your totara-docker-dev folder to your Totara codebase, `cp ~/totara-docker-dev/config.php ~/totara-sites/integration`
 1. Run the `tools/set_hosts.sh` script to add all required host entries to your `/etc/hosts` file: `sh ~/totara-docker-dev/tools/set_hosts.sh` (you will have to enter your password)
