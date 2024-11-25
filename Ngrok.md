@@ -11,25 +11,27 @@ Once ngrok is set up, you can use the ```tngrok``` command to use it with Totara
 
 **Example command:**
 ```bash
-tngrok yoursite.totara74
+tngrok yoursite.totara83
 ```
 
 You would see something like:
 ```bash
-ngrok by @inconshreveable                                                                                                                                                                                        (Ctrl+C to quit)
+ngrok                                                                                                                                                                                (Ctrl+C to quit)
+
+🔀 Route traffic by anything: https://ngrok.com/r/iep
 
 Session Status                online
-Account                       your.email@address.com (Plan: Free)
-Version                       2.3.40
+Account                       markmetcalfetotara (Plan: Free)
+Version                       3.18.4
 Region                        Australia (au)
 Web Interface                 http://127.0.0.1:4040
-Forwarding                    https://a123-b12-c34-56-78.au.ngrok.io -> https://yoursite.totara74:8443
+Forwarding                    https://2536-219-89-13-234.ngrok-free.app -> https://integration.totara83:8443
 
 Connections                   ttl     opn     rt1     rt5     p50     p90
                               0       0       0.00    0.00    0.00    0.00
 ```
 
-Now you can access the site using the url shown in "Forwarding", in this example `https://a123-b12-c34-56-78.au.ngrok.io`. The url is accessible publicly so make sure you shutdown ngrok if you don't use it anymore (Ctrl-C).
+Now you can access the site using the url shown in "Forwarding", in this example `https://2536-219-89-13-234.ngrok-free.app`. The url is accessible publicly so make sure you shutdown ngrok if you don't use it anymore (Ctrl-C).
 
 ## Permanent URL
 
@@ -38,9 +40,9 @@ This is especially helpful when setting up complex integrations (such as with Mi
 
 **Example command:**
 ```bash
-tngrok yoursite.totara74 my-public-totara-site
+tngrok yoursite.totara83 my-public-totara-site
 ```
-Which will give you a publicly accessible URL at `https://my-public-totara-site.REGION.ngrok.io`.
+Which will give you a publicly accessible URL at `https://my-public-totara-site.ngrok.app`.
 
 ## XDebug & Ngrok
 
@@ -49,7 +51,7 @@ XDebug and Ngrok work together out of the box! This means that you can debug any
 As long as you have XDebug [integrated with PHPStorm](https://github.com/totara/totara-docker-dev/wiki/PHPStorm%20Integration#debugging-via-xdebug)/your IDE of choice, you can simply specify a `.debug` URL for your host like this:
 
 ```bash
-tngrok yoursite.totara74.debug
+tngrok yoursite.totara83.debug
 ```
 
 And just make sure you are listening for connections in your IDE. Simple really!
