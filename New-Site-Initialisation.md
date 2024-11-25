@@ -7,7 +7,7 @@ Replace `<directory name>` with the name of new site. It needs to be URL-safe.
 If you are part of the Totara team please use the internal Git repository url, otherwise please refer to [our help site](https://totara.help/docs/installing-totara#getting-the-code) for more information on how to gain access to the source code. Replace the `<repositoryurl>` with the correct url.
 
 1. **Windows Only:** The following commands need to be run from within WSL
-2. Clone the site
+2. Clone the site. If you've already cloned the site and set up your `config.php`, skip to step 6
 ```
 cd ~/totara-sites
 git clone <repositoryurl> <directory name>
@@ -16,7 +16,7 @@ git clone <repositoryurl> <directory name>
 4. Copy the template `config.php`
 ```
 cd <directory name>
-cp ~/docker-dev/config.php ./
+cp ~/totara-docker-dev/config.php ./
 ```
 5. If you wish to use a different database, edit `config.php` to select the database you wish to use, by commenting and uncommenting lines.
 6. Create a database
