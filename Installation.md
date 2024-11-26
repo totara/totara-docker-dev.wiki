@@ -2,9 +2,8 @@
 
 ### Windows Prerequisites
 
-1. Install [Windows Terminal](https://learn.microsoft.com/en-us/windows/terminal/install)
 1. Install and set up **WSL2** with **Ubuntu** following the instructions on Microsoft's website: https://docs.microsoft.com/en-us/windows/wsl/install
-1. Open Windows Terminal and open a Ubuntu terminal instance 
+1. Open [Windows Terminal](https://learn.microsoft.com/en-us/windows/terminal/install) and open a Ubuntu terminal instance 
 1. Follow the [Ubuntu Prerequisites](#ubuntu-prerequisites)
 
 ### Ubuntu Prerequisites
