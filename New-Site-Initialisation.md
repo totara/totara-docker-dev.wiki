@@ -12,7 +12,7 @@ If you are part of the Totara team please use the internal Git repository url, o
    cd ~/totara-sites
    git clone <repositoryurl> <directory name>
    ```
-3. Set hosts: `~/totara-docker-dev/tools/set_hosts.sh`
+3. Set hosts (if not already defined) by running `sh ~/totara-docker-dev/tools/set_hosts.sh`
 4. Copy the template `config.php`
    ```
    cd <directory name>
