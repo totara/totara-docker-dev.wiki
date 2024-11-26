@@ -28,4 +28,4 @@ unit server/totara/core
 unit --group perform 
 ```
 
-See [this page](PHPStorm%20Integration.md) for instructions on how to run PHPUnit directly within PHPStorm.
+See [this page](./PHPStorm%20Integration#running-unit-tests) for instructions on how to run PHPUnit directly within PHPStorm.
