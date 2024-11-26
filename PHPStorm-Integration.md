@@ -69,7 +69,7 @@ You can trigger your breakpoints when visiting `http://SITENAME.totaraXX.debug/`
 
 1. In the database tool pane, add a new database and select the DBMS you wish to view (e.g. **PostgreSQL** or **MySQL**) under **Data Source**
 
-![PHPStorm Add Database Source](https://github.com/user-attachments/assets/e884b68d-661a-491e-b2a3-cc027ac96980)
+   <img width="350" alt="PHPStorm Add Database Source" src="https://github.com/user-attachments/assets/e884b68d-661a-491e-b2a3-cc027ac96980">
 
 2. Set the **Host** to be `localhost`
 3. Set the **Port**, **User** and **Password** values to be the same as what is listed in [this table](Database%20credentials)
