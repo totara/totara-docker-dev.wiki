@@ -26,6 +26,4 @@ Note that the aliases listed above must be run inside the PHP docker containers 
 
 For the PHP containers, the Oh My Zsh extention is used on top of zsh.
 
-Note that you will need to set your terminal's font to use one of the fonts from [this repo](https://github.com/romkatv/nerd-fonts) in order for some icons to correctly display.
-
 Oh My Zsh is highly configurable - see `shell/.zshrc` for the current configuration and check out the [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) and [powerline10k](https://github.com/romkatv/powerlevel10k) docs for more ideas on what is possible.
