@@ -2,12 +2,10 @@
 
 ### Windows Prerequisites
 
-1. Install and set up **WSL2** following the instructions on Microsoft's website: https://docs.microsoft.com/en-us/windows/wsl/install (Ubuntu is the recommended choice)
-1. Either open the start menu, search and open “Ubuntu” (if you have used this as your distro) or open Windows Terminal (the app called "windows terminal", you may have to install it) and open a terminal to your Linux distro. From this point, all commands will be run inside the terminal.
-1. Follow the instructions to [install Docker and Docker Compose](../Installing-Docker-on-Ubuntu-or-Debian-(also-WSL-on-Windows))
-1. Log out of the terminal and log back in to make sure the Docker setup has been fully applied.
-1. Try running `docker run hello-world`. If the installation of Docker was all successful Docker should pull the image and run it. 
-1. Test whether `docker compose help` works.
+1. Install [Windows Terminal](https://learn.microsoft.com/en-us/windows/terminal/install)
+1. Install and set up **WSL2** with **Ubuntu** following the instructions on Microsoft's website: https://docs.microsoft.com/en-us/windows/wsl/install
+1. Open Windows Terminal and open a Ubuntu terminal instance 
+1. Follow the [Ubuntu Prerequisites](#ubuntu-prerequisites)
 
 ### Ubuntu Prerequisites
 
