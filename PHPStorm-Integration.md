@@ -54,10 +54,11 @@ You should now be able to run unit tests directly from within PHPStorm. If you s
 
 ## Debugging via XDebug
 
-1. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP > Servers**
-2. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
-3. Tick **Shared** (next to **Name**) 
-4. Tick **Use path mappings**, and set the absolute path on the server to be `/var/www/totara/src` (or `/var/www/totara/src/SITENAME` if you have multiple sites set up)
+1. _**Ubuntu & Windows Only:**_ Set the `HOST_IP` variable in your docker-dev `.env` file to be `172.17.0.1`
+2. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP > Servers**
+3. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
+4. Tick **Shared** (next to **Name**) 
+5. Tick **Use path mappings**, and set the absolute path on the server to be `/var/www/totara/src` (or `/var/www/totara/src/SITENAME` if you have multiple sites set up)
 
 <img width="800" alt="PHPStorm Servers configuration" src="https://github.com/user-attachments/assets/c7bad1a7-77b8-4384-9b50-38c01bd8ce68">
 
