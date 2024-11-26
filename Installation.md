@@ -9,6 +9,7 @@
 ### Ubuntu Prerequisites
 
 1. Follow the instructions to [install Docker Engine using the apt repository](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository) from the Docker docs
+1. Add your user to the docker group via `sudo groupadd docker -f && sudo usermod -aG docker $USER`
 1. Log out of the terminal and log back in to make sure the Docker setup has been fully applied.
 1. Try running `docker run hello-world`. If the installation of Docker was all successful Docker should pull the image and run it. 
 1. Test whether `docker compose help` works.
