@@ -49,15 +49,25 @@
    * **Windows:** Update the **hosts** file ([howto](https://www.wikihow.com/Edit-the-Hosts-File-on-Windows)) and add the following to it. Note that you have to edit this file should you check out more sites in parallel (otherwise those are not reachable via sitename.totara83) or you need more PHP versions to be available (5.6 or earlier, or newly added ones). <details><summary>Hosts file example</summary>
       ```
       127.0.0.1 totara74
+      127.0.0.1 totara74.debug
       127.0.0.1 totara80
+      127.0.0.1 totara80.debug
       127.0.0.1 totara81
+      127.0.0.1 totara81.debug
       127.0.0.1 totara82
+      127.0.0.1 totara82.debug
       127.0.0.1 totara83
+      127.0.0.1 totara83.debug
       127.0.0.1 integration.totara74
+      127.0.0.1 integration.totara74.debug
       127.0.0.1 integration.totara80
+      127.0.0.1 integration.totara80.debug
       127.0.0.1 integration.totara81
+      127.0.0.1 integration.totara81.debug
       127.0.0.1 integration.totara82
+      127.0.0.1 integration.totara82.debug
       127.0.0.1 integration.totara83
+      127.0.0.1 integration.totara83.debug
       ```
       </details>
 1. **MacOS Only:** If you are using a Mac with Apple Silicon (M1/2/3/4 chip) follow the steps on [Apple Silicon support](./Apple-Silicon-support) to create a custom docker-compose file `~/totara-docker-dev/custom/arm.yml`
