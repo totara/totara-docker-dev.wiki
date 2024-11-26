@@ -6,7 +6,7 @@ Replace `<directory name>` with the name of new site. It needs to be URL-safe.
 
 If you are part of the Totara team please use the internal Git repository url, otherwise please refer to [our help site](https://totara.help/docs/installing-totara#getting-the-code) for more information on how to gain access to the source code. Replace the `<repositoryurl>` with the correct url.
 
-1. **Windows Only:** The following commands need to be run from within WSL
+1. **Windows Only:** The following commands need to be run from within the WSL instance (i.e Ubuntu Terminal)
 2. Clone the site. *If you've already cloned the site and set up your `config.php`, skip to step 6*
 ```
 cd ~/totara-sites
