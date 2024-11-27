@@ -40,7 +40,7 @@
 1. **Clone** this repository: `git clone git@github.com:totara/totara-docker-dev.git ~/totara-docker-dev`
 1. In your `~/totara-docker-dev` directory copy the `.env.dist` file to `.env`: `cp .env.dist .env`
 1. Edit the file (e.g. `vim .env`) and change the following lines:
-   * Set `LOCAL_SRC` to your totara-sites folder, e.g. `~/totara-sites`
+   * Set `LOCAL_SRC` to your totara-sites folder, e.g. `/Users/mark/totara-sites` or `/home/mark/totara-sites`
    * **MacOS Only:** Uncomment the `#USE_MUTAGEN=1` line to enable the use of mutagen
 1. Add the `~/totara-docker-dev/bin` folder to your PATH environment variable, e.g. by adding the following to your `~/.bashrc` or `~/.zshrc` file: `export PATH="$HOME/totara-docker-dev/bin:$PATH"`
 1. Copy the file template [config.php](https://raw.githubusercontent.com/totara/totara-docker-dev/refs/heads/master/config.php) from your totara-docker-dev folder to your Totara codebase, `cp ~/totara-docker-dev/config.php ~/totara-sites/integration`
