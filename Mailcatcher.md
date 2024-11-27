@@ -10,22 +10,30 @@ Make sure that your config.php contains the following line:
 $CFG->smtphosts = 'mailcatcher:25';
 ```
 
-## Maildev (alternative)
+## MailDev (alternative)
 
-You can also use an alternative tool called Maildev.
+You can also use an alternative tool called [MailDev](https://github.com/maildev/maildev?tab=readme-ov-file#maildev).
 
-https://github.com/maildev/maildev
-
-Just create a new file `custom/mailcatcher.yml` with the following contents:
+Just create a new file `custom/maildev.yml` with the following contents:
 
 ```
-version: "3.7"
 services:
-
   mailcatcher:
     image: maildev/maildev
+    container_name: totara_mailcatcher
     ports:
-      - "9090:1080"
+      - "1080:1080"
+    environment:
+      TZ: ${TIME_ZONE}
+    networks:
+      - totara
 ```
 
-Now access the maildev instance with http://localhost:9090. The config.php entry is the same as for mailcatcher above.
+And change the `config.php` entry to be:
+
+```
+// Redirects any emails sent by the server
+$CFG->smtphosts = 'mailcatcher:1025';
+```
+
+Now access the MailDev instance with http://localhost:1080
