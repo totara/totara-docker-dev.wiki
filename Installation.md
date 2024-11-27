@@ -16,7 +16,7 @@
 
 ### MacOS Prerequisites
 
-1. Install **[Rancher Desktop](https://rancherdesktop.io/)** (do **not** install Docker/Docker Desktop otherwise it will create conflicts!)
+1. Install **[Rancher Desktop](https://rancherdesktop.io/)** (do **not** install Docker Desktop or Docker Engine otherwise it will create conflicts!)
 1. You won’t need Kubernetes so you can disable it during installation
 1. After the installation open the Preferences in Rancher, go to “Virtual Machine” and increase the Hardware limits, if possible at least 8 CPUs and 12 - 16 GB RAM
 1. Open a terminal and run `sudo rm -f /usr/local/bin/docker && sudo ln -s ~/.rd/bin/docker /usr/local/bin/docker`
