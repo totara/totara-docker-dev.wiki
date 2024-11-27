@@ -45,7 +45,7 @@
 1. Add the `~/totara-docker-dev/bin` folder to your PATH environment variable, e.g. by adding the following to your `~/.bashrc` or `~/.zshrc` file: `export PATH="$HOME/totara-docker-dev/bin:$PATH"`
 1. Copy the file template [config.php](https://raw.githubusercontent.com/totara/totara-docker-dev/refs/heads/master/config.php) from your totara-docker-dev folder to your Totara codebase, `cp ~/totara-docker-dev/config.php ~/totara-sites/integration`
 1. Update your `/etc/hosts` file to include the totara host entries
-   * **MacOS & Ubuntu:** Run `sh ~/totara-docker-dev/tools/set_hosts.sh` (requires your sudo password)
+   * **MacOS & Ubuntu:** Run `~/totara-docker-dev/tools/set_hosts.sh` (requires your sudo password)
    * **Windows:** Update the **hosts** file ([howto](https://www.wikihow.com/Edit-the-Hosts-File-on-Windows)) and add the following to it. Note that you have to edit this file should you check out more sites in parallel (otherwise those are not reachable via sitename.totara83) or you need more PHP versions to be available (5.6 or earlier, or newly added ones). <details><summary>Hosts file example</summary>
       ```
       127.0.0.1 totara74
