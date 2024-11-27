@@ -16,10 +16,10 @@
 
 ### MacOS Prerequisites
 
-1. Install **[Rancher Desktop](https://rancherdesktop.io/)** (do **not** install **Docker Desktop** otherwise it will create conflicts)
+1. Install **[Rancher Desktop](https://rancherdesktop.io/)** (do **not** install Docker/Docker Desktop otherwise it will create conflicts!)
 1. You won’t need Kubernetes so you can disable it during installation
 1. After the installation open the Preferences in Rancher, go to “Virtual Machine” and increase the Hardware limits, if possible at least 8 CPUs and 12 - 16 GB RAM
-1. Open a terminal and run `ln -s ~/.rd/bin/docker /usr/local/bin/docker` (if you get a permissions error try again prefixed with `sudo`. This command ensures mutagen which we’ll install next works without issues.
+1. Open a terminal and run `sudo rm -f /usr/local/bin/docker && sudo ln -s ~/.rd/bin/docker /usr/local/bin/docker`
 1. Open a terminal and try running `docker run hello-world`. If the installation of Rancher was all successful Docker should pull the image and run it. 
 1. Install **[Homebrew](https://brew.sh/)**
 1. Open your terminal and install mutagen using homebrew: `brew install havoc-io/mutagen/mutagen`
