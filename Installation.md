@@ -76,10 +76,11 @@
    * **Ubuntu / Windows:** `sudo apt update && sudo apt install php-cli`, verify with `php -v`
 1. Run the following command to test whether everything is working: `tup php-8.3 pgsql13`
 1. **MacOS Only:** Now make sure the mutagen file synchronisation is running with `mutagen sync monitor totara`. It might take a while for the initial synchronisation to finish. You should see the status "Watching for changes" which marks a successful sync.
-1. Download and install the extended font "Hack Nerd Font" to render additional icons in the container shells: [Download site](https://www.nerdfonts.com/font-downloads)
+1. Download and install the extended font “Hack Nerd Font” (or [another nerd font](https://www.nerdfonts.com/font-downloads)) to render additional icons in the container shells
    * **MacOS:** via `brew install font-hack-nerd-font`
    * **Windows:** via [this installer](https://github.com/source-foundry/Hack-windows-installer/releases/latest)
-1. Set “Hack Nerd Font” as font for your terminal
+   * **Ubuntu:** via [this site](https://www.nerdfonts.com/font-downloads)
+1. Set “Hack Nerd Font” (or [another nerd font](https://www.nerdfonts.com/font-downloads)) as your terminal's font
    * **MacOS:** in iTerm2 go to Settings → Profiles → Text
    * **Windows:** in Windows Terminal, go to Settings → Profiles → Ubuntu → Appearance → Font face
 
