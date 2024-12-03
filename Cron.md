@@ -10,6 +10,8 @@ You can also use the cron containers to run the cron automatically using crontab
 
 Example:
 ```
+PATH=$PATH:/usr/bin:/usr/local/bin
+
 # If 17.totara80 is what you are using
 * * * * *   cd /var/www/totara/src/17 && php server/admin/cli/cron.php > /proc/1/fd/1 2>/proc/1/fd/2
 ```
