@@ -42,6 +42,7 @@
 1. Edit the file (e.g. `vim .env`) and change the following lines:
    * Set `LOCAL_SRC` to your totara-sites folder, e.g. `/Users/mark/totara-sites` or `/home/mark/totara-sites`
    * **MacOS Only:** Uncomment the `#USE_MUTAGEN=1` line to enable the use of mutagen
+   * **Linux & Windows**: Follow the instructions to update HOST_IP
 1. Add the `~/totara-docker-dev/bin` folder to your PATH environment variable, e.g. by adding the following to your `~/.bashrc` or `~/.zshrc` file: `export PATH="$HOME/totara-docker-dev/bin:$PATH"`
 1. Copy the file template [config.php](https://raw.githubusercontent.com/totara/totara-docker-dev/refs/heads/master/config.php) from your totara-docker-dev folder to your Totara codebase, `cp ~/totara-docker-dev/config.php ~/totara-sites/integration`
 1. Update your `/etc/hosts` file to include the totara host entries
