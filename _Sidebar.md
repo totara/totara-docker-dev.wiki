@@ -11,7 +11,7 @@
 - [Behat](Behat)
 - [Cron](Cron)
 - [Machine Learning](Machine-Learning)
-- [Mailcatcher](Mailcatcher) (for viewing emails)
+- [MailDev](MailDev) (for viewing emails)
 - [Shell Customisations](PHP%20Shell)
 
 ## Integrations
