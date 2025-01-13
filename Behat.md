@@ -31,10 +31,32 @@ behat path/to/feature/file
 # Run a specific tag
 behat --tags=@totara
 ```
-In a VNC client, connect using the following credentials to view the scenario running:
+
+Open a VNC client and connect to it.
+
+<details><summary>Windows VNC Client Setup</summary>
+
+***
+
+You'll need a VNC client installed if you are on Windows.
+
+[RealVNC](https://www.realvnc.com/en/connect/download/viewer/) and [TightVNC](https://www.tightvnc.com/download.php) are good options.
+
+Connect using the following credentials:
 Host | Port | Password |
 --- | --- | ---
 localhost | 5902 | secret
+***
+</details>
+
+<details><summary>MacOS VNC Client Setup</summary>
+
+***
+
+You can simply open Finder, and press `Cmd+K`, and then enter in `vnc://localhost:5902`, and use `secret` as the password.
+
+***
+</details>
 
 If you want to view a summary of the errors for the previous run, you can simply run `behatlogs` within the container.
 
