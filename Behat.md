@@ -4,6 +4,8 @@ You can connect to the selenium container via VNC to view what is being executed
 
 If you are using the example config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```false```. If you are not using the example config.php, then you'll need to set your behat host to ```selenium-chrome-debug``` in your config.php.
 
+**Mac M1/M2/M3/M4 Important Note:** You'll want to override the default selenium containers for better performance on Apple Silicon. [See here for more information](./Apple-Silicon-support).
+
 Now start the selenium debug container:
 ```bash
 tup selenium-chrome-debug
