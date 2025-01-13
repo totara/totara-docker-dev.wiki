@@ -76,6 +76,8 @@ If you are using the example config.php that comes with docker-dev, simply find 
 
 You'll then need to start the selenium containers. For the following examples, we are going to run behat across 4 threads. You can adjust this number based on your computer's performance.
 
+**Mac M1/M2/M3/M4 Important Note:** You'll want to override the default selenium containers for better performance on Apple Silicon. [See here for more information](./Apple-Silicon-support).
+
 ```bash
 tup selenium-hub
 tscale selenium-chrome 4 # Creates 4 selenium containers for running across 4 threads
