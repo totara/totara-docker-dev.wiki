@@ -34,16 +34,19 @@ behat --tags=@totara
 
 Set up and open a VNC client and connect to it.
 
-<details><summary>MacOS VNC Client Setup</summary>
+<details><summary>MacOS VNC Client Instructions</summary>
 
 ***
 
-You can simply open Finder, and press `Cmd+K`, and then enter in `vnc://localhost:5902`, and use `secret` as the password.
+1. Open Finder
+1. Press `Cmd+K`
+1. Enter in `vnc://localhost:5902` and connect
+1. Enter in `secret` as the password and remember it
 
 ***
 </details>
 
-<details><summary>Windows VNC Client Setup</summary>
+<details><summary>Windows VNC Client Instructions</summary>
 
 ***
 
