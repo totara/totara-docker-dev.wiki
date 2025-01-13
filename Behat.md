@@ -32,7 +32,16 @@ behat path/to/feature/file
 behat --tags=@totara
 ```
 
-Open a VNC client and connect to it.
+Set up and open a VNC client and connect to it.
+
+<details><summary>MacOS VNC Client Setup</summary>
+
+***
+
+You can simply open Finder, and press `Cmd+K`, and then enter in `vnc://localhost:5902`, and use `secret` as the password.
+
+***
+</details>
 
 <details><summary>Windows VNC Client Setup</summary>
 
@@ -46,15 +55,6 @@ Connect using the following credentials:
 Host | Port | Password |
 --- | --- | ---
 localhost | 5902 | secret
-***
-</details>
-
-<details><summary>MacOS VNC Client Setup</summary>
-
-***
-
-You can simply open Finder, and press `Cmd+K`, and then enter in `vnc://localhost:5902`, and use `secret` as the password.
-
 ***
 </details>
 
