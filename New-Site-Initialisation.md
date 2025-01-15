@@ -33,10 +33,10 @@ If you are part of the Totara team please use the internal Git repository url, o
    cd server
    tnpm ci
    tgrunt css
+   cd ..
    ```
 8. Run the site installation script
    ```
-   cd ..
    tphp install
    ```
 
