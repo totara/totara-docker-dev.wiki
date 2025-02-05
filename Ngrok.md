@@ -1,20 +1,22 @@
 __[Ngrok](https://ngrok.com/)__ (pronounced _en-grok_) is a useful tool for making your local Totara site accessible publicly on the web.
 This is especially handy when testing intergrations with Totara, such as the mobile app, or external services such as Microsoft Teams, LinkedIn Learning, or even if you simply want to make your site available for someone else to look at.
 
-You will first need to [sign up for an account](https://dashboard.ngrok.com/signup), and then install and authenticate ngrok on your machine. You will also need to make sure that the `ngrok` command can be run normally - this may require adding your ngrok installation directory to your `$PATH` variable.
+## Requirements
 
-The easiest way to set up ngrok for use with Totara is to simply use the example `config.php` that is provided with this repo in your sites. 
+To use Ngrok, you'll need to do the following:
+1. [Sign up for an Ngrok account](https://dashboard.ngrok.com/signup)
+1. [Follow the installation instructions](https://dashboard.ngrok.com/get-started/setup/)
+1. Ensure your site is using the template [config.php](https://github.com/totara/totara-docker-dev/blob/master/config.php) that comes with docker-dev
+1. Ensure your hosts are up to date by runnining the `set_hosts.sh` script (located in `~/totara-docker-dev/tools/set_hosts.sh` or wherever you cloned docker-dev)
 
-You will then need to make sure your `/etc/hosts` file is up to date with your site definitions. You can update your `/etc/hosts` file automatically by running the `tool/set_hosts.sh` script.
+## Usage
 
 Once ngrok is set up, you can use the ```tngrok``` command to use it with Totara.
 
-**Example command:**
-```bash
-tngrok yoursite.totara83
-```
+For example, if you want to make your `integration` site publically accessible using PHP 8.3, you would run
+`tngrok integration.totara83`
 
-You would see something like:
+You would then see this (or similar) in your terminal:
 ```bash
 ngrok                                                                                                                                                                                (Ctrl+C to quit)
 
