@@ -1,4 +1,4 @@
-## Running Unit Tests
+## Running PHPUnit Tests
 
 1. Install PHPUnit for your site as per [these instructions](PHPUnit).
 1. Open PHPStorm settings
