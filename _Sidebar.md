@@ -18,8 +18,8 @@
 - ### [Ngrok](Ngrok) (for making your site publicly accessible)
 - ### [PHPStorm](PHPStorm%20Integration) Integration
   - [Running PHPUnit tests](PHPStorm%20Integration#running-phpunit-tests)
-  - [XDebug](PHPStorm%20Integration#debugging-via-xdebug) setup
-  - [Database](PHPStorm%20Integration#viewing-your-databases) tools
+  - [XDebug setup](PHPStorm%20Integration#debugging-via-xdebug)
+  - [Database tools](PHPStorm%20Integration#viewing-your-databases)
   - [Performance improvements](PHPStorm%20Integration#performance-improvements)
 
 # Advanced
