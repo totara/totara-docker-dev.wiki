@@ -11,11 +11,12 @@ This can make the indexing of your project up to 30-40% faster.
 ## Running Unit Tests
 
 1. Install PHPUnit for your site as per [these instructions](PHPUnit).
-2. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP**
-3. Under **CLI Interpreter**, click the **...** button
-4. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
-5. Select **Docker Compose**
-6. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS then click **OK**
+1. Open PHPStorm settings
+1. Go to **PHP**
+1. Under **CLI Interpreter**, click the **...** button
+1. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
+1. Select **Docker Compose**
+1. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS then click **OK**
    * MacOS: **Rancher Desktop**, or if you don't have Rancher, **Docker Desktop**
    * Windows: **Docker for Windows**
    * Linux: **Unix socket**
@@ -55,10 +56,11 @@ You should now be able to run unit tests directly from within PHPStorm. If you s
 ## Debugging via XDebug
 
 1. _**Ubuntu & Windows Only:**_ Set the `HOST_IP` variable in your docker-dev `.env` file to be `172.17.0.1`
-2. Go to PHPStorm settings (`Ctrl+Alt+S`), and go to **PHP > Servers**
-3. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
-4. Tick **Shared** (next to **Name**) 
-5. Tick **Use path mappings**, and set the absolute path on the server to be `/var/www/totara/src` (or `/var/www/totara/src/SITENAME` if you have multiple sites set up)
+1. Open PHPStorm settings
+1. Go to **PHP > Servers**
+1. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
+1. Tick **Shared** (next to **Name**) 
+1. Tick **Use path mappings**, and set the absolute path on the server to be `/var/www/totara/src` (or `/var/www/totara/src/SITENAME` if you have multiple sites set up)
 
 <img width="800" alt="PHPStorm Servers configuration" src="https://github.com/user-attachments/assets/c7bad1a7-77b8-4384-9b50-38c01bd8ce68">
 
