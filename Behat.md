@@ -34,6 +34,8 @@ behat path/to/feature/file
 behat --tags=@totara
 ```
 
+_Note that to use interactive steps like `And I pause` you must use the `behat` alias rather than executing `test/behat/behat.php`._
+
 Set up and open a VNC client and connect to it.
 
 <details><summary>MacOS VNC Client Instructions</summary>
