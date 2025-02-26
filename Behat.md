@@ -17,7 +17,7 @@ Initiate the behat tests:
 ```bash
 cd sitefolder # must run the command from the root of your Totara repo
 tnpm run tui-build-prod # t13+ only - tui build for behat
-tzsh php-7.4 # or any other php container
+tzsh php-8.3 # or any other php container
 purge # purges any cached front end code
 installbehat
 ```
