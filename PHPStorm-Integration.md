@@ -45,7 +45,7 @@ You should now be able to run unit tests directly from within PHPStorm. If you s
 
 ## Debugging via XDebug
 
-1. _**Ubuntu & Windows Only:**_ Set the `HOST_IP` variable in your docker-dev `.env` file to be `172.17.0.1`
+1. _**Ubuntu & Windows:**_ Set the `HOST_IP` variable in your docker-dev `.env` file to be `172.17.0.1`. _**Mac Users can skip this step**_
 1. Open PHPStorm settings
 1. Go to **PHP > Servers**
 1. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
