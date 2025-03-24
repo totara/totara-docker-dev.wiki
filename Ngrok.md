@@ -42,7 +42,7 @@ This is especially helpful when setting up complex integrations (such as with Mi
 
 **Example command:**
 ```bash
-tngrok yoursite.totara83 my-public-totara-site
+tngrok yoursite.totara83 --url=my-public-totara-site.ngrok.app
 ```
 Which will give you a publicly accessible URL at `https://my-public-totara-site.ngrok.app`.
 
