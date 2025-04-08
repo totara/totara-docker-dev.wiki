@@ -16,7 +16,7 @@
 
 # Integrations
 - ### [Ngrok](Ngrok) (for making your site publicly accessible)
-- ### [PHPStorm](PHPStorm%20Integration) Integration
+- ### [PHPStorm / IntelliJ Integration](PHPStorm-(or-IntelliJ)-Integration)
   - [Running PHPUnit tests](PHPStorm%20Integration#running-phpunit-tests)
   - [XDebug setup](PHPStorm%20Integration#debugging-via-xdebug)
   - [Database tools](PHPStorm%20Integration#viewing-your-databases)
