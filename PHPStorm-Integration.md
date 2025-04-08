@@ -2,8 +2,10 @@
 
 1. Install PHPUnit for your site as per [these instructions](PHPUnit).
 1. Open PHPStorm settings
+   * Note: If you're using IntelliJ IDEA instead of PHPStorm, you'll need to install the "PHP Remote Interpreter" and "PHP Docker" plugins from the marketplace
 1. Go to **PHP**
 1. Under **CLI Interpreter**, click the **...** button
+1. Remove any existing interpreters in the list
 1. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
 1. Select **Docker Compose**
 1. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS then click **OK**
