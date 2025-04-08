@@ -1,8 +1,9 @@
 ## Running PHPUnit Tests
 
+1. If you are using IntelliJ IDEA, you'll need to install the "PHP Remote Interpreter" and "PHP Docker" plugins from the marketplace 
+   (PHPStorm comes with these by default)
 1. Install PHPUnit for your site as per [these instructions](PHPUnit).
-1. Open PHPStorm settings
-   * Note: If you're using IntelliJ IDEA instead of PHPStorm, you'll need to install the "PHP Remote Interpreter" and "PHP Docker" plugins from the marketplace
+1. Open settings
 1. Go to **PHP**
 1. Under **CLI Interpreter**, click the **...** button
 1. Remove any existing interpreters in the list
@@ -42,14 +43,14 @@
 
 <img width="850" alt="Test frameworks window" src="https://github.com/user-attachments/assets/7e04f8ba-0c30-4fd1-9d11-d58f2cf8690c">
 
-You should now be able to run unit tests directly from within PHPStorm. If you set up XDebug as documented below, you will also be able to set breakpoints within in your tests too.
+You should now be able to run unit tests directly from within the IDE. If you set up XDebug as documented below, you will also be able to set breakpoints within in your tests too.
 
 <img width="850" alt="PHPStorm Running tests" src="https://github.com/user-attachments/assets/401b6ccd-c55f-4344-915a-dd2f171d8040">
 
 ## Debugging via XDebug
 
 1. _**Ubuntu & Windows:**_ Set the `HOST_IP` variable in your docker-dev `.env` file to be `172.17.0.1`. _**Mac Users can skip this step**_
-1. Open PHPStorm settings
+1. Open settings
 1. Go to **PHP > Servers**
 1. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`
 1. Tick **Shared** (next to **Name**) 
@@ -57,9 +58,9 @@ You should now be able to run unit tests directly from within PHPStorm. If you s
 
 <img width="800" alt="PHPStorm Servers configuration" src="https://github.com/user-attachments/assets/c7bad1a7-77b8-4384-9b50-38c01bd8ce68">
 
-XDebug should now work and PHPStorm will listen and activate breakpoints when the **Start Listening for PHP Debug Connections** setting is enabled.
+XDebug should now work and the IDE will listen and activate breakpoints when the **Start Listening for PHP Debug Connections** setting is enabled.
 
-You can trigger your breakpoints when visiting `http://SITENAME.totaraXX.debug/` pages in your browser, or when running unit tests within PHPStorm (if you are using a `totaraXX.debug` host), or when running a PHP script while in a `php-X.X-debug` container.
+You can trigger your breakpoints when visiting `http://SITENAME.totaraXX.debug/` pages in your browser, or when running unit tests within the IDE (if you are using a `totaraXX.debug` host), or when running a PHP script while in a `php-X.X-debug` container.
 
 ## Viewing Your Databases
 
@@ -82,7 +83,7 @@ You should now be able to view tables and use the database console for the DBMS 
 ## Performance Improvements
 
 ### Faster Indexing
-PHPStorm can be slow when indexing Totara project files due to the sheer amount of code we have. It can be made quicker by excluding some directories that we don't need from indexing.
+PHPStorm/IntelliJ can be slow when indexing Totara project files due to the sheer amount of code we have. It can be made quicker by excluding some directories that we don't need from indexing.
 
 You can add non-important files and directories to the list of exclusions by copying the contents of [this file](static/PROJECT.xml) into your project's main .iml file,
 which will be located at `.idea/PROJECTNAME.iml` (e.g `~/totara-sites/integration/.idea/integration.iml`)
