@@ -17,10 +17,10 @@
 # Integrations
 - ### [Ngrok](Ngrok) (for making your site publicly accessible)
 - ### [PHPStorm / IntelliJ Integration](PHPStorm-(or-IntelliJ)-Integration)
-  - [Running PHPUnit tests](PHPStorm%20Integration#running-phpunit-tests)
-  - [XDebug setup](PHPStorm%20Integration#debugging-via-xdebug)
-  - [Database tools](PHPStorm%20Integration#viewing-your-databases)
-  - [Performance improvements](PHPStorm%20Integration#performance-improvements)
+  - [Running PHPUnit tests](PHPStorm-(or-IntelliJ)-Integration#running-phpunit-tests)
+  - [XDebug setup](PHPStorm-(or-IntelliJ)-Integration#debugging-via-xdebug)
+  - [Database tools](PHPStorm-(or-IntelliJ)-Integration#viewing-your-databases)
+  - [Performance improvements](PHPStorm-(or-IntelliJ)-Integration#performance-improvements)
 
 # Advanced
 
