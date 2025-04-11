@@ -45,7 +45,7 @@
 
 You should now be able to run unit tests directly from within the IDE. If you set up XDebug as documented below, you will also be able to set breakpoints within in your tests too.
 
-<img width="850" alt="PHPStorm Running tests" src="https://github.com/user-attachments/assets/401b6ccd-c55f-4344-915a-dd2f171d8040">
+<img width="850" alt="PHPStorm Running tests" src="https://github.com/user-attachments/assets/c30728d1-bdb2-4a74-9951-1b869bbb5c76">
 
 ## Debugging via XDebug
 
