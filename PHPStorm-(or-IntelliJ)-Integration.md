@@ -30,7 +30,7 @@
 
 13.   Click **OK**
 14.   For **CLI Interpreter**, select the interpreter you just added and click **OK**
-15.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = `LOCAL_SRC` and **Remote Path** = `REMOTE_SRC` from your docker-dev `.env` file.
+15.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = your local sites folder (e.g. `/Users/mark/totara-sites`) and **Remote Path** = `/var/www/totara/src` (i.e. the `LOCAL_SRC`and `REMOTE_SRC` vars in your docker-dev `.env` file)
 
 <img width="600" alt="Path mappings window" src="https://github.com/user-attachments/assets/4bbf0026-2b19-4c24-acfb-42bb708b0b18">
 
