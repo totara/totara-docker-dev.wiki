@@ -42,8 +42,7 @@ Set up and open a VNC client and connect to it.
 
 ***
 
-1. Open Finder
-1. Press `Cmd+K`
+1. Open the *Screen Sharing* app (can find it via Spotlight/`Cmd+Space`)
 1. Enter in `vnc://localhost:5902` and connect
 1. Enter in `secret` as the password and remember it
 
