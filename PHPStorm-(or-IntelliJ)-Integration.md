@@ -1,10 +1,10 @@
 ## Running PHPUnit Tests
 
-1. If you are using IntelliJ IDEA, you'll need to install the "PHP Remote Interpreter" and "PHP Docker" plugins from the marketplace 
+1. If you are using IntelliJ IDEA, you'll need to install the _PHP_, _PHP Docker_ and _PHP Remote Interpreter_ plugins from the marketplace 
    (PHPStorm comes with these by default)
 1. Install PHPUnit for your site as per [these instructions](PHPUnit).
 1. Open settings
-1. Go to **PHP**
+1. Go to **PHP** _(In IntelliJ this is found under **Languages & Frameworks**)_
 1. Under **CLI Interpreter**, click the **...** button
 1. Remove any existing interpreters in the list
 1. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
