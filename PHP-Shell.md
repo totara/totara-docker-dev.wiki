@@ -4,7 +4,7 @@ The `shell` folder lets you add custom aliases and functions to your php contain
 Any file with the `.sh` extension will be sourced into your php container whenever you bash/sh into it.
 This is useful for when you need to run complex commands often during development, such as initialising tests.
 
-By default, there is a `totara-aliases.sh` file that has a few helpers to get you started. They are:
+By default, there is a `default-aliases.sh` file that has a few helpers to get you started. They are:
 * `install` - installs a fresh instance of Totara
 * `upgrade` - upgrades an existing site
 * `cron` - runs cron
