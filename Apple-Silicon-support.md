@@ -26,4 +26,4 @@ Then just `tup` your containers as usual.
 ### Known issues
 
 * The official MySQL 5.7 image doesn't support ARM. You can however use the unofficial image listed in the yml file above but please be aware that it's an **older** version of 5.7.
-* Microsoft SQL Server doesn't support ARM. There is currently no current workaround to have native support on Apple Silicon Macs.
+* Microsoft SQL Server doesn't natively support ARM. This can be worked around by enabling Rosetta support under Preferences > Virtual Machine > Emulation within Rancher Desktop preferences.
