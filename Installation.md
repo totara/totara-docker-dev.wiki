@@ -31,6 +31,7 @@
        * Mount type: `virtiofs`
      * Emulation
        * Virtual Machine Type: `vz` (Apple Virtualisation Framework) 
+       * VZ Option: Enable Rosetta support ✅
 1. Open a terminal and run `sudo rm -f /usr/local/bin/docker && sudo ln -s ~/.rd/bin/docker /usr/local/bin/docker`
 1. Open a terminal and try running `docker run hello-world`. If the installation of Rancher was all successful Docker should pull the image and run it. 
 1. Install **[Homebrew](https://brew.sh/)**
