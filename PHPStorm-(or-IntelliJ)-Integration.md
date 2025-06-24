@@ -49,6 +49,7 @@ You should now be able to run unit tests directly from within the IDE. If you se
 
 ## Debugging via XDebug
 
+1. _**Windows Note:**_ XDebug only works in Windows when viewing the Totara project using Jetbrains' Remote Development For WSL. XDebug will not work if you load the project using the Windows filesystem.
 1. _**Ubuntu & Windows:**_ Set the `HOST_IP` variable in your docker-dev `.env` file to be `172.17.0.1`. _**Mac Users can skip this step**_
 1. Open settings
 1. Go to **PHP > Servers**
