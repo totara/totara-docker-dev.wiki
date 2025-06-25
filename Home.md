@@ -10,6 +10,12 @@ See the getting started docs for seting up docker dev, and see the sidebar for f
 - [New site initialisation](New-site-initialisation) 
 - [Usage & Commands](Usage)
 
+## Video Guide
+
+[Docker Dev Overview & Guide  - YouTube](https://www.youtube.com/watch?v=vBcwIsGcKV4)
+
+This video explains how to set up Totara Docker Dev from scratch on MacOS, including installing prerequisites like Rancher Desktop and Mutagen, cloning the Totara source and Docker Dev repositories, configuring environment files, and running setup commands. This video also demonstrates useful commands and tooling, and how to integrate with an IDE such as PHPStorm or IntelliJ.
+
 ## Contributing
 
 As Totara is an ever-evolving product, the tools and processes for development will change too. If anything isn't working as you'd expect, or if there is something you'd like to improve, please do contribute any improvements back to docker dev. This could be fixing a command, updating some documentation, or adding more containers - anything that helps you and you think would help others!
