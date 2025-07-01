@@ -12,21 +12,17 @@ If you are part of the Totara team please use the internal Git repository url, o
    cd ~/totara-sites
    git clone <repositoryurl> <directory name>
    ```
-3. Set hosts (if not already defined) by running
-   ```
-   ~/totara-docker-dev/tools/set_hosts.sh
-   ```
-4. Copy the template [config.php](https://raw.githubusercontent.com/totara/totara-docker-dev/refs/heads/master/config.php)
+3. Copy the template [config.php](https://raw.githubusercontent.com/totara/totara-docker-dev/refs/heads/master/config.php)
    ```
    cd <directory name>
    cp ~/totara-docker-dev/config.php ./
    ```
-5. If you wish to use a different database, edit `config.php` to select the database you wish to use, by commenting and uncommenting lines.
-6. Create a database
+4. If you wish to use a different database, edit `config.php` to select the database you wish to use, by commenting and uncommenting lines.
+5. Create a database
    ```
    tdb create
    ```
-7. Build front end assets
+6. Build front end assets
    ```
    tnpm ci
    tnpm run tui-build
@@ -35,11 +31,11 @@ If you are part of the Totara team please use the internal Git repository url, o
    tgrunt css
    cd ..
    ```
-8. Run the site installation script
+7. Run the site installation script
    ```
    tphp install
    ```
 
-Now visit http://`<directory name>`.totara83/ - e.g. http://integration.totara83 - happy developing!
+Now visit http://`<directory name>`.totara83.localhost/ - e.g. http://integration.totara83.localhost - happy developing!
 
 If this page is inaccurate for `integration` branch due to minimum version updates or other issues, please update it.
