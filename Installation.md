@@ -58,45 +58,12 @@
    * **Linux & Windows**: Follow the instructions to update HOST_IP
 1. Add the `~/totara-docker-dev/bin` folder to your PATH environment variable, e.g. by adding the following to your `~/.bashrc` or `~/.zshrc` file: `export PATH="$HOME/totara-docker-dev/bin:$PATH"`
 1. Copy the file template [config.php](https://raw.githubusercontent.com/totara/totara-docker-dev/refs/heads/master/config.php) from your totara-docker-dev folder to your Totara codebase, `cp ~/totara-docker-dev/config.php ~/totara-sites/integration`
-1. Update your `/etc/hosts` file to include the totara host entries
-   * **MacOS & Ubuntu:** Run `~/totara-docker-dev/tools/set_hosts.sh` (requires your sudo password)
-   * **Windows:** Update the **hosts** file ([howto](https://www.wikihow.com/Edit-the-Hosts-File-on-Windows)) and add the following to it. Note that you have to edit this file should you check out more sites in parallel (otherwise those are not reachable via sitename.totara83) or you need more PHP versions to be available (5.6 or earlier, or newly added ones). <details><summary>Hosts file example</summary>
-      ```
-      127.0.0.1 totara74
-      127.0.0.1 totara74.debug
-      127.0.0.1 totara80
-      127.0.0.1 totara80.debug
-      127.0.0.1 totara81
-      127.0.0.1 totara81.debug
-      127.0.0.1 totara82
-      127.0.0.1 totara82.debug
-      127.0.0.1 totara83
-      127.0.0.1 totara83.debug
-      127.0.0.1 integration.totara74
-      127.0.0.1 integration.totara74.debug
-      127.0.0.1 integration.totara80
-      127.0.0.1 integration.totara80.debug
-      127.0.0.1 integration.totara81
-      127.0.0.1 integration.totara81.debug
-      127.0.0.1 integration.totara82
-      127.0.0.1 integration.totara82.debug
-      127.0.0.1 integration.totara83
-      127.0.0.1 integration.totara83.debug
-      ```
-      </details>
 1. **MacOS Only:** If you are using a Mac with Apple Silicon (M1/2/3/4 chip) follow the steps on [Apple Silicon support](./Apple-Silicon-support) to create a custom docker-compose file `~/totara-docker-dev/custom/arm.yml`
 1. If PHP is not installed (check with php -v) then install it as it’s needed for some of our helper scripts:
    * **MacOS:** via Homebrew ([see also](https://medium.com/@ahmedazier/the-ultimate-guide-to-installing-php-on-macbook-pro-m1-21ff9173eb3d)): `brew install php` and verify with `php -v`
    * **Ubuntu / Windows:** `sudo apt update && sudo apt install php-cli`, verify with `php -v`
 1. Run the following command to test whether everything is working: `tup php-8.3 pgsql13`
 1. **MacOS Only:** Now make sure the mutagen file synchronisation is running with `mutagen sync monitor totara`. It might take a while for the initial synchronisation to finish. You should see the status "Watching for changes" which marks a successful sync.
-1. Download and install the extended font “Hack Nerd Font” (or [another nerd font](https://www.nerdfonts.com/font-downloads)) to render additional icons in the container shells
-   * **MacOS:** via `brew install font-hack-nerd-font`
-   * **Windows:** via [this installer](https://github.com/source-foundry/Hack-windows-installer/releases/latest)
-   * **Ubuntu:** via [this site](https://www.nerdfonts.com/font-downloads)
-1. Set “Hack Nerd Font” (or [another nerd font](https://www.nerdfonts.com/font-downloads)) as your terminal's font
-   * **MacOS:** in iTerm2 go to Settings → Profiles → Text
-   * **Windows:** in Windows Terminal, go to Settings → Profiles → Ubuntu → Appearance → Font face
 
 ## Further Setup
 
