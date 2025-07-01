@@ -53,15 +53,15 @@ You should now be able to run unit tests directly from within the IDE. If you se
 1. _**Ubuntu & Windows:**_ Set the `HOST_IP` variable in your docker-dev `.env` file to be `172.17.0.1`. _**Mac Users can skip this step**_
 1. Open settings
 1. Go to **PHP > Servers**
-1. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX`. Note: the name being `totaraXX` is important, it won't work if you use `SITENAME.totaraXX` or `SITENAME.totaraXX.debug`.
+1. Add a server, with the name being `totaraXX.localhost` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug.localhost`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX.localhost`. Note: the name being `totaraXX` is important, it won't work if you use `SITENAME.totaraXX.localhost` or `SITENAME.totaraXX.debug.localhost`.
 1. Tick **Shared** (next to **Name**) 
 1. Tick **Use path mappings**, and set the absolute path on the server to be `/var/www/totara/src` (or `/var/www/totara/src/SITENAME` if you have multiple sites set up)
 
-<img width="800" alt="PHPStorm Servers configuration" src="https://github.com/user-attachments/assets/c7bad1a7-77b8-4384-9b50-38c01bd8ce68">
+<img width="1000" alt="PHPStorm Servers configuration" src="https://github.com/user-attachments/assets/64366d87-f0c8-4036-9892-4f60b5ad09f5">
 
 XDebug should now work and the IDE will listen and activate breakpoints when the **Start Listening for PHP Debug Connections** setting is enabled.
 
-You can trigger your breakpoints when visiting `http://SITENAME.totaraXX.debug/` pages in your browser, or when running unit tests within the IDE (if you are using a `totaraXX.debug` host), or when running a PHP script while in a `php-X.X-debug` container.
+You can trigger your breakpoints when visiting `http://SITENAME.totaraXX.debug.localhost/` pages in your browser, or when running unit tests within the IDE (if you are using a `totaraXX.debug.localhost` host), or when running a PHP script while in a `php-X.X-debug` container.
 
 ## Viewing Your Databases
 
