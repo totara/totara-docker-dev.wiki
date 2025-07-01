@@ -16,7 +16,7 @@ tdb create
 Alternatively, you can manually configure your databases using these [commands](./Database%20Commands) and [credentials](./Database%20Credentials).
 
 Once you have a database created, you should be able to access the site from the web -
-try visiting __http://sitename.totaraXX__ (where `sitename` is the folder name of your Totara repo, and `XX` is the PHP version - e.g. `http://engage.totara74/`)
+try visiting __http://sitename.totaraXX.localhost__ (where `sitename` is the folder name of your Totara repo, and `XX` is the PHP version - e.g. `http://engage.totara83.localhost/`)
 
 ## Using Containers
 
