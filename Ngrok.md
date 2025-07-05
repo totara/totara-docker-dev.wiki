@@ -6,6 +6,7 @@ This is especially handy when testing intergrations with Totara, such as the mob
 To use Ngrok, you'll need to do the following:
 1. [Sign up for an Ngrok account](https://dashboard.ngrok.com/signup)
 1. [Follow the installation instructions](https://dashboard.ngrok.com/get-started/setup/)
+   * _For Windows users, follow the Linux instructions_
 1. Ensure your site is using the template [config.php](https://github.com/totara/totara-docker-dev/blob/master/config.php) that comes with docker-dev
 
 ## Usage
