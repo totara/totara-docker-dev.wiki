@@ -7,7 +7,6 @@ To use Ngrok, you'll need to do the following:
 1. [Sign up for an Ngrok account](https://dashboard.ngrok.com/signup)
 1. [Follow the installation instructions](https://dashboard.ngrok.com/get-started/setup/)
 1. Ensure your site is using the template [config.php](https://github.com/totara/totara-docker-dev/blob/master/config.php) that comes with docker-dev
-1. Ensure your hosts are up to date by running the `set_hosts.sh` script (located in `~/totara-docker-dev/tools/set_hosts.sh` or wherever you cloned docker-dev)
 
 ## Usage
 
