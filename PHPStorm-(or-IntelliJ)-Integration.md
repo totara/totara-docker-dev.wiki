@@ -9,10 +9,7 @@
 1. Remove any existing interpreters in the list
 1. Add an interpreter, selecting **From Docker, Vagrant, VM, WSL, Remote...**
 1. Select **Docker Compose**
-1. Under **Server**, click **New** and add a new Docker daemon using the relevant type for your OS then click **OK**
-   * MacOS: **Rancher Desktop**, or if you don't have Rancher, **Docker Desktop**
-   * Windows: **Docker for Windows**
-   * Linux: **Unix socket**
+1. _**MacOS Only:**_ Under **Server**, click **New** and add a new Docker daemon for Rancher Desktop
 
 <img width="800" alt="Add Docker daemon window" src="https://github.com/user-attachments/assets/fdc5026d-3489-4851-895c-020704db352a">
 
@@ -53,7 +50,7 @@ You should now be able to run unit tests directly from within the IDE. If you se
 1. _**Ubuntu & Windows:**_ Set the `HOST_IP` variable in your docker-dev `.env` file to be `172.17.0.1`. _**Mac Users can skip this step**_
 1. Open settings
 1. Go to **PHP > Servers**
-1. Add a server, with the name being `totaraXX.localhost` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug.localhost`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX.localhost`. Note: the name being `totaraXX` is important, it won't work if you use `SITENAME.totaraXX.localhost` or `SITENAME.totaraXX.debug.localhost`.
+1. Add a server, with the name being `totaraXX` (where `XX` = the PHP version, e.g. `83`), the host being `totaraXX.debug.localhost`, the port being `80`, and the debugger being `Xdebug`. If you have multiple sites set up with subdomains, you can set the host to be `SITENAME.totaraXX.debug.localhost`. Note: the _name_ being `totaraXX` is important, it won't work if you use `SITENAME.totaraXX.localhost` or `SITENAME.totaraXX.debug.localhost`.
 1. Tick **Shared** (next to **Name**) 
 1. Tick **Use path mappings**, and set the absolute path on the server to be `/var/www/totara/src` (or `/var/www/totara/src/SITENAME` if you have multiple sites set up)
 
