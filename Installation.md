@@ -13,6 +13,8 @@
 1. Log out and log back in to make sure the Docker setup and permissions have been fully applied.
 1. Try running `docker run hello-world`. If the installation of Docker was all successful Docker should pull the image and run it. 
 1. Test whether `docker compose help` works.
+1. Install [Node Version Manager (NVM)](https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating)
+1. Install Node 20 via `nvm install 20 && nvm use 20`
 
 ### MacOS Prerequisites
 
