@@ -23,14 +23,28 @@ If you are part of the Totara team please use the internal Git repository url, o
    tdb create
    ```
 6. Build front end assets
+   <details><summary>Windows/Ubuntu Commands</summary>
+
    ```
-   tnpm ci
-   tnpm run tui-build
-   cd server
-   tnpm ci
-   tgrunt css
+   npm ci && \
+   npm run tui-build && \
+   cd server && \
+   npm ci && \
+   grunt css && \
    cd ..
    ```
+   </details>
+   <details><summary>Mac Commands</summary>
+
+   ```
+   tnpm ci && \
+   tnpm run tui-build && \
+   cd server && \
+   tnpm ci && \
+   tgrunt css && \
+   cd ..
+   ```
+   </details>
 7. Run the site installation script
    ```
    tphp install
