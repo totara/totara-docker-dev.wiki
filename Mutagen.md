@@ -85,3 +85,9 @@ Instructions:
 5. Wait until the file share is fully setup
 6. Start the docker containers with `tup` as usual
 7. The file share should now be in use
+
+## Troubleshooting
+
+### I change a file, but I'm not seeing the changes applied on the site
+
+Mutagen may be stuck on a conflict. Try running `mutagen sync list -l` and see if it lists anything under a "Conflicts:" heading. If there are conflicts, you need to delete the file inside the container so mutagen can resume syncing it.
