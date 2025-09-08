@@ -53,7 +53,8 @@ If you are part of the Totara team please use the internal Git repository url, o
    <details><summary>Command to create .git/hooks/post-checkout hook</summary>
 
    ```sh
-   echo -e "#\!/bin/bash\nmutagen sync flush totara || true" > .git/hooks/post-checkout && \
+   echo -e "#\!/bin/bash
+   git clean -f -d && mutagen sync flush totara || true" > .git/hooks/post-checkout && \
    chmod +x .git/hooks/post-checkout
    ```
    </details>
