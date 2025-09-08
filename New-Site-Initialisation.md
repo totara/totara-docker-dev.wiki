@@ -49,11 +49,14 @@ If you are part of the Totara team please use the internal Git repository url, o
    ```
    tphp install
    ```
-8. **Mac Only:** To increase Mutagen syncing performance when switching branches, install this post-checkout git hook:
+8. **Mac Only:** Create git hook to increase Mutagen syncing performance when switching branches
+   <details><summary>Command to create .git/hooks/post-checkout hook</summary>
+
    ```sh
    echo -e "#\!/bin/bash\nmutagen sync flush totara || true" > .git/hooks/post-checkout && \
    chmod +x .git/hooks/post-checkout
    ```
+   </details>
 
 Now visit http://`<directory name>`.totara83.localhost/ - e.g. http://integration.totara83.localhost - happy developing!
 
