@@ -20,12 +20,10 @@
   - [Running PHPUnit tests](PHPStorm-(or-IntelliJ)-Integration#running-phpunit-tests)
   - [Debugger Setup](PHPStorm-(or-IntelliJ)-Integration#debugging-via-xdebug)
   - [Database tools](PHPStorm-(or-IntelliJ)-Integration#viewing-your-databases)
-  - [Performance improvements](PHPStorm-(or-IntelliJ)-Integration#performance-improvements)
 - ### [VS Code Integration](Visual-Studio-Code-Integration)
   - [Running PHPUnit tests](Visual-Studio-Code-Integration#running-phpunit-tests)
   - [Debugger Setup](Visual-Studio-Code-Integration#debugging-via-xdebug)
   - [Database tools](Visual-Studio-Code-Integration#viewing-your-databases)
-  - [Performance improvements](Visual-Studio-Code-Integration#performance-improvements)
 
 # Advanced
 
