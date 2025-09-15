@@ -6,7 +6,7 @@ _Todo_
 
 1. Install the [PHP Debug](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug) extension
 1. Open 'launch.json' from the Run and Debug sidebar panel
-   <br><img width="auto" height="200" alt="image" src="https://github.com/user-attachments/assets/99c65615-7560-47b8-8161-94d5871ed6c6" />
+   <br><img width="auto" height="180" alt="image" src="https://github.com/user-attachments/assets/cabcbf7c-1bc8-435c-9bca-da6f21e45aa2" />
 1. Add the following to `configurations`:
    ```json
    {
@@ -24,7 +24,7 @@ _Todo_
 
 Now whenever you want to debug a PHP script, simply add breakpoints wherever you wish, and then ensure you start listening for the debugger within the Run and Debug sidebar.
 
-<img width="auto" height="200" alt="image" src="https://github.com/user-attachments/assets/1fb8460b-df2d-4118-9e1b-0a4234b3c61a" />
+<img width="auto" height="180" alt="image" src="https://github.com/user-attachments/assets/ceec860d-0977-468f-b4d1-457139d2b31c" />
 
 ## Viewing Your Databases
 
