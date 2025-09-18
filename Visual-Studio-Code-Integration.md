@@ -1,6 +1,13 @@
 ## Running PHPUnit Tests
 
-_Todo_
+1. Install the [PHPUnit](https://marketplace.visualstudio.com/items?itemName=emallin.phpunit) extension
+1. Add the following to your `settings.json`:
+   ```json
+   "phpunit.command": "tphp debug",
+   "phpunit.phpunit": "phpunit",
+   ```
+
+You should now be able to run PHPUnit tests by clicking on "Run test" above test methods or classes in any test file.
 
 ## Debugging via XDebug
 
