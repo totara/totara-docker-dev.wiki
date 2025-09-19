@@ -11,11 +11,11 @@
 1. Select **Docker Compose**
 1. _**MacOS Only:**_ Under **Server**, click **New** and add a new Docker daemon for Rancher Desktop
 
-<img width="800" alt="Add Docker daemon window" src="https://github.com/user-attachments/assets/fdc5026d-3489-4851-895c-020704db352a">
+<img width="auto" height="550" alt="Add Docker daemon window" src="https://github.com/user-attachments/assets/fdc5026d-3489-4851-895c-020704db352a">
 
 7. Add Configuration files, with the files being: (in the following order) `totara-docker-dev/docker-compose.yml`, and `totara-docker-dev/compose/php.yml` (where `totara-docker-dev` is the path of this docker-dev respository on your machine)
 
-<img width="500" alt="Docker compose configuration window" src="https://github.com/user-attachments/assets/385bd470-240b-448f-bc53-f1f0b0ea8a47">
+<img width="auto" height="250" alt="Docker compose configuration window" src="https://github.com/user-attachments/assets/385bd470-240b-448f-bc53-f1f0b0ea8a47">
 
 8.  Select a PHP container under **Service**, e.g. **php-8.3-debug**
 9.  Click **OK**
@@ -23,13 +23,13 @@
 11.  Set **Lifecycle** to **Connect to existing container**
 12.  Your CLI interpreter should look something like this:
 
-<img width="850" alt="CLI Interpreters window" src="https://github.com/user-attachments/assets/c60f853f-3f90-4631-bc7f-5a5e7173581f">
+<img width="auto" height="550" alt="CLI Interpreters window" src="https://github.com/user-attachments/assets/c60f853f-3f90-4631-bc7f-5a5e7173581f">
 
 13.   Click **OK**
 14.   For **CLI Interpreter**, select the interpreter you just added and click **OK**
 15.   Under **Path mappings**, add a mapping for your local totara code directory, where **Local Path** = your local sites folder (e.g. `/Users/mark/totara-sites`) and **Remote Path** = `/var/www/totara/src` (i.e. the `LOCAL_SRC`and `REMOTE_SRC` vars in your docker-dev `.env` file)
 
-<img width="600" alt="Path mappings window" src="https://github.com/user-attachments/assets/4bbf0026-2b19-4c24-acfb-42bb708b0b18">
+<img width="auto" height="300" alt="Path mappings window" src="https://github.com/user-attachments/assets/4bbf0026-2b19-4c24-acfb-42bb708b0b18">
 
 16. Go to **PHP > Test Frameworks**
 17. Add a test framework, selecting **PHPUnit by Remote Interpreter**
@@ -38,7 +38,7 @@
 20. Set **Default configuration file** under **Test Runner** to be `/var/www/totara/src/SITENAME/test/phpunit/phpunit.xml`, where `SITENAME` is the name of your site's subdirectory (if you do not have multiple sites set up, this can be ommitted). ***Note:*** For Totara 12/Moodle or older, this will need to be `/var/www/totara/src/SITENAME/phpunit.xml`
 22. Click **OK**
 
-<img width="850" alt="Test frameworks window" src="https://github.com/user-attachments/assets/7e04f8ba-0c30-4fd1-9d11-d58f2cf8690c">
+<img width="auto" height="550" alt="Test frameworks window" src="https://github.com/user-attachments/assets/7e04f8ba-0c30-4fd1-9d11-d58f2cf8690c">
 
 You should now be able to run unit tests directly from within the IDE. If you set up XDebug as documented below, you will also be able to set breakpoints within in your tests too.
 
@@ -54,17 +54,37 @@ You should now be able to run unit tests directly from within the IDE. If you se
 1. Tick **Shared** (next to **Name**) 
 1. Tick **Use path mappings**, and set the absolute path on the server to be `/var/www/totara/src` (or `/var/www/totara/src/SITENAME` if you have multiple sites set up)
 
-<img width="1000" alt="PHPStorm Servers configuration" src="https://github.com/user-attachments/assets/64366d87-f0c8-4036-9892-4f60b5ad09f5">
+<img width="auto" height="550" alt="PHPStorm Servers configuration" src="https://github.com/user-attachments/assets/64366d87-f0c8-4036-9892-4f60b5ad09f5">
 
 XDebug should now work and the IDE will listen and activate breakpoints when the **Start Listening for PHP Debug Connections** setting is enabled.
 
 You can trigger your breakpoints when visiting `http://SITENAME.totaraXX.debug.localhost/` pages in your browser, or when running unit tests within the IDE (if you are using a `totaraXX.debug.localhost` host), or when running a PHP script while in a `php-X.X-debug` container.
 
+## Collecting Code Coverage
+
+1. Follow the steps above to set up PHPUnit within PHPStorm/IntelliJ
+1. Go to **Run > Edit Configurations**
+
+<img width="auto" height="300" alt="image" src="https://github.com/user-attachments/assets/c96c8536-cc50-4d0d-84c0-6f753759923d" />
+
+1. Go to **Edit configuration templates**
+1. Select **PHPUnit**
+1. Set **Preferred Coverage Engine** to **PCov**
+
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/76e18d3e-fb7e-4854-800d-314d8acaf1fe" />
+
+You should now be able to run tests and view the coverage reports for them in the Coverage panel.
+
+Note you will need to set coverage paths via `set_coverage` via a command within the PHP container first.
+
+<img width="auto" height="700" alt="image" src="https://github.com/user-attachments/assets/9b045f4b-c9c3-4079-ab7c-34b2292f6d6e" />
+
+
 ## Viewing Your Databases
 
 1. In the database tool pane, add a new database and select the DBMS you wish to view (e.g. **PostgreSQL** or **MySQL**) under **Data Source**
 
-   <img width="350" alt="PHPStorm Add Database Source" src="https://github.com/user-attachments/assets/e884b68d-661a-491e-b2a3-cc027ac96980">
+<img width="350" alt="PHPStorm Add Database Source" src="https://github.com/user-attachments/assets/e884b68d-661a-491e-b2a3-cc027ac96980">
 
 2. Set the **Host** to be `localhost`
 3. Set the **Port**, **User** and **Password** values to be the same as what is listed in [this table](Database%20credentials)
