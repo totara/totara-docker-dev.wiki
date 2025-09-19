@@ -45,7 +45,7 @@ _Note: This will only work with Totara 14+_
 
 **[PCOV](https://github.com/krakjoe/pcov)** is available for collecting code coverage and generating reports.
 
-To set the directories to cover with code coverage, you can use the `set_coverage` command.
+To set the directories to cover with code coverage, you can use the `set_coverage` command from within the PHP container shell.
 
 For example, if you wanted to collect coverage for the `lib` and totara core directories, you would run:
 ```
