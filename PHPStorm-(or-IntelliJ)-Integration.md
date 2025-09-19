@@ -77,7 +77,7 @@ You should now be able to run tests and view the coverage reports for them in th
 
 Note you will need to set coverage paths via `set_coverage` via a command within the PHP container first.
 
-<img width="auto" height="700" alt="image" src="https://github.com/user-attachments/assets/9b045f4b-c9c3-4079-ab7c-34b2292f6d6e" />
+<img width="1200" height="auto" alt="image" src="https://github.com/user-attachments/assets/9b045f4b-c9c3-4079-ab7c-34b2292f6d6e" />
 
 
 ## Viewing Your Databases
