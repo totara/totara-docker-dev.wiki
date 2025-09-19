@@ -43,7 +43,7 @@ It is possible to run tests directly inside [PHPStorm/IntelliJ](./PHPStorm-(or-I
 
 _Note: This will only work with Totara 14+_
 
-**[PCOV](https://github.com/krakjoe/pcov)** is available for collecting code coverage and generating reports.
+**[PCov](https://github.com/krakjoe/pcov)** is available for collecting code coverage and generating reports.
 
 To set the directories to cover with code coverage, you can use the `set_coverage` command from within the PHP container shell.
 
