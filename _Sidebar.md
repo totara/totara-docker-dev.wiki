@@ -8,6 +8,7 @@
 
 - ### [Node.js](Node.js) and [Grunt](Grunt)
 - ### [PHPUnit](PHPUnit)
+  - [Code Coverage](PHPUnit#code-coverage)
 - ### [Behat](Behat)
 - ### [Cron](Cron)
 - ### [Machine Learning](Machine-Learning)
@@ -19,6 +20,7 @@
 - ### [PHPStorm / IntelliJ Integration](PHPStorm-(or-IntelliJ)-Integration)
   - [Running PHPUnit tests](PHPStorm-(or-IntelliJ)-Integration#running-phpunit-tests)
   - [Debugger Setup](PHPStorm-(or-IntelliJ)-Integration#debugging-via-xdebug)
+  - [Code Coverage](PHPStorm-(or-IntelliJ)-Integration#collecting-code-coverage)
   - [Database tools](PHPStorm-(or-IntelliJ)-Integration#viewing-your-databases)
 - ### [VS Code Integration](Visual-Studio-Code-Integration)
   - [Running PHPUnit tests](Visual-Studio-Code-Integration#running-phpunit-tests)
