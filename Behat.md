@@ -2,7 +2,7 @@
 
 You can connect to the selenium container via VNC to view what is being executed in the browser, which is very helpful for when writing/fixing tests.
 
-There are a few different selenium debug containers:
+There are a few different selenium debug containers that you may want to use depending what Totara version and Browser you wish to test against:
 
 | Container Name              | Browser         | Totara Version       | Port | Apple Silicon/ARM64 Support |
 |-----------------------------|-----------------|----------------------|------|------------|
@@ -12,6 +12,9 @@ There are a few different selenium debug containers:
 | selenium-firefox-debug      | Firefox latest  | Totara 19+           | 5905 | ✅ Runs natively |
 | selenium-edge-debug         | Edge latest     | Totara 19+           | 5906 | ❌ Unsupported   |
 
+Generally if testing Totara 19 or newer, you'll want to use the `selenium-chrome-debug` (Chrome 126) container.
+
+For Totara 18 and older, use `selenium-chrome-debug-legacy` (Chrome 102)
 
 Now start the selenium debug container you wish to use:
 ```bash
