@@ -4,7 +4,7 @@ You can connect to the selenium container via VNC to view what is being executed
 
 There are a few different selenium debug containers that you may want to use depending what Totara version and Browser you wish to test against:
 
-| Container Name              | Browser         | Totara Version       | Port | Apple Silicon/ARM64 Support |
+| Container Name              | Browser         | Totara Version       | Port | Apple Silicon Support |
 |-----------------------------|-----------------|----------------------|------|------------|
 | selenium-chrome-debug       | Chromium 126.0  | Totara 19+           | 5902 | ✅ Runs natively |
 | selenium-chrome-debug-legacy| Chrome 102.0    | Totara 18 and older  | 5903 | ⚠️ [Requires overriding image](./Apple-Silicon-support)           |
