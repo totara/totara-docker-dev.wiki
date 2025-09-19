@@ -2,21 +2,28 @@
 
 You can connect to the selenium container via VNC to view what is being executed in the browser, which is very helpful for when writing/fixing tests.
 
-If you are using the example config.php that comes with docker-dev, simply find ```$DOCKER_DEV->behat_parallel``` and set it to ```false```. If you are not using the example config.php, then you'll need to set your behat host to ```selenium-chrome-debug``` in your config.php.
+There are a few different selenium debug containers:
 
-**Mac M1/M2/M3/M4 Important Note:** You'll want to override the default selenium containers for better performance on Apple Silicon. [See here for more information](./Apple-Silicon-support).
+| Container Name              | Browser         | Totara Version       | Port | Apple Silicon/ARM64 Support |
+|-----------------------------|-----------------|----------------------|------|------------|
+| selenium-chrome-debug       | Chromium 126.0  | Totara 19+           | 5902 | ✅ Runs natively |
+| selenium-chrome-debug-legacy| Chrome 102.0    | Totara 18 and older  | 5903 | ⚠️ [Requires overriding image](./Apple-Silicon-support)           |
+| selenium-chrome-debug-latest| Chromium latest | Totara 19+           | 5904 | ✅ Runs natively |
+| selenium-firefox-debug      | Firefox latest  | Totara 19+           | 5905 | ✅ Runs natively |
+| selenium-edge-debug         | Edge latest     | Totara 19+           | 5906 | ❌ Unsupported   |
 
-Now start the selenium debug container:
+
+Now start the selenium debug container you wish to use:
 ```bash
 tup selenium-chrome-debug
 ```
 
-**Totara 13+ Note:** Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
+**Note:** Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
 
 Initiate the behat tests:
 ```bash
 cd sitefolder # must run the command from the root of your Totara repo
-tnpm run tui-build-prod # t13+ only - tui build for behat
+tnpm run tui-build-prod
 tzsh php-8.3 # or any other php container
 purge # purges any cached front end code
 installbehat
@@ -43,7 +50,8 @@ Set up and open a VNC client and connect to it.
 ***
 
 1. Open the *Screen Sharing* app (can find it via Spotlight/`Cmd+Space`)
-1. Enter in `vnc://localhost:5902` and connect
+1. Enter in `vnc://localhost:PORT` - where `PORT` is the port for the selenium container you wish from the table above
+1. Click **Connect**
 1. Enter in `secret` as the password and remember it
 
 ***
@@ -58,9 +66,9 @@ You'll need a VNC client installed if you are on Windows.
 [RealVNC](https://www.realvnc.com/en/connect/download/viewer/) and [TightVNC](https://www.tightvnc.com/download.php) are good options.
 
 Connect using the following credentials:
-Host | Port | Password |
---- | --- | ---
-localhost | 5902 | secret
+* Host: `localhost`
+* Port: _For the selenium container you wish from the table above_
+* Password: `secret`
 ***
 </details>
 
