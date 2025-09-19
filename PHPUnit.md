@@ -1,31 +1,70 @@
-Running PHPUnit from the command line is relatively simple.
+## Installing PHPUnit
 
 Log into one of the PHP containers:
 ```bash
 # must run the command from the root of your Totara repo
 cd sitefolder
-tzsh php-7.4 # or any other php container
+tzsh php-8.3 # or any other php container
 ```
 
 Initiate the PHPUnit setup:
 ```bash
-# See shell/default-aliases.sh for what this alias does
+# See shell/phpunit-aliases.sh for what this alias does
 installunit
 ```
 
-Run tests:
-```bash
-# Run all tests (can take hours!)
-unit
+## Running Tests
 
-# Run a single test file (the path must be relative to the site root or the full path)
+Run a single test file:
+```
 unit path/to/test.php
-
-# Run all tests in a directory
-unit server/totara/core
-
-# Run tests tagged with a group
-unit --group perform 
 ```
 
-See [this page](./PHPStorm%20Integration#running-unit-tests) for instructions on how to run PHPUnit directly within PHPStorm.
+Run all tests in a directory:
+```
+unit server/totara/core
+```
+
+Run all tests tagged with a group:
+```
+unit --group perform
+```
+
+Run all tests in the site - this may take hours!
+```
+unit
+```
+
+### IDE Integration
+
+It is possible to run tests directly inside [PHPStorm/IntelliJ](./PHPStorm-(or-IntelliJ)-Integration#running-phpunit-tests) and [Visual Studio Code](./Visual-Studio-Code-Integration#running-phpunit-tests) too.
+
+## Code Coverage
+
+_Note: This will only work with Totara 14+_
+
+**[PCOV](https://github.com/krakjoe/pcov)** is available for collecting code coverage and generating reports.
+
+To set the directories to cover with code coverage, you can use the `set_coverage` command.
+
+For example, if you wanted to collect coverage for the `lib` and totara core directories, you would run:
+```
+set_coverage server/lib server/totara/core
+```
+
+To then run PHPUnit with coverage, you can run `unit_pcov` in the same way you'd run `unit`.
+
+For example:
+```
+unit_pcov path/to/test.php
+unit_pcov server/totara/core
+unit_pcov --group perform
+```
+
+Which would then generate a coverage report viewable at http://coverage-report.localhost
+
+To clear code coverage directories, run `clear_coverage`
+
+### IDE Integration
+
+It is possible to collect coverage directly inside [PHPStorm/IntelliJ](./PHPStorm-(or-IntelliJ)-Integration#collecting-code-coverage) too.
