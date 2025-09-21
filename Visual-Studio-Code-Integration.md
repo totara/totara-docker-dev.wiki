@@ -2,8 +2,15 @@
 
 1. Install the [PHPUnit](https://marketplace.visualstudio.com/items?itemName=emallin.phpunit) extension
 1. Add the following to your `settings.json`:
+   
+   MacOS:
    ```json
    "phpunit.command": "tphp debug",
+   "phpunit.phpunit": "phpunit",
+   ```
+   WSL: Must specify the full path to `tphp` - replace `/home/me/totara-docker-dev` with the actual path to your docker-dev repo
+   ```json
+   "phpunit.command": "/home/me/totara-docker-dev/bin/tphp debug",
    "phpunit.phpunit": "phpunit",
    ```
 
