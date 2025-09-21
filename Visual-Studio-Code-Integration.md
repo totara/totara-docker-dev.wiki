@@ -16,7 +16,7 @@
 
 You should now be able to run PHPUnit tests by clicking on "Run test" above test methods or classes in any test file.
 
-## Debugging via XDebug (Mac Only)
+## Debugging via XDebug _(Mac Only)_
 
 _**Note: For now, this only works with MacOS. If you find a way to get this working on WSL, please update these steps!**_
 
