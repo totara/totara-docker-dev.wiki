@@ -51,7 +51,3 @@ Now whenever you want to debug a PHP script, simply add breakpoints wherever you
    <br><img width="auto" height="500" alt="image" src="https://github.com/user-attachments/assets/5c68967e-a240-4505-91f2-aaf916cbacc7" />
 
 You should now be able to view the tables for the DBMS you added.
-
-## Performance Improvements
-
-_Todo_
