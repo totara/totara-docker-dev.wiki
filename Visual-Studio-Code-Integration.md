@@ -16,7 +16,9 @@
 
 You should now be able to run PHPUnit tests by clicking on "Run test" above test methods or classes in any test file.
 
-## Debugging via XDebug
+## Debugging via XDebug (Mac Only)
+
+_**Note: For now, this only works with MacOS. If you find a way to get this working on WSL, please update these steps!**_
 
 1. Install the [PHP Debug](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug) extension
 1. Open 'launch.json' from the Run and Debug sidebar panel
