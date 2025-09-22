@@ -1,6 +1,6 @@
 DB | Type | Host | Port | User | Password |
 --- | --- | --- | --- | --- | ---
-**PostresSQL 17** | pgsql | pgsql16 | 5446| postgres
+**PostresSQL 17** | pgsql | pgsql17 | 5446| postgres
 **PostresSQL 16** | pgsql | pgsql16 | 5445| postgres
 **PostresSQL 15** | pgsql | pgsql15 | 5444| postgres
 **PostresSQL 14** | pgsql | pgsql14 | 5443| postgres
