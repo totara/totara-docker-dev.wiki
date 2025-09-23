@@ -11,6 +11,7 @@ By default, there is a `default-aliases.sh` file that has a few helpers to get y
 * `purge` - purges the site caches
 * `installunit` - initialises PHPUnit
 * `unit` - runs PHPUnit
+* `unit_pcov` - runs PHPUnit with code coverage
 * `installbehat` - runs a helper script for installing Behat
 * `behat` - runs a helper script for running Behat
 * `behatlogs` - outputs the behat error logs from the last run
