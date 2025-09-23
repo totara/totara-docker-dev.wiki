@@ -15,7 +15,7 @@ services:
     image: seleniarm/node-chromium:106.0
 
   selenium-chrome-debug-legacy:
-    image: seleniarm/standalone-chromium:106.0
+    image: seleniarm/standalone-chromium:102.0
 
   mysql:
     image: biarms/mysql:5.7.30
