@@ -51,3 +51,13 @@ Now whenever you want to debug a PHP script, simply add breakpoints wherever you
    <br><img width="auto" height="500" alt="image" src="https://github.com/user-attachments/assets/5c68967e-a240-4505-91f2-aaf916cbacc7" />
 
 You should now be able to view the tables for the DBMS you added.
+
+## Performance Improvements
+
+### SonarQube
+
+By default, SonarQube/SonarLint allocates a lot of memory which isn't really necessary. Adding the following to your VS Code `settings.json` can reduce memory consumption by up to 3GB:
+```
+"sonarlint.ls.vmargs": "-Xmx512m"
+```
+
