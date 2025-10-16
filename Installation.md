@@ -43,8 +43,12 @@
 1. Run the command `mutagen sync list` to test whether it’s working. You should see an empty list of synchronisation options.
 
 ## Clone Totara code repository
-**Clone** the [Totara source code](https://totara.help/docs/installing-totara#getting-the-code) (For Totara employees, please use internal 
- GIT repository) into your site folder and give it a name (e.g. `cd ~/totara-sites && git clone REPO_URL integration`)
+1. Visit the [Totara source code](https://totara.help/docs/installing-totara#getting-the-code) repo
+
+   **For Totara employees**: please use the [txp-integration repo in Github](https://totara.ghe.com/totara/txp-integration).
+2. Clone it to your `~/totara-sites` directory by running:
+   * `cd ~/totara-sites`
+   * `git clone REPO_URL integration` - Note: Important to specify `integration` as site names can only have numbers and letter in the name
 
 ## Set up docker-dev
 1. If you have not created an **SSH key** yet, use [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to create one (make sure you use a strong password for your private key).
