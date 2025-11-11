@@ -58,7 +58,11 @@ You should now be able to run unit tests directly from within the IDE. If you se
 
 XDebug should now work and the IDE will listen and activate breakpoints when the **Start Listening for PHP Debug Connections** setting is enabled.
 
-You can trigger your breakpoints when visiting `http://SITENAME.totaraXX.debug.localhost/` pages in your browser, or when running unit tests within the IDE (if you are using a `totaraXX.debug.localhost` host), or when running a PHP script while in a `php-X.X-debug` container.
+You can trigger your breakpoints when:
+* Visiting `http://SITENAME.totaraXX.debug.localhost/` pages in your browser
+* When running unit tests within the IDE (if you are using a `totaraXX.debug.localhost` host)
+* When running Behat scenarios while in a `php-X.X-debug` container
+* When running a PHP script while in a `php-X.X-debug` container
 
 ## Collecting Code Coverage
 
