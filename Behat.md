@@ -16,12 +16,16 @@ Generally if testing Totara 19 or newer, you'll want to use the `selenium-chrome
 
 For Totara 18 and older, use `selenium-chrome-debug-legacy` (Chrome 102)
 
-Now start the selenium debug container you wish to use:
+### Starting the Selenium container
+
+You will now need to start the selenium debug container you wish to use:
 ```bash
 tup selenium-chrome-debug
 ```
 
 **Note:** Behat uses the production tui build files, and not the development ones. You will need to build them and purge caches if you haven't already built them since making front end changes.
+
+### Initiating Behat
 
 Initiate the behat tests:
 ```bash
@@ -31,6 +35,8 @@ tzsh php-8.3 # or any other php container
 purge # purges any cached front end code
 installbehat
 ```
+
+### Running Behat scenarios
 
 Run behat with:
 ```bash
@@ -45,6 +51,8 @@ behat --tags=@totara
 ```
 
 _Note that to use interactive steps like `And I pause` you must use the `behat` alias rather than executing `test/behat/behat.php`._
+
+### Viewing the scenarios running
 
 Set up and open a VNC client and connect to it.
 
