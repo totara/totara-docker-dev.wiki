@@ -80,6 +80,10 @@ If you want to view a summary of the errors for the previous run, you can simply
 If you can't see the scenario executing, it may be because the scenario is missing the ```@javascript``` tag.
 If the tag isn't specified for the scenario it will run it in headless mode, meaning selenium won't be used.
 
+### Using XDebug with Behat
+
+If you have [XDebug set up as per the instructions here](./PHPStorm-(or-IntelliJ)-Integration#debugging-via-xdebug), then you can set breakpoints in the codebase that will get triggered when the behat scenario interacts with the code that has the breakpoint. To do this, you will need to run the `behat` command within the `php-X.X-debug` container, rather than the base `php-X.X` containers. 
+
 ## Running Behat in parallel
 
 If you just want to run a suite of behat tests, then it is much faster (and recommended) to run behat in parallel mode (i.e. across multiple threads simultaneously)
