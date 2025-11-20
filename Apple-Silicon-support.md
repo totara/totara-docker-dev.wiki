@@ -17,7 +17,7 @@ services:
   selenium-chrome-debug-legacy:
     image: seleniarm/standalone-chromium:102.0
 
-  mysql:
+  mysql57:
     image: biarms/mysql:5.7.30
 ```
 
