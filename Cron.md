@@ -1,8 +1,12 @@
+## Running Cron Manually
+
 The site cron task can be manually run by logging into a php container and running:
 
 ```bash
-cron # Alias for php admin/cli/cron.php
+cron # Alias for php server/admin/cli/cron.php
 ```
+
+# Crontab Setup
 
 You can also use the cron containers to run the cron automatically using crontab. 
 
@@ -12,22 +16,16 @@ Example:
 ```
 PATH=$PATH:/usr/bin:/usr/local/bin
 
-# If 17.totara80 is what you are using
-* * * * *   cd /var/www/totara/src/17 && php server/admin/cli/cron.php > /proc/1/fd/1 2>/proc/1/fd/2
+# If integration.totara83 is what you are using
+* * * * *   cd /var/www/totara/src/integration && php server/admin/cli/cron.php > /proc/1/fd/1 2>/proc/1/fd/2
 ```
 
-Start a cron container like:
+Enable cron for the `php-8.3` container by setting `CRON_CONTAINER` in your `.env` file to be: 
 
 ```bash
-# in the background
-tup php-7.4-cron
-
-# in the foreground
-tdocker up php-7.4-cron
-
-# access the logs anytime with
-tdocker logs -f php-7.4-cron
-
-# stop a daemonized cron container
-tstop php-7.4-cron
+# PHP container to run cron within
+## This is so that there aren't multiple cron daemons running if you have multiple PHP containers running at once
+CRON_CONTAINER=php-8.3
 ```
+
+You'll now see the cron task output in the logs for the PHP container you've picked (e.g. when running `tlogs php-8.3`)
