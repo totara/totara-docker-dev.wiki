@@ -75,19 +75,19 @@ You can use the session id or any part of the paths to monitor the session, for 
 mutagen sync monitor totara
 ```
 
-## Docker Desktop extension
-
-If you are using Docker Desktop then we recommend to use a [Synchronized file share (powered by Mutagen)](https://docs.docker.com/desktop/synchronized-file-sharing/).
-
-Instructions:
-1. Set up the docker dev as usual (using the regular mounts)
-2. Set up a synchronized file share (choose same folder as LOCAL_SRC of your .env file)
-5. Wait until the file share is fully setup
-6. Start the docker containers with `tup` as usual
-7. The file share should now be in use
-
 ## Troubleshooting
 
 ### I change a file, but I'm not seeing the changes applied on the site
 
-Mutagen may be stuck on a conflict. Try running `mutagen sync list -l` and see if it lists anything under a "Conflicts:" heading. If there are conflicts, you need to delete the file inside the container so mutagen can resume syncing it.
+Mutagen may be stuck on a conflict. Try running `mutagen sync list -l` and see if it lists anything under a "Conflicts:" heading. If there are conflicts, you can force a resync by running `mutagen sync flush totara`
+
+### Full Reset
+
+If things get really stuck, run these commands to fully reset mutagen:
+
+```
+tdown
+mutagen sync terminate totara
+docker volume rm totara-docker-dev_totara-www-sync
+tup
+```
