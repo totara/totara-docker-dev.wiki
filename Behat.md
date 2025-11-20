@@ -10,7 +10,7 @@ There are a few different selenium debug containers that you may want to use dep
 | selenium-chrome-debug-legacy| Chrome 102.0    | Totara 18 and older  | 5903 | ⚠️ [Requires overriding image](./Apple-Silicon-support)           |
 | selenium-chrome-debug-latest| Chromium latest | Totara 19+           | 5904 | ✅ Runs natively |
 | selenium-firefox-debug      | Firefox latest  | Totara 19+           | 5905 | ✅ Runs natively |
-| selenium-edge-debug         | Edge latest     | Totara 19+           | 5906 | ❌ Unsupported   |
+| selenium-edge-debug         | Edge latest     | Totara 19+           | 5906 | ⚠️ Is emulated via Rosetta,<br>results in slower performance  |
 
 Generally if testing Totara 19 or newer, you'll want to use the `selenium-chrome-debug` (Chrome 126) container.
 
