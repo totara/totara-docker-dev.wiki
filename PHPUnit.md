@@ -10,29 +10,29 @@ tzsh php-8.3 # or any other php container
 Initiate the PHPUnit setup:
 ```bash
 # See shell/phpunit-aliases.sh for what this alias does
-installunit
+install_phpunit
 ```
 
 ## Running Tests
 
 Run a single test file:
 ```
-unit path/to/test.php
+phpunit path/to/test.php
 ```
 
 Run all tests in a directory:
 ```
-unit server/totara/core
+phpunit server/totara/core
 ```
 
 Run all tests tagged with a group:
 ```
-unit --group perform
+phpunit --group perform
 ```
 
 Run all tests in the site - this may take hours!
 ```
-unit
+phpunit
 ```
 
 ### IDE Integration
@@ -56,9 +56,9 @@ To then run PHPUnit with coverage, you can run `unit_pcov` in the same way you'd
 
 For example:
 ```
-unit_pcov path/to/test.php
-unit_pcov server/totara/core
-unit_pcov --group perform
+phpunit_pcov path/to/test.php
+phpunit_pcov server/totara/core
+phpunit_pcov --group perform
 ```
 
 Which would then generate a coverage report viewable at http://coverage-report.localhost
