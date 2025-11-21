@@ -51,7 +51,7 @@ _**Note:**_ It's recommended to add random characters at the end of your permane
 
 XDebug and Ngrok work together out of the box! This means that you can debug any external connections coming into your Totara site from an external source, such as an OAuth2 authentication request coming from an external integration for example.
 
-As long as you have XDebug [integrated with PHPStorm](https://github.com/totara/totara-docker-dev/wiki/PHPStorm%20Integration#debugging-via-xdebug)/your IDE of choice, you can simply specify a `.debug` URL for your host like this:
+As long as you have XDebug [integrated with PHPStorm/IntelliJ](https://github.com/totara/totara-docker-dev/wiki/PHPStorm-(or-IntelliJ)-Integration#debugging-via-xdebug)/your IDE of choice, you can simply specify a `.debug` URL for your host like this:
 
 ```bash
 tngrok yoursite.totara83.debug.localhost
