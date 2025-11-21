@@ -88,6 +88,6 @@ If things get really stuck, run these commands to fully reset mutagen:
 ```
 tdown
 mutagen sync terminate totara
-docker volume rm totara-docker-dev_totara-www-sync # exact volume name might be different - can find it via `docker volume ls | grep www-sync`
+docker volume rm $(docker volume ls -q -f name=totara-www-sync)
 tup
 ```
