@@ -77,7 +77,7 @@ mutagen sync monitor totara
 
 ## Troubleshooting
 
-### I change a file, but I'm not seeing the changes applied on the site
+### I changed a file, but I'm not seeing the changes applied on the site
 
 Mutagen may be stuck on a conflict. Try running `mutagen sync list -l` and see if it lists anything under a "Conflicts:" heading. If there are conflicts, you can force a resync by running `mutagen sync flush totara`
 
@@ -88,6 +88,6 @@ If things get really stuck, run these commands to fully reset mutagen:
 ```
 tdown
 mutagen sync terminate totara
-docker volume rm totara-docker-dev_totara-www-sync
+docker volume rm totara-docker-dev_totara-www-sync # exact volume name might be different - can find it via `docker volume ls | grep www-sync`
 tup
 ```
