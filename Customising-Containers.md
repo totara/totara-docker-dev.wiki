@@ -1,8 +1,8 @@
-By default, prebuilt images from [Docker Hub](https://hub.docker.com/u/totara/) will be used. If you want to modify any of the containers to your needs then you can rebuild them locally with the following command:
+By default, [these prebuilt images](https://github.com/orgs/totara/packages?tab=packages&q=docker-dev) will be used. If you want to modify any of the containers to your needs then you can rebuild them locally with the following command:
 
 ```bash
 # for an individual image
-tbuild php-7.3
+tbuild php-8.3
 # for all images
 tbuild
 ```
