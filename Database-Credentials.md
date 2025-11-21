@@ -10,6 +10,7 @@ DB | Type | Host | Port | User | Password |
 **PostresSQL 10** | pgsql | pgsql10 | 5410 | postgres
 **PostresSQL 9.6** | pgsql | pgsql96 | 5496 | postgres
 **PostresSQL 9.3** | pgsql | pgsql93 | 5493 | postgres
+**MySQL 8.4** | mysqli | mysql84 | 3309 | root | root
 **MySQL 8** | mysqli | mysql8 | 3308 | root | root
 **MySQL 5.7** | mysqli | mysql57 | 3306 | root | root
 **MariaDB 11.8** | mariadb | mariadb1108 | 3317 | root | root
