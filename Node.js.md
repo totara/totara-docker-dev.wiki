@@ -13,3 +13,5 @@ tnpm run tui-build-prod
 tnpm run tui-build-watch
 tnpm run tui-ci
 ```
+
+To upgrade to the latest node, use `tpull nodejs`.
