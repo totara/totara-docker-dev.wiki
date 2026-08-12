@@ -19,6 +19,7 @@
 ### MacOS Prerequisites
 
 1. Install **[Rancher Desktop](https://rancherdesktop.io/)** (do **not** install Docker Desktop or Docker Engine otherwise it will create conflicts!)
+   * **Note:** If you encounter the error `...limactl exited with code 1` it's possible your Mac username is too long. This is a known issue and can be resolved with [this workaround](https://github.com/rancher-sandbox/rancher-desktop/issues/797#issuecomment-996510877)
 1. You won’t need Kubernetes so you can disable it during installation
 1. After the installation open the Preferences in Rancher, and change the following preferences:
    * Application
