@@ -13,6 +13,7 @@
 - ### [Cron](Cron)
 - ### [Machine Learning](Machine-Learning)
 - ### [MailDev](MailDev) (for viewing emails)
+- ### [OpenTelemetry](OpenTelemetry) (for viewing logs, traces and metrics)
 - ### [Shell Customisations](PHP%20Shell)
 
 # Integrations
